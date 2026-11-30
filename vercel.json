@@ -1710,7 +1710,7 @@
     },
     {
       "source": "/blog/contratar-canalizador-2026",
-      "destination": "/blog/",
+      "destination": "/blog",
       "statusCode": 301
     },
     {
@@ -1731,11 +1731,6 @@
     {
       "source": "/fugas-agua",
       "destination": "/fuga-agua-urgente",
-      "statusCode": 301
-    },
-    {
-      "source": "/blog",
-      "destination": "/blog/",
       "statusCode": 301
     },
     {
@@ -3160,5 +3155,6 @@
     }
   ],
   "ignoreCommand": "if bash ./vercel-ignore.sh; then exit 0; else exit 1; fi",
-  "cleanUrls": true
+  "cleanUrls": true,
+  "trailingSlash": false
 }
