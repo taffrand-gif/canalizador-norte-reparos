@@ -46,7 +46,6 @@ Allow: /
 
 # Sitemap
 Sitemap: https://canalizador-norte-reparos.pt/sitemap.xml
-Sitemap: https://canalizador-norte-reparos.pt/sitemap-plain.xml
 
 # Default
 User-agent: *
