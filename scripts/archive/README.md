@@ -13,6 +13,23 @@ ne sont plus exécutés en routine.
 - `lot1-skipped-files.log` — Log des fichiers skippés durant le Lot 1
  (JSON-LD déjà cassé en pré-existant, repris dans le Lot 7.5).
 
+- `patch_cnr_p0_ficha.py` — patch one-shot de la fiche P0 (249 l.).
+
+- `purge-fake-claims-20260613.py` — purge des claims non prouvés (427 l., juin 2026).
+
+- `generate-sitemap-blog.sh` — génération historique de `public/sitemap-blog.xml`
+ (remplacé par `public/sitemap.xml` + `sync-client-sitemap.mjs`).
+
+- `prerender-cnr-piliers-hotfix.mjs` — hotfix 8 lignes, remplacé par
+ `prerender-piliers-cnr.mjs`.
+
+## Supprimés (doublons / hors dépôt)
+
+- `generate-favicons.js` — doublon CJS de `generate-favicons.mjs`, cassé sous
+ `"type": "module"` ; le `.mjs` reste la version de référence.
+- `generate-sitemap.mjs` (racine) — générait pour `norte-reparos.com` et
+ `Staff-Seekers`, pas pour ce site.
+
 ## Pourquoi archivés et non supprimés
 
 - **Traçabilité** : si un pattern de JSON-LD frauduleux réapparaît, le
