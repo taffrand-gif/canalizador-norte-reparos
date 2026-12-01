@@ -1689,6 +1689,26 @@
   ],
   "redirects": [
     {
+      "source": "/guia-manutencao-casa",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/guia-manutencao-casa.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-ferreruela-de-tábara",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-ferreruela-de-tábara.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
       "source": "/canalizador-casa-do-povo-e-sede-da-junta-de-freguesia",
       "statusCode": 410,
       "destination": "/"
