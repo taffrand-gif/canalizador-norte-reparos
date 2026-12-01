@@ -47,6 +47,5 @@ Sitemap: https://canalizador-norte-reparos.pt/sitemap.xml
 # Default
 User-agent: *
 Allow: /
-Sitemap: https://canalizador-norte-reparos.pt/sitemap-plain.xml
 
 # Redeploy trigger 2026-07-03 16:06:27
