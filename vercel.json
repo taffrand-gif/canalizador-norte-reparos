@@ -1734,6 +1734,16 @@
       "statusCode": 301
     },
     {
+      "source": "/desentupimentos",
+      "destination": "/desentupimentos/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tuto",
+      "destination": "/tuto",
+      "statusCode": 410
+    },
+    {
       "source": "/blog",
       "destination": "/blog/",
       "statusCode": 301
@@ -1742,6 +1752,121 @@
       "source": "/concelhos/bragan%C3%A7a",
       "destination": "/concelhos/braganca",
       "statusCode": 301
+    },
+    {
+      "source": "/blog/certificacao--obrigatoria",
+      "destination": "/blog/certificacao--obrigatoria",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/certificacao--tudo-saber",
+      "destination": "/blog/certificacao--tudo-saber",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/certificacao-eletrica--guia",
+      "destination": "/blog/certificacao-eletrica--guia",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/certificacao--alfandega-fe",
+      "destination": "/blog/certificacao--alfandega-fe",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/certificacao--alfandega-fe-guia",
+      "destination": "/blog/certificacao--alfandega-fe-guia",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/certificacao--algoso",
+      "destination": "/blog/certificacao--algoso",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/certificacao--alijo",
+      "destination": "/blog/certificacao--alijo",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/certificacao--alijo-guia",
+      "destination": "/blog/certificacao--alijo-guia",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/certificacao--armamar",
+      "destination": "/blog/certificacao--armamar",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/certificacao--boticas",
+      "destination": "/blog/certificacao--boticas",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/certificacao--boticas-guia",
+      "destination": "/blog/certificacao--boticas-guia",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/certificacao--braganca",
+      "destination": "/blog/certificacao--braganca",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/certificacao--braganca-guia",
+      "destination": "/blog/certificacao--braganca-guia",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/certificacao--carrazeda-ansiaes",
+      "destination": "/blog/certificacao--carrazeda-ansiaes",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/certificacao--carrazeda-ansiaes-guia",
+      "destination": "/blog/certificacao--carrazeda-ansiaes-guia",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/certificacao--chaves",
+      "destination": "/blog/certificacao--chaves",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/certificacao--chaves-guia",
+      "destination": "/blog/certificacao--chaves-guia",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/certificacao--duas-igrejas",
+      "destination": "/blog/certificacao--duas-igrejas",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/certificacao--foz-coa",
+      "destination": "/blog/certificacao--foz-coa",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/certificacao--freixo-espada-cinta",
+      "destination": "/blog/certificacao--freixo-espada-cinta",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/certificacao--freixo-espada-cinta-guia",
+      "destination": "/blog/certificacao--freixo-espada-cinta-guia",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/certificacao--macedo-cavaleiros",
+      "destination": "/blog/certificacao--macedo-cavaleiros",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/certificacao--macedo-cavaleiros-guia",
+      "destination": "/blog/certificacao--macedo-cavaleiros-guia",
+      "statusCode": 410
     },
     {
       "source": "/canalizador-alfndega-da-fe",
@@ -1759,6 +1884,11 @@
       "statusCode": 301
     },
     {
+      "source": "/canalizador-cerezal-de-peahorcada",
+      "destination": "/canalizador-cerezal-de-peahorcada",
+      "statusCode": 410
+    },
+    {
       "source": "/canalizador-espadaedo",
       "destination": "/canalizador-espadanedo",
       "statusCode": 301
@@ -1774,9 +1904,39 @@
       "statusCode": 301
     },
     {
+      "source": "/canalizador-la-pea",
+      "destination": "/canalizador-la-pea",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-la-vdola",
+      "destination": "/canalizador-la-vdola",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-pedralba-de-la-pradera",
+      "destination": "/canalizador-pedralba-de-la-pradera",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-perea-de-la-ribera",
+      "destination": "/canalizador-perea-de-la-ribera",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-samir-de-los-caos",
+      "destination": "/canalizador-samir-de-los-caos",
+      "statusCode": 410
+    },
+    {
       "source": "/canalizador-seixo-de-anasiaes",
       "destination": "/canalizador-seixo-de-ansiaes",
       "statusCode": 301
+    },
+    {
+      "source": "/canalizador-vilario-de-conso",
+      "destination": "/canalizador-vilario-de-conso",
+      "statusCode": 410
     },
     {
       "source": "/melhor-autoclismo-tavira",
@@ -1824,6 +1984,91 @@
       "statusCode": 301
     },
     {
+      "source": "/canalizador-",
+      "destination": "/canalizador-",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-gallegos-del-ro",
+      "destination": "/canalizador-gallegos-del-ro",
+      "statusCode": 410
+    },
+    {
+      "source": "/amazon/detetor-fugas-agua",
+      "destination": "/amazon/detetor-fugas-agua",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/detecao-fugas-agua-macedo-cavaleiros",
+      "destination": "/blog/detecao-fugas-agua-macedo-cavaleiros",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/detecao-fugas-agua-sem-partir-paredes",
+      "destination": "/blog/detecao-fugas-agua-sem-partir-paredes",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/detecao-uv-fugas-agua-sem-partir-paredes",
+      "destination": "/blog/detecao-uv-fugas-agua-sem-partir-paredes",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/evitar-fugas-agua-prevencao",
+      "destination": "/blog/evitar-fugas-agua-prevencao",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/sinais-fugas-agua-escondidas",
+      "destination": "/blog/sinais-fugas-agua-escondidas",
+      "statusCode": 410
+    },
+    {
+      "source": "/detecao-fugas-agua-braganca",
+      "destination": "/detecao-fugas-agua-braganca",
+      "statusCode": 410
+    },
+    {
+      "source": "/detecao-fugas-agua-camera",
+      "destination": "/detecao-fugas-agua-camera",
+      "statusCode": 410
+    },
+    {
+      "source": "/detecao-fugas-agua-chaves",
+      "destination": "/detecao-fugas-agua-chaves",
+      "statusCode": 410
+    },
+    {
+      "source": "/detecao-fugas-agua-lamego",
+      "destination": "/detecao-fugas-agua-lamego",
+      "statusCode": 410
+    },
+    {
+      "source": "/detecao-fugas-agua-macedo-de-cavaleiros",
+      "destination": "/detecao-fugas-agua-macedo-de-cavaleiros",
+      "statusCode": 410
+    },
+    {
+      "source": "/detecao-fugas-agua-mirandela",
+      "destination": "/detecao-fugas-agua-mirandela",
+      "statusCode": 410
+    },
+    {
+      "source": "/detecao-fugas-agua-vila-real",
+      "destination": "/detecao-fugas-agua-vila-real",
+      "statusCode": 410
+    },
+    {
+      "source": "/fugas-agua-aguiar-da-beira",
+      "destination": "/fugas-agua-aguiar-da-beira",
+      "statusCode": 410
+    },
+    {
+      "source": "/fugas-agua-alfandega",
+      "destination": "/fugas-agua-alfandega",
+      "statusCode": 410
+    },
+    {
       "source": "/fugas-agua-braganca",
       "destination": "/fuga-agua-braganca",
       "statusCode": 301
@@ -1834,9 +2079,24 @@
       "statusCode": 301
     },
     {
+      "source": "/fugas-agua-fornos-de-algodres",
+      "destination": "/fugas-agua-fornos-de-algodres",
+      "statusCode": 410
+    },
+    {
       "source": "/fugas-agua-lamego",
       "destination": "/fuga-agua-lamego",
       "statusCode": 301
+    },
+    {
+      "source": "/fugas-agua-macedo",
+      "destination": "/fugas-agua-macedo",
+      "statusCode": 410
+    },
+    {
+      "source": "/fugas-agua-meda",
+      "destination": "/fugas-agua-meda",
+      "statusCode": 410
     },
     {
       "source": "/fugas-agua-miranda-douro",
@@ -1859,6 +2119,11 @@
       "statusCode": 301
     },
     {
+      "source": "/fugas-agua-trancoso",
+      "destination": "/fugas-agua-trancoso",
+      "statusCode": 410
+    },
+    {
       "source": "/fugas-agua-valpacos",
       "destination": "/fuga-agua-valpacos",
       "statusCode": 301
@@ -1872,6 +2137,16 @@
       "source": "/fugas-agua-vinhais",
       "destination": "/fuga-agua-vinhais",
       "statusCode": 301
+    },
+    {
+      "source": "/melhores-detetores-fugas-agua",
+      "destination": "/melhores-detetores-fugas-agua",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/blog-deteccao-fugas-agua-profissional",
+      "destination": "/blog/blog-deteccao-fugas-agua-profissional",
+      "statusCode": 410
     },
     {
       "source": "/carregadores-viaturas-eletricas",
@@ -2759,14 +3034,44 @@
       "statusCode": 301
     },
     {
+      "source": "/canalizador-m%C3%AAda-urgente",
+      "destination": "/canalizador-m%C3%AAda-urgente",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-m%C3%AAda-reparacao-esquentador",
+      "destination": "/canalizador-m%C3%AAda-reparacao-esquentador",
+      "statusCode": 410
+    },
+    {
       "source": "/canalizador-alij%C3%B3-aceita-cartao",
       "destination": "/canalizador-alijo",
       "statusCode": 301
     },
     {
+      "source": "/canalizador-m%C3%AAda-preco-justo",
+      "destination": "/canalizador-m%C3%AAda-preco-justo",
+      "statusCode": 410
+    },
+    {
       "source": "/canalizador-alij%C3%B3-orcamento-gratis",
       "destination": "/canalizador-alijo",
       "statusCode": 301
+    },
+    {
+      "source": "/canalizador-m%C3%AAda-confianca",
+      "destination": "/canalizador-m%C3%AAda-confianca",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-m%C3%AAda-fossa-septica",
+      "destination": "/canalizador-m%C3%AAda-fossa-septica",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-m%C3%AAda-noite",
+      "destination": "/canalizador-m%C3%AAda-noite",
+      "statusCode": 410
     },
     {
       "source": "/canalizador-alij%C3%B3-trabalha-feriado",
@@ -2777,6 +3082,26 @@
       "source": "/canalizador-alij%C3%B3-fuga-agua",
       "destination": "/canalizador-alijo",
       "statusCode": 301
+    },
+    {
+      "source": "/canalizador-perto-de-mim-m%C3%AAda",
+      "destination": "/canalizador-perto-de-mim-m%C3%AAda",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-m%C3%AAda-barato",
+      "destination": "/canalizador-m%C3%AAda-barato",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-m%C3%AAda-orcamento-gratis",
+      "destination": "/canalizador-m%C3%AAda-orcamento-gratis",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-m%C3%AAda-24-horas",
+      "destination": "/canalizador-m%C3%AAda-24-horas",
+      "statusCode": 410
     },
     {
       "source": "/canalizador-alij%C3%B3-urgente",
@@ -2794,9 +3119,34 @@
       "statusCode": 301
     },
     {
+      "source": "/canalizador-m%C3%AAda-recomendado",
+      "destination": "/canalizador-m%C3%AAda-recomendado",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-m%C3%AAda-trabalha-feriado",
+      "destination": "/canalizador-m%C3%AAda-trabalha-feriado",
+      "statusCode": 410
+    },
+    {
+      "source": "/quanto-custa-canalizador-m%C3%AAda",
+      "destination": "/quanto-custa-canalizador-m%C3%AAda",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-m%C3%AAda-avaliar-online",
+      "destination": "/canalizador-m%C3%AAda-avaliar-online",
+      "statusCode": 410
+    },
+    {
       "source": "/canalizador-alij%C3%B3-desentupimento",
       "destination": "/canalizador-alijo",
       "statusCode": 301
+    },
+    {
+      "source": "/canalizador-m%C3%AAda-fuga-agua",
+      "destination": "/canalizador-m%C3%AAda-fuga-agua",
+      "statusCode": 410
     },
     {
       "source": "/canalizador-alij%C3%B3-emergencia-domingo",
@@ -2804,9 +3154,19 @@
       "statusCode": 301
     },
     {
+      "source": "/canalizador-m%C3%AAda-aceita-cartao",
+      "destination": "/canalizador-m%C3%AAda-aceita-cartao",
+      "statusCode": 410
+    },
+    {
       "source": "/canalizador-alij%C3%B3-preco-justo",
       "destination": "/canalizador-alijo",
       "statusCode": 301
+    },
+    {
+      "source": "/canalizador-m%C3%AAda-desentupimento",
+      "destination": "/canalizador-m%C3%AAda-desentupimento",
+      "statusCode": 410
     },
     {
       "source": "/canalizador-perto-de-mim-alij%C3%B3",
@@ -2822,6 +3182,11 @@
       "source": "/canalizador-alij%C3%B3-domingo",
       "destination": "/canalizador-alijo",
       "statusCode": 301
+    },
+    {
+      "source": "/canalizador-m%C3%AAda-emergencia-domingo",
+      "destination": "/canalizador-m%C3%AAda-emergencia-domingo",
+      "statusCode": 410
     },
     {
       "source": "/canalizador-alij%C3%B3-24-horas",
@@ -2844,6 +3209,11 @@
       "statusCode": 301
     },
     {
+      "source": "/canalizador-m%C3%AAda-domingo",
+      "destination": "/canalizador-m%C3%AAda-domingo",
+      "statusCode": 410
+    },
+    {
       "source": "/canalizador-alij%C3%B3-recomendado",
       "destination": "/canalizador-alijo",
       "statusCode": 301
@@ -2862,6 +3232,11 @@
       "source": "/assist%C3%AAncia-canalizacao-distrito-de-vila-real",
       "destination": "/canalizador-distrito-de-vila-real",
       "statusCode": 301
+    },
+    {
+      "source": "/assist%C3%AAncia-canalizacao-distrito-de-guarda",
+      "destination": "/assist%C3%AAncia-canalizacao-distrito-de-guarda",
+      "statusCode": 410
     },
     {
       "source": "/assist%C3%AAncia-canalizacao-macedo-de-cavaleiros",
@@ -3152,6 +3527,81 @@
       "source": "/canalizador-ao-domingo-vila-nova-de-foz-c%C3%B4a",
       "destination": "/canalizador-vila-nova-de-foz-coa",
       "statusCode": 301
+    },
+    {
+      "source": "/canalizador-m%C3%AAda",
+      "destination": "/canalizador-m%C3%AAda",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-urgente-m%C3%AAda",
+      "destination": "/canalizador-urgente-m%C3%AAda",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-24-horas-m%C3%AAda",
+      "destination": "/canalizador-24-horas-m%C3%AAda",
+      "statusCode": 410
+    },
+    {
+      "source": "/picheleiro-m%C3%AAda",
+      "destination": "/picheleiro-m%C3%AAda",
+      "statusCode": 410
+    },
+    {
+      "source": "/desentupimento-m%C3%AAda",
+      "destination": "/desentupimento-m%C3%AAda",
+      "statusCode": 410
+    },
+    {
+      "source": "/desentupir-sanita-m%C3%AAda",
+      "destination": "/desentupir-sanita-m%C3%AAda",
+      "statusCode": 410
+    },
+    {
+      "source": "/fuga-de-agua-m%C3%AAda",
+      "destination": "/fuga-de-agua-m%C3%AAda",
+      "statusCode": 410
+    },
+    {
+      "source": "/detecao-de-fugas-m%C3%AAda",
+      "destination": "/detecao-de-fugas-m%C3%AAda",
+      "statusCode": 410
+    },
+    {
+      "source": "/reparacao-canalizacao-m%C3%AAda",
+      "destination": "/reparacao-canalizacao-m%C3%AAda",
+      "statusCode": 410
+    },
+    {
+      "source": "/assist%C3%AAncia-canalizacao-m%C3%AAda",
+      "destination": "/assist%C3%AAncia-canalizacao-m%C3%AAda",
+      "statusCode": 410
+    },
+    {
+      "source": "/esquentador-m%C3%AAda",
+      "destination": "/esquentador-m%C3%AAda",
+      "statusCode": 410
+    },
+    {
+      "source": "/cano-rebentado-m%C3%AAda",
+      "destination": "/cano-rebentado-m%C3%AAda",
+      "statusCode": 410
+    },
+    {
+      "source": "/bomba-de-agua-m%C3%AAda",
+      "destination": "/bomba-de-agua-m%C3%AAda",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-ao-domingo-m%C3%AAda",
+      "destination": "/canalizador-ao-domingo-m%C3%AAda",
+      "statusCode": 410
+    },
+    {
+      "source": "/assist%C3%AAncia-canalizacao-fornos-de-algodres",
+      "destination": "/assist%C3%AAncia-canalizacao-fornos-de-algodres",
+      "statusCode": 410
     },
     {
       "source": "/assist%C3%AAncia-canalizacao-aguiar-da-beira",
