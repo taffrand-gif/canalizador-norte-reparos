@@ -3597,6 +3597,11 @@
       "source": "/assist%C3%AAncia-canalizacao-aguiar-da-beira",
       "destination": "/canalizador-aguiar-da-beira",
       "statusCode": 301
+    },
+    {
+      "source": "/desentupimentos",
+      "destination": "/desentupimentos",
+      "statusCode": 410
     }
   ],
   "ignoreCommand": "if bash ./vercel-ignore.sh; then exit 0; else exit 1; fi",
