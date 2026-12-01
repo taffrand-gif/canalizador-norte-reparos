@@ -524,11 +524,45 @@ def link_or_text(slug: str, label: str, existing: set[str], href_prefix: str = "
     return f"<li>{esc(label)}</li>"
 
 
+UF_PREFIXES = (
+    "União das freguesias de ",
+    "União das freguesias das ",
+    "União de freguesias de ",
+    "União de freguesias das ",
+    "União das Freguesias de ",
+    "União das Freguesias das ",
+)
+
+
+def page_title(name: str, concelho: str) -> str:
+    """Título com no máximo 65 caracteres (abrevia União de freguesias)."""
+    n = name
+    for prefix in UF_PREFIXES:
+        if n.startswith(prefix):
+            n = n[len(prefix):]
+            break
+    n = re.sub(r"\s*\(União (das )?freguesias? de [^)]*\)$", "", n)
+    candidates = []
+    if concelho:
+        candidates = [f"Canalizador em {n} ({concelho})", f"Canalizador {n} ({concelho})", f"Canalizador em {n}"]
+    else:
+        candidates = [f"Canalizador em {n}"]
+    for t in candidates:
+        if len(t) <= 65:
+            return t
+    base = n.split(",")[0].split(" (")[0].strip()
+    short = [f"Canalizador em {base} ({concelho})", f"Canalizador em {base}"] if concelho else [f"Canalizador em {base}"]
+    for t in short:
+        if len(t) <= 65:
+            return t
+    return t[:65].rsplit(" ", 1)[0]
+
+
 def concelho_page(c, official, localities, existing_slugs) -> str:
     canonical = f"{SITE}/canalizador-{c['slug']}"
-    title = f"Canalizador em {c['name']} | Norte Reparos"
-    description = (f"Canalizador em {c['name']}: deslocação {TRAVEL_DAY} em dias úteis e {TRAVEL_NIGHT} à noite, fins de semana e feriados. "
-                   f"Mão de obra {PRICE_DAY} ou {PRICE_NIGHT}, TTC. Orçamento por escrito. Ligue {PHONE_DISPLAY}.")
+    title = page_title(c["name"], "")
+    description = (f"Canalizador em {c['name']}: deslocação {TRAVEL_DAY} ou {TRAVEL_NIGHT}, mão de obra {PRICE_DAY} ou {PRICE_NIGHT}, TTC. "
+                   f"Orçamento por escrito. Ligue {PHONE_DISPLAY}.")
     faqs = concelho_faqs(c, official)
     rows = []
     for f in official:
@@ -570,7 +604,7 @@ def concelho_page(c, official, localities, existing_slugs) -> str:
 
 def freguesia_page(f, c, official, existing_slugs) -> str:
     canonical = f"{SITE}/canalizador-{f['slug']}"
-    title = f"Canalizador em {f['name']} ({f['concelho_name']}) | Norte Reparos"
+    title = page_title(f["name"], f["concelho_name"])
     description = (f"Canalizador em {f['name']}, {f['concelho_name']}: deslocação {TRAVEL_DAY}/{TRAVEL_NIGHT}, mão de obra {PRICE_DAY} ou {PRICE_NIGHT}, TTC. "
                    f"Orçamento por escrito. Ligue {PHONE_DISPLAY}.")
     faqs = freguesia_faqs(f)

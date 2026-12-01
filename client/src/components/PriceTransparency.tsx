@@ -1,6 +1,6 @@
 import React from 'react';
 // Price Transparency Component - Comparação 3 colunas
-// Outros vs Nós vs Você Economiza
+// Outros vs Nós vs Poupança
 // Impacto: Ultrapassar objeção #1 "Quanto custa?"
 import { useSite } from '@/contexts/SiteContext';
 import { useAnalytics } from '@/hooks/useAnalytics';
@@ -42,7 +42,7 @@ function PriceTransparency() {
  highlight: true
  },
  {
- title: 'Você Economiza',
+ title: 'A sua poupança',
  icon: '💰',
  items: [
  'Sem stress',

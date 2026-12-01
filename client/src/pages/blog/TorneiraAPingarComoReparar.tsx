@@ -33,7 +33,7 @@ const TorneiraAPingarComoReparar: React.FC = () => {
  "@type": "FAQPage",
  "url": "https://canalizador-norte-reparos.pt/blog/torneira-a-pingar-como-reparar",
  "mainEntity": [
- {"@type": "Question", "name": "Quanto custa reparar uma torneira a pingar?", "acceptedAnswer": {"@type": "Answer", "text": "DIY: 2-5€ em material (junta nova) + 10-30 minutos. Canalizador: sob orçamento (mão de obra + material). Poupança fazendo você mesmo: 45-75€."}},
+ {"@type": "Question", "name": "Quanto custa reparar uma torneira a pingar?", "acceptedAnswer": {"@type": "Answer", "text": "DIY: 2-5€ em material (junta nova) + 10-30 minutos. Canalizador: sob orçamento (mão de obra + material). Poupança na mão de obra: 45-75€."}},
  {"@type": "Question", "name": "Troquei a junta mas continua a pingar. Porquê?", "acceptedAnswer": {"@type": "Answer", "text": "Causas possíveis: junta mal encaixada (reposicione), tamanho errado da junta (verifique tamanho correto), assento da torneira danificado (precisa polir ou substituir torneira), ou aperto insuficiente."}},
  {"@type": "Question", "name": "Posso usar cola ou silicone na junta?", "acceptedAnswer": {"@type": "Answer", "text": "Não. A junta encaixa por pressão e não precisa de cola ou silicone. Cola dificulta remoção futura, pode danificar a torneira e não melhora a vedação."}},
  {"@type": "Question", "name": "Quanto tempo dura uma junta nova?", "acceptedAnswer": {"@type": "Answer", "text": "3-5 anos com uso normal. Fatores que reduzem vida útil: água muito calcária (2-3 anos), uso intensivo (2-4 anos), fecho forçado (1-2 anos), pressão de água alta (2-3 anos)."}},
@@ -76,7 +76,7 @@ const TorneiraAPingarComoReparar: React.FC = () => {
  <div className="prose prose-lg max-w-none mb-10">
  <div className="bg-blue-50 border-l-4 border-blue-500 p-6 rounded-r-lg mb-8">
  <p className="text-blue-900 font-semibold text-lg">
- 💰 Uma torneira a pingar desperdiça 30 litros/dia = 25€/ano. Repare você mesmo e poupe!
+ 💰 Uma torneira a pingar desperdiça 30 litros/dia = 25€/ano. Repare em casa e poupe!
  </p>
  </div>
  <p className="text-xl text-gray-700 mb-6 leading-relaxed">
@@ -536,7 +536,7 @@ const TorneiraAPingarComoReparar: React.FC = () => {
  <div className="bg-gray-50 p-6 rounded-xl">
  <h3 className="font-bold text-gray-900 mb-3">Quanto custa reparar uma torneira a pingar?</h3>
  <p className="text-gray-700 mb-2">
- <strong>DIY (você mesmo):</strong> 2-5€ (junta) + A confirmar
+ <strong>DIY (trabalho próprio):</strong> 2-5€ (junta) + A confirmar
  </p>
  <p className="text-gray-700 mb-2">
  <strong>Canalizador:</strong> sob orçamento (mão de obra + material)
