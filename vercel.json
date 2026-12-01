@@ -98,58 +98,6 @@
       "destination": "/canalizador-:city.html"
     },
     {
-      "source": "/indice-a-z",
-      "destination": "/indice-a-z.html"
-    },
-    {
-      "source": "/indice-a-z-p1",
-      "destination": "/indice-a-z-p1.html"
-    },
-    {
-      "source": "/indice-a-z-p2",
-      "destination": "/indice-a-z-p2.html"
-    },
-    {
-      "source": "/indice-a-z-p3",
-      "destination": "/indice-a-z-p3.html"
-    },
-    {
-      "source": "/indice-a-z-p4",
-      "destination": "/indice-a-z-p4.html"
-    },
-    {
-      "source": "/indice-a-z-p5",
-      "destination": "/indice-a-z-p5.html"
-    },
-    {
-      "source": "/indice-a-z-p6",
-      "destination": "/indice-a-z-p6.html"
-    },
-    {
-      "source": "/indice-a-z-p7",
-      "destination": "/indice-a-z-p7.html"
-    },
-    {
-      "source": "/indice-a-z-p8",
-      "destination": "/indice-a-z-p8.html"
-    },
-    {
-      "source": "/indice-a-z-p9",
-      "destination": "/indice-a-z-p9.html"
-    },
-    {
-      "source": "/indice-a-z-p10",
-      "destination": "/indice-a-z-p10.html"
-    },
-    {
-      "source": "/indice-a-z-p11",
-      "destination": "/indice-a-z-p11.html"
-    },
-    {
-      "source": "/indice-a-z-p12",
-      "destination": "/indice-a-z-p12.html"
-    },
-    {
       "source": "/tecnologia-roleak-acustica",
       "destination": "/tecnologia-roleak-acustica.html"
     },
@@ -1762,7 +1710,7 @@
     },
     {
       "source": "/blog/contratar-canalizador-2026",
-      "destination": "/blog",
+      "destination": "/blog/",
       "statusCode": 301
     },
     {
@@ -1783,11 +1731,6 @@
     {
       "source": "/fugas-agua",
       "destination": "/fuga-agua-urgente",
-      "statusCode": 301
-    },
-    {
-      "source": "/desentupimentos",
-      "destination": "/desentupimentos/",
       "statusCode": 301
     },
     {
@@ -2021,21 +1964,6 @@
       "statusCode": 301
     },
     {
-      "source": "/canalizador-alfndega-da-fe",
-      "destination": "/canalizador-alfandega-da-fe",
-      "statusCode": 301
-    },
-    {
-      "source": "/canalizador-carrazeda-de-anciaes",
-      "destination": "/canalizador-carrazeda-de-ansiaes",
-      "statusCode": 301
-    },
-    {
-      "source": "/canalizador-seixo-de-anasiaes",
-      "destination": "/canalizador-seixo-de-ansiaes",
-      "statusCode": 301
-    },
-    {
       "source": "/canalizador-m%C3%B3s-de-celas",
       "destination": "/canalizador-mos-de-celas",
       "statusCode": 301
@@ -2058,11 +1986,6 @@
     {
       "source": "/canalizador-gallegos-del-ro",
       "destination": "/canalizador-gallegos-del-ro",
-      "statusCode": 410
-    },
-    {
-      "source": "/canalizador-",
-      "destination": "/canalizador-",
       "statusCode": 410
     },
     {
@@ -3407,7 +3330,7 @@
     },
     {
       "source": "/assist%C3%AAncia-canalizacao-carrazeda-de-anciaes",
-      "destination": "/canalizador-carrazeda-de-anciaes",
+      "destination": "/canalizador-carrazeda-de-ansiaes",
       "statusCode": 301
     },
     {
@@ -3679,6 +3602,11 @@
       "source": "/assist%C3%AAncia-canalizacao-aguiar-da-beira",
       "destination": "/canalizador-aguiar-da-beira",
       "statusCode": 301
+    },
+    {
+      "source": "/desentupimentos",
+      "destination": "/desentupimentos",
+      "statusCode": 410
     }
   ],
   "ignoreCommand": "if bash ./vercel-ignore.sh; then exit 0; else exit 1; fi",
