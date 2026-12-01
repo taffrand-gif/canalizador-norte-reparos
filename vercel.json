@@ -1689,6 +1689,1006 @@
   ],
   "redirects": [
     {
+      "source": "/blog/fossa-septica-cheia-sinais",
+      "destination": "/blog/fossa-septica-cheia-sinais",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/fossa-septica-guia",
+      "destination": "/blog/fossa-septica-guia",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/fossa-septica-vs-estacao-tratamento",
+      "destination": "/blog/fossa-septica-vs-estacao-tratamento",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/fossa-septica-zona-rural",
+      "destination": "/blog/fossa-septica-zona-rural",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/guia-entupimentos-esgoto",
+      "destination": "/blog/guia-entupimentos-esgoto",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-alfandega-fe",
+      "destination": "/blog/limpeza-fossa-alfandega-fe",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-algoso",
+      "destination": "/blog/limpeza-fossa-algoso",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-alijo",
+      "destination": "/blog/limpeza-fossa-alijo",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-armamar",
+      "destination": "/blog/limpeza-fossa-armamar",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-boticas",
+      "destination": "/blog/limpeza-fossa-boticas",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-braganca",
+      "destination": "/blog/limpeza-fossa-braganca",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-carrazeda-ansiaes",
+      "destination": "/blog/limpeza-fossa-carrazeda-ansiaes",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-chaves",
+      "destination": "/blog/limpeza-fossa-chaves",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-duas-igrejas",
+      "destination": "/blog/limpeza-fossa-duas-igrejas",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-figueira-castelo-rodrigo",
+      "destination": "/blog/limpeza-fossa-figueira-castelo-rodrigo",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-foz-coa",
+      "destination": "/blog/limpeza-fossa-foz-coa",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-freixo-espada-cinta",
+      "destination": "/blog/limpeza-fossa-freixo-espada-cinta",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-lagoaca",
+      "destination": "/blog/limpeza-fossa-lagoaca",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-lamego",
+      "destination": "/blog/limpeza-fossa-lamego",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-macedo-cavaleiros",
+      "destination": "/blog/limpeza-fossa-macedo-cavaleiros",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-meda",
+      "destination": "/blog/limpeza-fossa-meda",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-mesao-frio",
+      "destination": "/blog/limpeza-fossa-mesao-frio",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-miranda-douro",
+      "destination": "/blog/limpeza-fossa-miranda-douro",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-mirandela",
+      "destination": "/blog/limpeza-fossa-mirandela",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-mogadouro",
+      "destination": "/blog/limpeza-fossa-mogadouro",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-moncorvo",
+      "destination": "/blog/limpeza-fossa-moncorvo",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-mondim-basto",
+      "destination": "/blog/limpeza-fossa-mondim-basto",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-monforte-rio-livre",
+      "destination": "/blog/limpeza-fossa-monforte-rio-livre",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-montalegre",
+      "destination": "/blog/limpeza-fossa-montalegre",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-murca",
+      "destination": "/blog/limpeza-fossa-murca",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-penedono",
+      "destination": "/blog/limpeza-fossa-penedono",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-rebordelo",
+      "destination": "/blog/limpeza-fossa-rebordelo",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-regua",
+      "destination": "/blog/limpeza-fossa-regua",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-ribeira-pena",
+      "destination": "/blog/limpeza-fossa-ribeira-pena",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-sabrosa",
+      "destination": "/blog/limpeza-fossa-sabrosa",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-santa-marta-penaguiao",
+      "destination": "/blog/limpeza-fossa-santa-marta-penaguiao",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-sao-joao-pesqueira",
+      "destination": "/blog/limpeza-fossa-sao-joao-pesqueira",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-sendim",
+      "destination": "/blog/limpeza-fossa-sendim",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-sernancelhe",
+      "destination": "/blog/limpeza-fossa-sernancelhe",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-tabuaco",
+      "destination": "/blog/limpeza-fossa-tabuaco",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-torre-moncorvo",
+      "destination": "/blog/limpeza-fossa-torre-moncorvo",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-valpacos",
+      "destination": "/blog/limpeza-fossa-valpacos",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-vila-flor",
+      "destination": "/blog/limpeza-fossa-vila-flor",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-vila-pouca-aguiar",
+      "destination": "/blog/limpeza-fossa-vila-pouca-aguiar",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-vila-real",
+      "destination": "/blog/limpeza-fossa-vila-real",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-vimioso",
+      "destination": "/blog/limpeza-fossa-vimioso",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/limpeza-fossa-vinhais",
+      "destination": "/blog/limpeza-fossa-vinhais",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/manutencao-fossas-septicas-guia",
+      "destination": "/blog/manutencao-fossas-septicas-guia",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/quanto-custa-instalar-fossa-septica",
+      "destination": "/blog/quanto-custa-instalar-fossa-septica",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-andavas",
+      "destination": "/canalizador-andavas",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-alfandega-da-fe",
+      "destination": "/canalizador-fossa-septica-alfandega-da-fe",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-alijo",
+      "destination": "/canalizador-fossa-septica-alijo",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-almendra",
+      "destination": "/canalizador-fossa-septica-almendra",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-amarante",
+      "destination": "/canalizador-fossa-septica-amarante",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-argozelo",
+      "destination": "/canalizador-fossa-septica-argozelo",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-armamar",
+      "destination": "/canalizador-fossa-septica-armamar",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-boticas",
+      "destination": "/canalizador-fossa-septica-boticas",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-braganca",
+      "destination": "/canalizador-fossa-septica-braganca",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-britiande",
+      "destination": "/canalizador-fossa-septica-britiande",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-cambres",
+      "destination": "/canalizador-fossa-septica-cambres",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-carrazeda-de-ansiaes",
+      "destination": "/canalizador-fossa-septica-carrazeda-de-ansiaes",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-carrazedo-de-montenegro",
+      "destination": "/canalizador-fossa-septica-carrazedo-de-montenegro",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-cedovim",
+      "destination": "/canalizador-fossa-septica-cedovim",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-cerva",
+      "destination": "/canalizador-fossa-septica-cerva",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-chaves",
+      "destination": "/canalizador-fossa-septica-chaves",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-cumieira",
+      "destination": "/canalizador-fossa-septica-cumieira",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-ervedosa-do-douro",
+      "destination": "/canalizador-fossa-septica-ervedosa-do-douro",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-favaios",
+      "destination": "/canalizador-fossa-septica-favaios",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-figueira-de-castelo-rodrigo",
+      "destination": "/canalizador-fossa-septica-figueira-de-castelo-rodrigo",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-freixo-de-espada-a-cinta",
+      "destination": "/canalizador-fossa-septica-freixo-de-espada-a-cinta",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-freixo-de-numao",
+      "destination": "/canalizador-fossa-septica-freixo-de-numao",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-izeda",
+      "destination": "/canalizador-fossa-septica-izeda",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-lalim",
+      "destination": "/canalizador-fossa-septica-lalim",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-lamego",
+      "destination": "/canalizador-fossa-septica-lamego",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-lazarim",
+      "destination": "/canalizador-fossa-septica-lazarim",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-lixa",
+      "destination": "/canalizador-fossa-septica-lixa",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-lordelo",
+      "destination": "/canalizador-fossa-septica-lordelo",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-macedo-de-cavaleiros",
+      "destination": "/canalizador-fossa-septica-macedo-de-cavaleiros",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-marco-de-canaveses",
+      "destination": "/canalizador-fossa-septica-marco-de-canaveses",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-marialva",
+      "destination": "/canalizador-fossa-septica-marialva",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-mesao-frio",
+      "destination": "/canalizador-fossa-septica-mesao-frio",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-miranda-do-douro",
+      "destination": "/canalizador-fossa-septica-miranda-do-douro",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-mirandela",
+      "destination": "/canalizador-fossa-septica-mirandela",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-mogadouro",
+      "destination": "/canalizador-fossa-septica-mogadouro",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-mondim-da-beira",
+      "destination": "/canalizador-fossa-septica-mondim-da-beira",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-mondim-de-basto",
+      "destination": "/canalizador-fossa-septica-mondim-de-basto",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-montalegre",
+      "destination": "/canalizador-fossa-septica-montalegre",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-moucos",
+      "destination": "/canalizador-fossa-septica-moucos",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-murca",
+      "destination": "/canalizador-fossa-septica-murca",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-pedras-salgadas",
+      "destination": "/canalizador-fossa-septica-pedras-salgadas",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-penedono",
+      "destination": "/canalizador-fossa-septica-penedono",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-peso-da-regua",
+      "destination": "/canalizador-fossa-septica-peso-da-regua",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-pinhao",
+      "destination": "/canalizador-fossa-septica-pinhao",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-resende",
+      "destination": "/canalizador-fossa-septica-resende",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-ribeira-de-pena",
+      "destination": "/canalizador-fossa-septica-ribeira-de-pena",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-sabrosa",
+      "destination": "/canalizador-fossa-septica-sabrosa",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-salzedas",
+      "destination": "/canalizador-fossa-septica-salzedas",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-sanfins-do-douro",
+      "destination": "/canalizador-fossa-septica-sanfins-do-douro",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-santa-marinha-do-zezere",
+      "destination": "/canalizador-fossa-septica-santa-marinha-do-zezere",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-santa-marta-de-penaguiao",
+      "destination": "/canalizador-fossa-septica-santa-marta-de-penaguiao",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-santo-estevao",
+      "destination": "/canalizador-fossa-septica-santo-estevao",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-sao-cosmado",
+      "destination": "/canalizador-fossa-septica-sao-cosmado",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-sao-joao-da-pesqueira",
+      "destination": "/canalizador-fossa-septica-sao-joao-da-pesqueira",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-sao-joao-de-tarouca",
+      "destination": "/canalizador-fossa-septica-sao-joao-de-tarouca",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-sao-martinho-de-anta",
+      "destination": "/canalizador-fossa-septica-sao-martinho-de-anta",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-sao-martinho-de-mouros",
+      "destination": "/canalizador-fossa-septica-sao-martinho-de-mouros",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-sendim",
+      "destination": "/canalizador-fossa-septica-sendim",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-sernancelhe",
+      "destination": "/canalizador-fossa-septica-sernancelhe",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-tabuaco",
+      "destination": "/canalizador-fossa-septica-tabuaco",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-tarouca",
+      "destination": "/canalizador-fossa-septica-tarouca",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-torre-de-dona-chama",
+      "destination": "/canalizador-fossa-septica-torre-de-dona-chama",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-torre-de-moncorvo",
+      "destination": "/canalizador-fossa-septica-torre-de-moncorvo",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-trevoes",
+      "destination": "/canalizador-fossa-septica-trevoes",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-valdigem",
+      "destination": "/canalizador-fossa-septica-valdigem",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-valpacos",
+      "destination": "/canalizador-fossa-septica-valpacos",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-vern",
+      "destination": "/canalizador-fossa-septica-vern",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-vidago",
+      "destination": "/canalizador-fossa-septica-vidago",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-vila-flor",
+      "destination": "/canalizador-fossa-septica-vila-flor",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-vila-franca-das-naves",
+      "destination": "/canalizador-fossa-septica-vila-franca-das-naves",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-vila-nova-de-foz-coa",
+      "destination": "/canalizador-fossa-septica-vila-nova-de-foz-coa",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-vila-pouca-de-aguiar",
+      "destination": "/canalizador-fossa-septica-vila-pouca-de-aguiar",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-vila-real",
+      "destination": "/canalizador-fossa-septica-vila-real",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-vilar-de-macada",
+      "destination": "/canalizador-fossa-septica-vilar-de-macada",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-vilarandelo",
+      "destination": "/canalizador-fossa-septica-vilarandelo",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-vimioso",
+      "destination": "/canalizador-fossa-septica-vimioso",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-vinhais",
+      "destination": "/canalizador-fossa-septica-vinhais",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-frende",
+      "destination": "/canalizador-frende",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-o-ri%C3%B3s",
+      "destination": "/canalizador-o-ri%C3%B3s",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-ombra",
+      "destination": "/canalizador-ombra",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-queiriz",
+      "destination": "/canalizador-queiriz",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-truchas-trueitas",
+      "destination": "/canalizador-truchas-trueitas",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-urgente-vern",
+      "destination": "/canalizador-urgente-vern",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-vern",
+      "destination": "/canalizador-vern",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-vilardev%C3%B3s",
+      "destination": "/canalizador-vilardev%C3%B3s",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-vilvestre",
+      "destination": "/canalizador-vilvestre",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-alfandega-da-fe",
+      "destination": "/fossa-septica-alfandega-da-fe",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-algoso",
+      "destination": "/fossa-septica-algoso",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-armamar",
+      "destination": "/fossa-septica-armamar",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-boticas",
+      "destination": "/fossa-septica-boticas",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-braganca",
+      "destination": "/fossa-septica-braganca",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-carrazeda-de-ansiaes",
+      "destination": "/fossa-septica-carrazeda-de-ansiaes",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-chaves",
+      "destination": "/fossa-septica-chaves",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-duas-igrejas",
+      "destination": "/fossa-septica-duas-igrejas",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-freixo-de-espada-a-cinta",
+      "destination": "/fossa-septica-freixo-de-espada-a-cinta",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-lagoaca",
+      "destination": "/fossa-septica-lagoaca",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-macedo-de-cavaleiros",
+      "destination": "/fossa-septica-macedo-de-cavaleiros",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-mesao-frio",
+      "destination": "/fossa-septica-mesao-frio",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-miranda-do-douro",
+      "destination": "/fossa-septica-miranda-do-douro",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-mirandela",
+      "destination": "/fossa-septica-mirandela",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-mogadouro",
+      "destination": "/fossa-septica-mogadouro",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-moncorvo",
+      "destination": "/fossa-septica-moncorvo",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-mondim-de-basto",
+      "destination": "/fossa-septica-mondim-de-basto",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-monforte-de-rio-livre",
+      "destination": "/fossa-septica-monforte-de-rio-livre",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-montalegre",
+      "destination": "/fossa-septica-montalegre",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-murca",
+      "destination": "/fossa-septica-murca",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-penedono",
+      "destination": "/fossa-septica-penedono",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-rebordelo",
+      "destination": "/fossa-septica-rebordelo",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-ribeira-de-pena",
+      "destination": "/fossa-septica-ribeira-de-pena",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-santa-marta-penaguiao",
+      "destination": "/fossa-septica-santa-marta-penaguiao",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-sendim",
+      "destination": "/fossa-septica-sendim",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-sernancelhe",
+      "destination": "/fossa-septica-sernancelhe",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-tabuaco",
+      "destination": "/fossa-septica-tabuaco",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-torre-de-moncorvo",
+      "destination": "/fossa-septica-torre-de-moncorvo",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-valpacos",
+      "destination": "/fossa-septica-valpacos",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-vila-flor",
+      "destination": "/fossa-septica-vila-flor",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-vila-pouca-de-aguiar",
+      "destination": "/fossa-septica-vila-pouca-de-aguiar",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-vila-real",
+      "destination": "/fossa-septica-vila-real",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-vimioso",
+      "destination": "/fossa-septica-vimioso",
+      "statusCode": 410
+    },
+    {
+      "source": "/fossa-septica-vinhais",
+      "destination": "/fossa-septica-vinhais",
+      "statusCode": 410
+    },
+    {
+      "source": "/guia-fossas-saneamento-rural",
+      "destination": "/guia-fossas-saneamento-rural",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-alijo-fossa-septica",
+      "destination": "/paa/canalizador-alijo-fossa-septica",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-braganca-fossa-septica",
+      "destination": "/paa/canalizador-braganca-fossa-septica",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-chaves-fossa-septica",
+      "destination": "/paa/canalizador-chaves-fossa-septica",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-lamego-fossa-septica",
+      "destination": "/paa/canalizador-lamego-fossa-septica",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-macedo-de-cavaleiros-fossa-septica",
+      "destination": "/paa/canalizador-macedo-de-cavaleiros-fossa-septica",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-meda-fossa-septica",
+      "destination": "/paa/canalizador-meda-fossa-septica",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-miranda-do-douro-fossa-septica",
+      "destination": "/paa/canalizador-miranda-do-douro-fossa-septica",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-mirandela-fossa-septica",
+      "destination": "/paa/canalizador-mirandela-fossa-septica",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-mogadouro-fossa-septica",
+      "destination": "/paa/canalizador-mogadouro-fossa-septica",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-perto-de-mim-viseu",
+      "destination": "/paa/canalizador-perto-de-mim-viseu",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-peso-da-regua-fossa-septica",
+      "destination": "/paa/canalizador-peso-da-regua-fossa-septica",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-pinhel-fossa-septica",
+      "destination": "/paa/canalizador-pinhel-fossa-septica",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-valpacos-fossa-septica",
+      "destination": "/paa/canalizador-valpacos-fossa-septica",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-vila-real-fossa-septica",
+      "destination": "/paa/canalizador-vila-real-fossa-septica",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-vinhais-fossa-septica",
+      "destination": "/paa/canalizador-vinhais-fossa-septica",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-viseu-confianca",
+      "destination": "/paa/canalizador-viseu-confianca",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-viseu-desentupimento",
+      "destination": "/paa/canalizador-viseu-desentupimento",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-viseu-domingo",
+      "destination": "/paa/canalizador-viseu-domingo",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-viseu-emergencia-domingo",
+      "destination": "/paa/canalizador-viseu-emergencia-domingo",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-viseu-fossa-septica",
+      "destination": "/paa/canalizador-viseu-fossa-septica",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-viseu-fuga-agua",
+      "destination": "/paa/canalizador-viseu-fuga-agua",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-viseu-noite",
+      "destination": "/paa/canalizador-viseu-noite",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-viseu-orcamento-gratis",
+      "destination": "/paa/canalizador-viseu-orcamento-gratis",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-viseu-preco-justo",
+      "destination": "/paa/canalizador-viseu-preco-justo",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-viseu-recomendado",
+      "destination": "/paa/canalizador-viseu-recomendado",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-viseu-reparacao-esquentador",
+      "destination": "/paa/canalizador-viseu-reparacao-esquentador",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-viseu-trabalha-feriado",
+      "destination": "/paa/canalizador-viseu-trabalha-feriado",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-viseu-urgente",
+      "destination": "/paa/canalizador-viseu-urgente",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/quanto-custa-canalizador-viseu",
+      "destination": "/paa/quanto-custa-canalizador-viseu",
+      "statusCode": 410
+    },
+    {
+      "source": "/tuto/como-limpar-fossa-septica",
+      "destination": "/tuto/como-limpar-fossa-septica",
+      "statusCode": 410
+    },
+    {
       "source": "/sitemap-plain.xml",
       "destination": "/sitemap.xml",
       "statusCode": 301

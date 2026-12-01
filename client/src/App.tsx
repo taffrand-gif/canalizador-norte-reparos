@@ -104,7 +104,6 @@ const QuantoCustaCanalizadorHoraPortugal = lazy(() => import("@/pages/blog/Quant
 const PrecoCanalizadorDesentupimentoUrgente = lazy(() => import("@/pages/blog/PrecoCanalizadorDesentupimentoUrgente"));
 // MONOPOLE money-kw 2026-07-17 — pages-espelho intent-info (miroir des piliers CU)
 const GuiaDesentupirCanos = lazy(() => import("@/pages/blog/GuiaDesentupirCanos"));
-const GuiaEntupimentosEsgoto = lazy(() => import("@/pages/blog/GuiaEntupimentosEsgoto"));
 // FEAT:GUIA-ESGOTO — 3e page-espelho intent-info (pilier CU `desentupimento-esgoto`, Variante C CPC 10,3€).
 // Différenciation vs guia-entupimentos-esgoto (signaux/fosse) : ce guide couvre prévention domestique / calendrier fosse / check-list sazonal.
 const GuiaPrevencaoEsgotos = lazy(() => import("@/pages/blog/GuiaPrevencaoEsgotos"));
@@ -171,7 +170,7 @@ function Router() {
  <Route path={"/canalizador-mondim-de-basto"} component={MondimDeBasto} />
  <Route path={"/canalizador-peso-da-regua"} component={PesoDaRegua} />
  <Route path={"/canalizador-lamego"} component={Lamego} />
- 
+
  <Route path={"/canalizador-vila-nova-foz-coa"} component={VilaNovaFozCoa} />
  <Route path={"/canalizador-sernancelhe"} component={Sernancelhe} />
  <Route path={"/canalizador-penedono"} component={Penedono} />
@@ -225,7 +224,6 @@ function Router() {
  <Route path={"/blog/quanto-custa-canalizador-hora-portugal"} component={QuantoCustaCanalizadorHoraPortugal} />
  <Route path={"/blog/preco-canalizador-desentupimento-urgente"} component={PrecoCanalizadorDesentupimentoUrgente} />
  <Route path={"/blog/guia-desentupir-canos"} component={GuiaDesentupirCanos} />
- <Route path={"/blog/guia-entupimentos-esgoto"} component={GuiaEntupimentosEsgoto} />
  <Route path={"/blog/guia-prevencao-esgotos"} component={GuiaPrevencaoEsgotos} />
  <Route path={"/faq"} component={FAQPage} />
  <Route path={"/zonas"} component={Zonas} />
