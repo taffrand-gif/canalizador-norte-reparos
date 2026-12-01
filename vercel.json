@@ -1689,6 +1689,26 @@
   ],
   "redirects": [
     {
+      "source": "/canalizador-casa-do-povo-e-sede-da-junta-de-freguesia",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-casa-do-povo-e-sede-da-junta-de-freguesia.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/blog/blog-desentupir-sem-quimicos",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/blog/blog-desentupir-sem-quimicos.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
       "source": "/paa/canalizador-mêda-fossa-septica",
       "destination": "/",
       "statusCode": 410
