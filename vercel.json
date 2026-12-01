@@ -1734,11 +1734,6 @@
       "statusCode": 301
     },
     {
-      "source": "/desentupimentos",
-      "destination": "/desentupimentos/",
-      "statusCode": 301
-    },
-    {
       "source": "/tuto",
       "destination": "/tuto",
       "statusCode": 410
