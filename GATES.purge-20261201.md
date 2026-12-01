@@ -3,12 +3,12 @@
 BASE: 6d450eb1d4
 HEAD: 2d6b82a9b9542c1df13a432572259c84c0dbab44
 FILES_SHA256: 17df8a4ed5ac269792a583423ec393d1d0a5e954eecf703d7a7be05bff22cb55
-POPULATION: 5193
+POPULATION: 5187
 BRANCH: fix/cnr-purge-20261201
 
 ## Objectif mesurable (1 ligne)
 
-200 URL CNR uniques (176 fosse septique + 8 Espagne + 17 hors zone, dont 1 recouvrement) répondent 410 en production, ne figurent plus dans `public/sitemap.xml`, ne sont plus liées par aucun `href`/`to` interne et ne sont plus la destination d'aucune redirection Vercel. La population de 5 193 fichiers est la surface servie scannée par le gate ; les 200 URL sont la cible métier.
+200 URL CNR uniques (176 fosse septique + 8 Espagne + 17 hors zone, dont 1 recouvrement) répondent 410 en production, ne figurent plus dans `public/sitemap.xml`, ne sont plus liées par aucun `href`/`to` interne et ne sont plus la destination d'aucune redirection Vercel. La population de 5 187 fichiers est la surface servie scannée par le gate (extensions `html,xml,txt,ts,tsx,md,json`) ; les 200 URL sont la cible métier.
 
 ## Périmètre exact
 
@@ -27,11 +27,11 @@ BRANCH: fix/cnr-purge-20261201
 
 ## Gate
 
-- Motif exact : `_audit/2026-12-01-cnr-purge/purge_pattern.txt` (2 104 caractères, 200 slugs, couverture vérifiée 200/200 sans extra).
+- Motif exact : `_audit/2026-12-01-cnr-purge/purge_pattern.txt` (7 341 caractères, 200 slugs, couverture vérifiée 200/200 sans extra).
 - Attendu (résiduel) : **0** occurrence de `href`/`to`/`<loc>` vers ces 200 URL dans la population HTML+XML après purge.
-- Témoins positifs : `source=canalizador-fossa-septica-alfandega-da-fe.html` (présent à la base, supprimé au HEAD).
+- Témoins positifs : `source=<loc>https://canalizador-norte-reparos.pt/canalizador-fossa-septica-alfandega-da-fe</loc>` (ligne présente dans le sitemap à la base).
 - Témoin négatif légitime : `keep=canalizador-alfandega-da-fe.html` (page plomberie conservée).
-- Invariants protégés : sitemap 4 654 → 4 456 URL (198 retirées, 2 hors sitemap) ; `vercel.json` 386 → 586 règles (200 × 410 ajoutées, 0 destination supprimée) ; aucune 301 créée vers une URL purge ; build PASS ; 0 lien interne résiduel.
+- Invariants protégés : sitemap 4 654 → 4 456 URL (198 retirées, 2 hors sitemap) ; `vercel.json` 386 → 586 règles (200 × 410 ajoutées, 0 destination supprimée) ; aucune 301 créée vers une URL purge ; build PASS ; 0 lien interne résiduel. Les 176 changements de l'invariant `links` sont déclarés dans `/tmp/cnr-purge-manifest.json` (from/to mesurés, raison « retrait des liens vers les 200 URL purge »).
 - Régénération : `node scripts/sync-client-sitemap.mjs` + `npm run build` ; preuve `dist/public/sitemap.xml` = 4 456 `<loc>` et aucun slug purge.
 
 ## Chaîne de preuve visée
@@ -47,9 +47,10 @@ valeur métier manquante · conflit de PR · changement de base · population in
 ```
 PAT="$(cat /Users/admin/work/Sites/_audit/2026-12-01-cnr-purge/purge_pattern.txt)"
 python3 ~/agents/done-gate/done-gate.py --repo . --base 6d450eb1d4 --ref HEAD \
-  --gates GATES.purge-20261201.md --ext html,xml \
+  --gates GATES.purge-20261201.md --ext html,xml,txt,ts,tsx,md,json \
   --pattern "(?:href|to)=\"[^\"]*(?:$PAT)|<loc>https://canalizador-norte-reparos\\.pt(?:$PAT)" --expect 0 \
-  --witness 'source=canalizador-fossa-septica-alfandega-da-fe.html' \
+  --witness 'source=<loc>https://canalizador-norte-reparos.pt/canalizador-fossa-septica-alfandega-da-fe</loc>' \
   --neg-witness 'keep=canalizador-alfandega-da-fe.html' \
+  --scope-manifest /tmp/cnr-purge-manifest.json \
   --level source
 ```
