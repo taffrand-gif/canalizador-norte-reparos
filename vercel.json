@@ -1689,6 +1689,76 @@
   ],
   "redirects": [
     {
+      "source": "/canalizador-baldos",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-baldos.html",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-borba-de-godim",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-borba-de-godim.html",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-colo-de-pito",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-colo-de-pito.html",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-mezio",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-mezio.html",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-monteiras",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-monteiras.html",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-vila-garcia",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-vila-garcia.html",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-cepelos",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-cepelos.html",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
       "source": "/blog/fossa-septica-cheia-sinais",
       "destination": "/blog/fossa-septica-cheia-sinais",
       "statusCode": 410
@@ -2331,11 +2401,6 @@
     {
       "source": "/canalizador-ombra",
       "destination": "/canalizador-ombra",
-      "statusCode": 410
-    },
-    {
-      "source": "/canalizador-queiriz",
-      "destination": "/canalizador-queiriz",
       "statusCode": 410
     },
     {

@@ -183,7 +183,7 @@ export default function Servicos() {
  },
  {
  question: "Como detetam fugas de água sem quebrar paredes?",
- answer: "Utilizamos equipamento de deteção por ultrassons, câmaras térmicas e gases traçadores. Em 80% dos casos, conseguimos localizar e arranjar sem necessidade de obras."
+ answer: "Utilizamos deteção acústica, câmara endoscópica, detetor de humidade e, quando pertinente, fluoresceína com luz UV. A intervenção é definida após o diagnóstico, conforme a localização e a situação operacional."
  },
  {
  question: "Oferecem garantia nos serviços?",

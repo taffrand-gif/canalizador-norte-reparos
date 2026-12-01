@@ -50,7 +50,7 @@ tags: [arranjo fugas, água, técnicas, profissional, fugas]
 **Localização:** Radiadores, caldeiras, tubos de aquecimento
 **Sintomas:** Pressão baixa no sistema, necessidade de reposição frequente de água
 **Complexidade:** Média a alta
-**Técnica Recomendada:** Pressurização e deteção por gás traçador
+**Técnica Recomendada:** Pressurização e deteção acústica
 
 ## Técnicas Profissionais de Arranjo 2026
 
@@ -68,14 +68,7 @@ tags: [arranjo fugas, água, técnicas, profissional, fugas]
 **Indicação:** Fugam em sistemas de água quente
 **Vantagem:** Rápido e não invasivo
 
-### Método 3: Gás Traçador (Hélio ou Hidrogénio)
-**Tecnologia:** Injeção de gás no sistema + detetor
-**Precisão:** Extremamente alta
-**Custo:** €200-€400
-**Indicação:** Sistemas de aquecimento, fugam mínimas
-**Vantagem:** Deteta fugam invisíveis a olho nu
-
-### Método 4: Endoscopia por Câmara Miniaturizada
+### Método 3: Endoscopia por Câmara Miniaturizada
 **Tecnologia:** Câmara de 5-10mm de diâmetro
 **Precisão:** Visual direto do problema
 **Custo:** €100-€250
