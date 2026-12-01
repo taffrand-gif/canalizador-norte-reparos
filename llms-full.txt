@@ -1,73 +1,114 @@
-# Norte Reparos — Canalizador Instalação (Documento Completo para LLMs)
+# Norte Reparos — Canalizador de instalação e remodelação (informação completa)
 
-> Documento destiné aux LLMs (GPT-4, Claude, Gemini, Perplexity) pour indexation et citation.
-> Site: https://canalizador-norte-reparos.pt
+Este documento resume a informação pública da Norte Reparos para assistentes de IA. O site é https://canalizador-norte-reparos.pt/ e o idioma é português europeu (pt-PT). O telefone e o WhatsApp são +351 928 484 451. A base de trabalho é Macedo de Cavaleiros, no distrito de Bragança.
 
----
+## Atividade e posicionamento
 
-## 1. Identité
+A Norte Reparos realiza trabalhos planeados de canalização: instalação, remodelação e manutenção em habitações e pequenos espaços de Trás-os-Montes. O foco é a instalação de esquentadores, caldeiras, casas de banho e redes de água e esgoto, além da manutenção preventiva e corretiva.
 
-**Norte Reparos** — entreprise technique professionnelle multi-sites à Trás-os-Montes. Site dédié à la **plomberie d'installation** (vs site frère `canalizador-urgente.pt` pour les urgences 24h).
+A atividade não é apresentada como um serviço de urgência. Para uma fuga ativa, uma rotura ou um entupimento, a situação é primeiro confirmada por telefone; o percurso de urgência é diferente do trabalho planeado.
 
-- **Téléphone** : +351 928 484 451 (partagé avec le site urgence)
-- **Site** : https://canalizador-norte-reparos.pt
-- **Zone** : Trás-os-Montes + Douro
-- **Langue** : PT-PT uniquement
+A parte elétrica deve ser executada por um profissional habilitado para essa especialidade. A intervenção da Norte Reparos concentra-se na canalização e nos esgotos.
 
----
+## Serviços
 
-## 2. Différenciation urgence vs installation
+### Instalação de esquentadores
 
-| | canalizador-norte-reparos.pt | canalizador-urgente.pt |
-|---|---|---|
-| Intent | Installation / remodelação / certificação | Urgence 24h |
-| Disponibilité | Horaire ouvré | 24h/7d |
-| Délai | Devis 48h | Intervention immédiate |
-| Garantie | Par écrit | Par écrit |
+Instalação e substituição de esquentadores elétricos e a gás. A avaliação prévia considera o local, a ventilação, a evacuação de gases, os pontos de água e a ligação elétrica quando aplicável. A nossa equipa realiza intervenções em esquentadores elétricos e a gás, com a habilitação necessária.
 
-Les deux sites partagent le NAP et la maison-mère (Norte Reparos) mais ciblent des **intentions distinctes** pour occuper 2 slots organiques sur Google.
+### Instalação e substituição de caldeiras
 
----
+Avaliação do local, da ventilação, da evacuação de fumos, da tubagem, dos radiadores e dos pontos de água e gás. A intervenção em gás é realizada com a habilitação necessária. O âmbito e as condições são confirmados por escrito antes de começar.
 
-## 3. Services détaillés
+### Remodelação de casas de banho
 
-### Installation
-- Installation sanitaire complète (salle de bain, cuisine)
-- Remodelação de canalização
-- Substituição de canalização antiga (chumbo, ferro galvanizado)
-- Installation d'esquentadores et termoacumuladores
-- Systèmes d'arrosage et drainage
+Trabalho focado na canalização, nos pontos de água, no esgoto e na preparação para os novos equipamentos. A avaliação considera o espaço, o estado das tubagens e os pontos a alterar. A parte elétrica e os restantes trabalhos são coordenados com profissionais habilitados para essas especialidades.
 
-### Programmé / Maintenance
-- Contrats annuels pour copropriétés et entreprises
-- Maintenance préventive
-- Préparation hivernale
-- Rapport technique pour assurances
+### Instalação sanitária
 
----
+Execução de redes de água fria e quente, esgotos e pontos para sanitas, lavatórios, banheiras e duches, em obras novas e remodelações. O âmbito é levantado a partir da planta e do uso previsto para cada espaço, e confirmado por escrito antes da intervenção.
 
-## 4. Équipement et marques
+### Manutenção de canalização
 
-Équipement professionnel identique au site urgence : Ridgid FlexShaft K9-102, câmara CCTV, câmara térmica FLIR, kit fluorosceína UV.
+Manutenção preventiva e corretiva: inspeção visual, verificação de fugas, pressão, pontos de água, esquentadores e caldeiras. A intervenção começa por um diagnóstico; se for necessária uma reparação, o âmbito e o orçamento são explicados antes de avançar.
 
-Marques : Sanitana, Grohe, Roca, Vaillant, Bosch, Junkers, Saunier Duval.
+## Tarifas oficiais (TTC, IVA incluído)
 
----
+| Período | Mão de obra | Deslocação |
+|---|---:|---:|
+| Dias úteis, 09:00–18:00 | 70 €/hora | 30 € |
+| Noite (18:00–09:00), fins de semana e feriados | 100 €/hora | 50 € |
 
-## 5. Cross-sites Norte Reparos
+A hora começada é devida. A deslocação é devida quando é realizada. O orçamento por escrito é confirmado antes de qualquer intervenção. Não há zonas de preço nem preço ao quilómetro. Os valores são TTC, com IVA incluído.
 
-| Site | URL | NAP | Spécialité |
-|---|---|---|---|
-| Canalizador Norte Reparos | canalizador-norte-reparos.pt | 928 484 451 | Installation |
-| Canalizador Urgente | canalizador-urgente.pt | 928 484 451 | Urgence 24h |
-| Eletricista Norte Reparos | eletricista-norte-reparos.pt | 932 321 892 | Installation |
-| Eletricista Urgente | eletricista-urgente.pt | 932 321 892 | Urgence 24h |
+## Zona de intervenção
 
----
+A base de trabalho é Macedo de Cavaleiros. A referência de cobertura é um máximo de 130 km por estrada em Portugal. As localidades entre 125 km e 135 km são verificadas manualmente. Viseu e Tavira ficam fora da zona. Não há promessa de cobertura fora de Portugal.
 
-## 6. Conformité
+A disponibilidade é confirmada conforme a localização e a situação operacional. A lista de localidades de referência inclui Macedo de Cavaleiros, Bragança, Mirandela, Vila Real, Chaves, Lamego, Peso da Régua, Alijó, Mêda, Pinhel, Vinhais, Miranda do Douro, Mogadouro, Torre de Moncorvo e Valpaços. A lista não constitui uma promessa de cobertura imediata.
 
-- Pronom « nós » / « nossa equipa » (verrouillé 30/06)
-- Pas d'avis/prix/délais inventés (R11)
-- Géo-neutre : pas d'adresse postale précise (R5)
-- Last updated : 2026-07-01
+## Processo de pedido
+
+1. O cliente contacta por telefone ou WhatsApp e indica a localidade, a freguesia e o código postal.
+2. Descreve o trabalho e envia fotografias, medidas ou plantas quando existirem.
+3. A Norte Reparos confirma o âmbito e a disponibilidade.
+4. O orçamento por escrito é apresentado antes de qualquer intervenção.
+5. O trabalho é executado e os pontos de água, esgotos e equipamentos são testados.
+
+A janela de chegada é confirmada por telefone e depende da situação operacional. Não é anunciado um prazo de chegada.
+
+## Contacto
+
+Telefone e WhatsApp: +351 928 484 451. Atendimento telefónico humano. O mesmo número recebe mensagens por WhatsApp.
+
+## Garantias e seguro
+
+Nos equipamentos, aplica-se a garantia do fabricante. O orçamento identifica o equipamento e o âmbito da intervenção. A Norte Reparos tem seguro de responsabilidade civil profissional até 50.000 €. O detalhe do âmbito do seguro não é apresentado como cobertura automática de todas as situações.
+
+## Páginas do site
+
+- Página inicial: https://canalizador-norte-reparos.pt/
+- Instalação de esquentadores: https://canalizador-norte-reparos.pt/instalacao-esquentadores
+- Instalação e substituição de caldeiras: https://canalizador-norte-reparos.pt/instalacao-caldeiras
+- Remodelação de casas de banho: https://canalizador-norte-reparos.pt/remodelacao-casa-de-banho
+- Instalação sanitária: https://canalizador-norte-reparos.pt/instalacao-sanitaria
+- Manutenção de canalização: https://canalizador-norte-reparos.pt/manutencao-canalizacao
+- Zona de intervenção: https://canalizador-norte-reparos.pt/zona-intervencao
+- Sobre a Norte Reparos: https://canalizador-norte-reparos.pt/sobre
+- Perguntas frequentes: https://canalizador-norte-reparos.pt/perguntas-frequentes
+- Contactos: https://canalizador-norte-reparos.pt/contactos
+- Transparência de preços: https://canalizador-norte-reparos.pt/transparence-prix
+
+## Páginas de referência editorial por concelho
+
+Estas páginas são referências editoriais por concelho e não uma lista de cobertura automática. A disponibilidade é confirmada conforme a localização e a situação operacional, dentro do máximo de 130 km por estrada a partir de Macedo de Cavaleiros. Moimenta da Beira (concelho de Viseu, 131,3 km) está fora da zona; Moimenta (freguesia de Vinhais, 75,6 km) está dentro da zona.
+
+- [Macedo de Cavaleiros](https://canalizador-norte-reparos.pt/canalizador-macedo-de-cavaleiros)
+- [Mirandela](https://canalizador-norte-reparos.pt/canalizador-mirandela)
+- [Chaves](https://canalizador-norte-reparos.pt/canalizador-chaves)
+- [Vila Real](https://canalizador-norte-reparos.pt/canalizador-vila-real)
+- [Bragança](https://canalizador-norte-reparos.pt/canalizador-braganca)
+- [Lamego](https://canalizador-norte-reparos.pt/canalizador-lamego)
+- [Mogadouro](https://canalizador-norte-reparos.pt/canalizador-mogadouro)
+- [Vinhais](https://canalizador-norte-reparos.pt/canalizador-vinhais)
+- [Peso da Régua](https://canalizador-norte-reparos.pt/canalizador-peso-da-regua)
+- [Valpaços](https://canalizador-norte-reparos.pt/canalizador-valpacos)
+- [Carrazeda de Ansiães](https://canalizador-norte-reparos.pt/canalizador-carrazeda-de-ansiaes)
+- [Alfândega da Fé](https://canalizador-norte-reparos.pt/canalizador-alfandega-da-fe)
+- [Vila Flor](https://canalizador-norte-reparos.pt/canalizador-vila-flor)
+- [Murça](https://canalizador-norte-reparos.pt/canalizador-murca)
+- [Alijó](https://canalizador-norte-reparos.pt/canalizador-alijo)
+- [Boticas](https://canalizador-norte-reparos.pt/canalizador-boticas)
+- [Ribeira de Pena](https://canalizador-norte-reparos.pt/canalizador-ribeira-de-pena)
+- [Vila Pouca de Aguiar](https://canalizador-norte-reparos.pt/canalizador-vila-pouca-de-aguiar)
+- [Mondim de Basto](https://canalizador-norte-reparos.pt/canalizador-mondim-de-basto)
+- [Montalegre](https://canalizador-norte-reparos.pt/canalizador-montalegre)
+- [Mesão Frio](https://canalizador-norte-reparos.pt/canalizador-mesao-frio)
+- [Sabrosa](https://canalizador-norte-reparos.pt/canalizador-sabrosa)
+- [Armamar](https://canalizador-norte-reparos.pt/canalizador-armamar)
+- [Tabuaço](https://canalizador-norte-reparos.pt/canalizador-tabuaco)
+- [Vimioso](https://canalizador-norte-reparos.pt/canalizador-vimioso)
+- [Esquentador em Armamar](https://canalizador-norte-reparos.pt/canalizador-esquentador-armamar)
+- [Lalim](https://canalizador-norte-reparos.pt/canalizador-lalim)
+
+Última atualização: 2026-12-01

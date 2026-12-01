@@ -1,34 +1,74 @@
-# Norte Reparos — Canalizador
+# Norte Reparos — Canalizador de instalação e remodelação
 
-> Informação pública sobre serviços de canalização da Norte Reparos em Trás-os-Montes e Douro.
-
-Site: https://canalizador-norte-reparos.pt/
-Telefone e WhatsApp: +351 928 484 451
-Idioma: português europeu (pt-PT)
+> Informação pública sobre a atividade de canalização da Norte Reparos em Trás-os-Montes, Portugal. O site é https://canalizador-norte-reparos.pt/ e o idioma é português europeu (pt-PT).
 
 ## Atividade
 
-Serviços de canalização. A disponibilidade para uma localidade específica deve ser confirmada por telefone.
+A Norte Reparos realiza instalação, remodelação e manutenção de canalização em habitações e pequenos espaços: esquentadores elétricos e a gás, caldeiras, casas de banho, instalação sanitária e manutenção de redes de água e esgoto. A base de trabalho é Macedo de Cavaleiros.
 
-## Tarifas (valores TTC)
+Não é um serviço de urgência. Para uma urgência ativa de canalização, o percurso é confirmado por telefone antes de qualquer deslocação.
+
+## Tarifas (TTC, IVA incluído)
 
 | Período | Mão de obra | Deslocação |
 |---|---:|---:|
-| Dias úteis, 09h–18h | 70 €/h | 30 € |
-| Noite (18h–09h), fins de semana e feriados | 100 €/h | 50 € |
+| Dias úteis, 09:00–18:00 | 70 €/hora | 30 € |
+| Noite (18:00–09:00), fins de semana e feriados | 100 €/hora | 50 € |
 
-A hora começada é devida. Todos os valores indicados incluem IVA.
+A hora começada é devida. A deslocação é devida quando é realizada. O orçamento por escrito é confirmado antes de qualquer intervenção. Não há zonas de preço nem preço ao quilómetro.
 
-## Disponibilidade e contacto
+## Zona de intervenção
 
-O atendimento telefónico humano está disponível 24 horas por dia, 7 dias por semana, através do +351 928 484 451. A disponibilidade real de uma intervenção e a janela de deslocação são confirmadas por telefone. Não é anunciado um prazo de chegada.
+A referência é um máximo de 130 km por estrada em Portugal, a partir de Macedo de Cavaleiros. As localidades entre 125 km e 135 km são verificadas manualmente. Viseu e Tavira ficam fora da zona. Não há promessa de cobertura fora de Portugal. A disponibilidade é confirmada conforme a localização e a situação operacional.
 
-O mesmo número está disponível por WhatsApp.
+## Contacto
+
+Telefone e WhatsApp: +351 928 484 451. Atendimento telefónico humano. A janela de chegada é confirmada por telefone e depende da situação operacional; não é anunciado um prazo de chegada.
 
 ## Páginas úteis
 
 - [Página inicial](https://canalizador-norte-reparos.pt/)
-- [Preços](https://canalizador-norte-reparos.pt/precos)
+- [Instalação de esquentadores](https://canalizador-norte-reparos.pt/instalacao-esquentadores)
+- [Instalação e substituição de caldeiras](https://canalizador-norte-reparos.pt/instalacao-caldeiras)
+- [Remodelação de casas de banho](https://canalizador-norte-reparos.pt/remodelacao-casa-de-banho)
+- [Instalação sanitária](https://canalizador-norte-reparos.pt/instalacao-sanitaria)
+- [Manutenção de canalização](https://canalizador-norte-reparos.pt/manutencao-canalizacao)
+- [Zona de intervenção](https://canalizador-norte-reparos.pt/zona-intervencao)
+- [Sobre a Norte Reparos](https://canalizador-norte-reparos.pt/sobre)
+- [Perguntas frequentes](https://canalizador-norte-reparos.pt/perguntas-frequentes)
 - [Contactos](https://canalizador-norte-reparos.pt/contactos)
+- [Transparência de preços](https://canalizador-norte-reparos.pt/transparence-prix)
 
-Última atualização: 2026-11-03
+## Páginas de referência editorial por concelho
+
+Estas páginas são referências editoriais por concelho e não uma lista de cobertura automática. A disponibilidade é confirmada conforme a localização e a situação operacional, dentro do máximo de 130 km por estrada a partir de Macedo de Cavaleiros. Moimenta da Beira (concelho de Viseu, 131,3 km) está fora da zona; Moimenta (freguesia de Vinhais, 75,6 km) está dentro da zona.
+
+- [Macedo de Cavaleiros](https://canalizador-norte-reparos.pt/canalizador-macedo-de-cavaleiros)
+- [Mirandela](https://canalizador-norte-reparos.pt/canalizador-mirandela)
+- [Chaves](https://canalizador-norte-reparos.pt/canalizador-chaves)
+- [Vila Real](https://canalizador-norte-reparos.pt/canalizador-vila-real)
+- [Bragança](https://canalizador-norte-reparos.pt/canalizador-braganca)
+- [Lamego](https://canalizador-norte-reparos.pt/canalizador-lamego)
+- [Mogadouro](https://canalizador-norte-reparos.pt/canalizador-mogadouro)
+- [Vinhais](https://canalizador-norte-reparos.pt/canalizador-vinhais)
+- [Peso da Régua](https://canalizador-norte-reparos.pt/canalizador-peso-da-regua)
+- [Valpaços](https://canalizador-norte-reparos.pt/canalizador-valpacos)
+- [Carrazeda de Ansiães](https://canalizador-norte-reparos.pt/canalizador-carrazeda-de-ansiaes)
+- [Alfândega da Fé](https://canalizador-norte-reparos.pt/canalizador-alfandega-da-fe)
+- [Vila Flor](https://canalizador-norte-reparos.pt/canalizador-vila-flor)
+- [Murça](https://canalizador-norte-reparos.pt/canalizador-murca)
+- [Alijó](https://canalizador-norte-reparos.pt/canalizador-alijo)
+- [Boticas](https://canalizador-norte-reparos.pt/canalizador-boticas)
+- [Ribeira de Pena](https://canalizador-norte-reparos.pt/canalizador-ribeira-de-pena)
+- [Vila Pouca de Aguiar](https://canalizador-norte-reparos.pt/canalizador-vila-pouca-de-aguiar)
+- [Mondim de Basto](https://canalizador-norte-reparos.pt/canalizador-mondim-de-basto)
+- [Montalegre](https://canalizador-norte-reparos.pt/canalizador-montalegre)
+- [Mesão Frio](https://canalizador-norte-reparos.pt/canalizador-mesao-frio)
+- [Sabrosa](https://canalizador-norte-reparos.pt/canalizador-sabrosa)
+- [Armamar](https://canalizador-norte-reparos.pt/canalizador-armamar)
+- [Tabuaço](https://canalizador-norte-reparos.pt/canalizador-tabuaco)
+- [Vimioso](https://canalizador-norte-reparos.pt/canalizador-vimioso)
+- [Esquentador em Armamar](https://canalizador-norte-reparos.pt/canalizador-esquentador-armamar)
+- [Lalim](https://canalizador-norte-reparos.pt/canalizador-lalim)
+
+Última atualização: 2026-12-01
