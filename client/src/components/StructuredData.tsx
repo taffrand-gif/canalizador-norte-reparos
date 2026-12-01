@@ -24,13 +24,13 @@ export default function StructuredData() {
  const citiesServed = [
  // Proximidade Macedo (<20km)
  "Trás-os-Montes", "Alfândega da Fé", "Carrazeda de Ansiães", "Vila Flor",
- // Raio 20-40km
+ // Proximidade 20-40km
  "Mirandela", "Bragança", "Vimioso", "Valpaços", "Murça", "Torre de Moncorvo", "Mogadouro", "Vinhais",
- // Raio 40-60km
+ // Proximidade 40-60km
  "Freixo de Espada à Cinta", "Miranda do Douro",
- // Raio 60-90km
+ // Proximidade 60-90km
  "Chaves", "Vila Real", "Montalegre", "Boticas", "Alijó", "Sabrosa", "Ribeira de Pena", "Vila Pouca de Aguiar",
- // Raio 90-130km
+ // Proximidade 90-130km
 	 "Lamego", "Peso da Régua", "Mesão Frio", "Tabuaço", "Armamar",
  "Vila Nova de Foz Côa", "Sernancelhe", "Penedono", "São João da Pesqueira", "Mondim de Basto"
  ];
@@ -304,7 +304,7 @@ export default function StructuredData() {
  "name": `Qual é o horário de atendimento do ${config.serviceType}?`,
  "acceptedAnswer": {
  "@type": "Answer",
- "text": "Atendimento por telefone durante o horário comercial. Para questões urgentes fora de horário, deixe mensagem e respondemos assim que possível."
+ "text": "Atendimento por telefone durante o horário comercial. Fora de horário, deixe mensagem e respondemos assim que possível."
  }
  },
  {
@@ -320,7 +320,7 @@ export default function StructuredData() {
  "name": "Qual é a zona de cobertura?",
  "acceptedAnswer": {
  "@type": "Answer",
- "text": "Cobrimos toda a região de Trás-os-Montes num raio de 130 km, incluindo Bragança, Mirandela, Miranda do Douro, Vinhais, Chaves, Vila Real, Mogadouro, Torre de Moncorvo, Freixo de Espada à Cinta, Valpaços e Alfândega da Fé."
+ "text": "Trabalhamos até 130 km por estrada desde Macedo de Cavaleiros, incluindo Bragança, Mirandela, Miranda do Douro, Vinhais, Chaves, Vila Real, Mogadouro, Torre de Moncorvo, Freixo de Espada à Cinta, Valpaços e Alfândega da Fé. A disponibilidade é confirmada conforme a localização e a situação operacional."
  }
  },
  {

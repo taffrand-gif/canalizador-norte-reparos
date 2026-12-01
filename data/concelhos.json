@@ -1,0 +1,354 @@
+[
+  {
+    "slug": "macedo-de-cavaleiros",
+    "name": "Macedo de Cavaleiros",
+    "route_km": 10.4,
+    "indexable": true,
+    "priority_110": true,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "mirandela",
+    "name": "Mirandela",
+    "route_km": 28.3,
+    "indexable": true,
+    "priority_110": true,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "alfandega-da-fe",
+    "name": "Alfândega da Fé",
+    "route_km": 30.4,
+    "indexable": true,
+    "priority_110": true,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "vila-flor",
+    "name": "Vila Flor",
+    "route_km": 38.7,
+    "indexable": true,
+    "priority_110": true,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "braganca",
+    "name": "Bragança",
+    "route_km": 42.5,
+    "indexable": true,
+    "priority_110": true,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "carrazeda-de-ansiaes",
+    "name": "Carrazeda de Ansiães",
+    "route_km": 52.2,
+    "indexable": true,
+    "priority_110": true,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "mogadouro",
+    "name": "Mogadouro",
+    "route_km": 52.7,
+    "indexable": true,
+    "priority_110": true,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "valpacos",
+    "name": "Valpaços",
+    "route_km": 52.7,
+    "indexable": true,
+    "priority_110": true,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "vinhais",
+    "name": "Vinhais",
+    "route_km": 55.1,
+    "indexable": true,
+    "priority_110": true,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "murca",
+    "name": "Murça",
+    "route_km": 56.8,
+    "indexable": true,
+    "priority_110": true,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "torre-de-moncorvo",
+    "name": "Torre de Moncorvo",
+    "route_km": 62.9,
+    "indexable": true,
+    "priority_110": true,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "vimioso",
+    "name": "Vimioso",
+    "route_km": 66.4,
+    "indexable": true,
+    "priority_110": true,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "vila-nova-de-foz-coa",
+    "name": "Vila Nova de Foz Côa",
+    "route_km": 68.4,
+    "indexable": true,
+    "priority_110": true,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "chaves",
+    "name": "Chaves",
+    "route_km": 69.0,
+    "indexable": true,
+    "priority_110": true,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "alijo",
+    "name": "Alijó",
+    "route_km": 72.5,
+    "indexable": true,
+    "priority_110": true,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "sabrosa",
+    "name": "Sabrosa",
+    "route_km": 80.9,
+    "indexable": true,
+    "priority_110": true,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "vila-real",
+    "name": "Vila Real",
+    "route_km": 86.5,
+    "indexable": true,
+    "priority_110": true,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "meda",
+    "name": "Mêda",
+    "route_km": 88.2,
+    "indexable": true,
+    "priority_110": true,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "miranda-do-douro",
+    "name": "Miranda do Douro",
+    "route_km": 89.8,
+    "indexable": true,
+    "priority_110": true,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "vila-pouca-de-aguiar",
+    "name": "Vila Pouca de Aguiar",
+    "route_km": 91.3,
+    "indexable": true,
+    "priority_110": true,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "freixo-de-espada-a-cinta",
+    "name": "Freixo de Espada à Cinta",
+    "route_km": 91.6,
+    "indexable": true,
+    "priority_110": true,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "penedono",
+    "name": "Penedono",
+    "route_km": 97.9,
+    "indexable": true,
+    "priority_110": true,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "figueira-de-castelo-rodrigo",
+    "name": "Figueira de Castelo Rodrigo",
+    "route_km": 99.2,
+    "indexable": true,
+    "priority_110": true,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "sao-joao-da-pesqueira",
+    "name": "São João da Pesqueira",
+    "route_km": 100.3,
+    "indexable": true,
+    "priority_110": true,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "peso-da-regua",
+    "name": "Peso da Régua",
+    "route_km": 100.8,
+    "indexable": true,
+    "priority_110": true,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "boticas",
+    "name": "Boticas",
+    "route_km": 100.0,
+    "indexable": true,
+    "priority_110": true,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "pinhel",
+    "name": "Pinhel",
+    "route_km": 103.7,
+    "indexable": true,
+    "priority_110": true,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "santa-marta-de-penaguiao",
+    "name": "Santa Marta de Penaguião",
+    "route_km": 103.4,
+    "indexable": true,
+    "priority_110": true,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "trancoso",
+    "name": "Trancoso",
+    "route_km": 104.9,
+    "indexable": true,
+    "priority_110": true,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "tabuaco",
+    "name": "Tabuaço",
+    "route_km": 106.2,
+    "indexable": true,
+    "priority_110": true,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "lamego",
+    "name": "Lamego",
+    "route_km": 111.3,
+    "indexable": true,
+    "priority_110": false,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "armamar",
+    "name": "Armamar",
+    "route_km": 112.5,
+    "indexable": true,
+    "priority_110": false,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "mesao-frio",
+    "name": "Mesão Frio",
+    "route_km": 113.2,
+    "indexable": true,
+    "priority_110": false,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "montalegre",
+    "name": "Montalegre",
+    "route_km": 113.2,
+    "indexable": true,
+    "priority_110": false,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "sernancelhe",
+    "name": "Sernancelhe",
+    "route_km": 116.9,
+    "indexable": true,
+    "priority_110": false,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "tarouca",
+    "name": "Tarouca",
+    "route_km": 117.6,
+    "indexable": true,
+    "priority_110": false,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "amarante",
+    "name": "Amarante",
+    "route_km": 118.3,
+    "indexable": true,
+    "priority_110": false,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "ribeira-de-pena",
+    "name": "Ribeira de Pena",
+    "route_km": 120.4,
+    "indexable": true,
+    "priority_110": false,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "almeida",
+    "name": "Almeida",
+    "route_km": 121.3,
+    "indexable": true,
+    "priority_110": false,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "celorico-da-beira",
+    "name": "Celorico da Beira",
+    "route_km": 122.4,
+    "indexable": true,
+    "priority_110": false,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "guarda",
+    "name": "Guarda",
+    "route_km": 123.6,
+    "indexable": true,
+    "priority_110": false,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "aguiar-da-beira",
+    "name": "Aguiar da Beira",
+    "route_km": 125.0,
+    "indexable": true,
+    "priority_110": false,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "fornos-de-algodres",
+    "name": "Fornos de Algodres",
+    "route_km": 127.0,
+    "indexable": true,
+    "priority_110": false,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  },
+  {
+    "slug": "mondim-de-basto",
+    "name": "Mondim de Basto",
+    "route_km": 129.3,
+    "indexable": true,
+    "priority_110": false,
+    "source": "CONCELHOS-ZONE-2026-12-01.md"
+  }
+]
