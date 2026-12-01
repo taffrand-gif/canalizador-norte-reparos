@@ -1689,6 +1689,26 @@
   ],
   "redirects": [
     {
+      "source": "/paa/canalizador-mêda-fossa-septica",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-mêda-fossa-septica.html",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-alijó-fossa-septica",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/paa/canalizador-alijó-fossa-septica.html",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
       "source": "/canalizador-baldos",
       "destination": "/",
       "statusCode": 410

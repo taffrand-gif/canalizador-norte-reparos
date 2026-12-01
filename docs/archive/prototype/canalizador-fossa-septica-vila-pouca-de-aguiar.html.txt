@@ -89,7 +89,7 @@ details.faq p{margin-top:.6rem;color:#222;font-weight:400}
 <ul>
 <li><strong>Experiência comprovada:</strong> em serviço técnico</li>
 <li><strong>Equipamento profissional:</strong> câmara térmica FLIR, localizador acústico Ridgid, manómetros digitais</li>
-<li><strong>Certificações:</strong> seguro de responsabilidade civil 500.000€</li>
+<li><strong>Certificações:</strong> seguro de responsabilidade civil 50.000€</li>
 <li><strong>Preço tabelado:</strong> 55€ deslocação (Zona 5) + 65€/h mão de obra — sem surpresas</li>
 <li><strong>Garantia:</strong> do fabricante nos equipamentos e peças</li>
 </ul>
