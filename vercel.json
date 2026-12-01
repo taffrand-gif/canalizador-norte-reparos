@@ -1689,6 +1689,16 @@
   ],
   "redirects": [
     {
+      "source": "/sitemap-plain.xml",
+      "destination": "/sitemap.xml",
+      "statusCode": 301
+    },
+    {
+      "source": "/sitemap-extra.xml",
+      "destination": "/sitemap.xml",
+      "statusCode": 301
+    },
+    {
       "source": "/contacto.html",
       "destination": "/contactos",
       "statusCode": 301
