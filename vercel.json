@@ -1689,6 +1689,2431 @@
   ],
   "redirects": [
     {
+      "source": "/desentupimento-mogadouro",
+      "destination": "/canalizador-desentupimento-mogadouro",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-mogadouro.html",
+      "destination": "/canalizador-desentupimento-mogadouro",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-valpacos",
+      "destination": "/canalizador-desentupimento-valpacos",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-valpacos.html",
+      "destination": "/canalizador-desentupimento-valpacos",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-sao-cosmado",
+      "destination": "/canalizador-desentupimento-sao-cosmado",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-sao-cosmado.html",
+      "destination": "/canalizador-desentupimento-sao-cosmado",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-mesao-frio",
+      "destination": "/canalizador-esquentador-mesao-frio",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-mesao-frio.html",
+      "destination": "/canalizador-esquentador-mesao-frio",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-alijo",
+      "destination": "/canalizador-fuga-agua-alijo",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-alijo.html",
+      "destination": "/canalizador-fuga-agua-alijo",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-figueira-de-castelo-rodrigo",
+      "destination": "/canalizador-esquentador-figueira-de-castelo-rodrigo",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-figueira-de-castelo-rodrigo.html",
+      "destination": "/canalizador-esquentador-figueira-de-castelo-rodrigo",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizacao-nova-alfandega",
+      "destination": "/canalizador-canalizacao-nova-alfandega-da-fe",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizacao-nova-alfandega.html",
+      "destination": "/canalizador-canalizacao-nova-alfandega-da-fe",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-vila-real",
+      "destination": "/canalizador-desentupimento-vila-real",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-vila-real.html",
+      "destination": "/canalizador-desentupimento-vila-real",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizacao-nova-lamego",
+      "destination": "/canalizador-canalizacao-nova-lamego",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizacao-nova-lamego.html",
+      "destination": "/canalizador-canalizacao-nova-lamego",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizacao-nova-chaves",
+      "destination": "/canalizador-canalizacao-nova-chaves",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizacao-nova-chaves.html",
+      "destination": "/canalizador-canalizacao-nova-chaves",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-lamego",
+      "destination": "/canalizador-esquentador-lamego",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-lamego.html",
+      "destination": "/canalizador-esquentador-lamego",
+      "statusCode": 301
+    },
+    {
+      "source": "/perguntas-frequentes-canalizador-alfandega-fe",
+      "destination": "/perguntas-frequentes-canalizador-alfandega-da-fe",
+      "statusCode": 301
+    },
+    {
+      "source": "/perguntas-frequentes-canalizador-alfandega-fe.html",
+      "destination": "/perguntas-frequentes-canalizador-alfandega-da-fe",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-vilar-de-macada",
+      "destination": "/canalizador-esquentador-vilar-de-macada",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-vilar-de-macada.html",
+      "destination": "/canalizador-esquentador-vilar-de-macada",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizacao-nova-vila-real",
+      "destination": "/canalizador-canalizacao-nova-vila-real",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizacao-nova-vila-real.html",
+      "destination": "/canalizador-canalizacao-nova-vila-real",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-vila-pouca-de-aguiar",
+      "destination": "/canalizador-desentupimento-vila-pouca-de-aguiar",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-vila-pouca-de-aguiar.html",
+      "destination": "/canalizador-desentupimento-vila-pouca-de-aguiar",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizador-moucos",
+      "destination": "/canalizador-mou%C3%A7%C3%B3s",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizador-moucos.html",
+      "destination": "/canalizador-mou%C3%A7%C3%B3s",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-montalegre",
+      "destination": "/canalizador-esquentador-montalegre",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-montalegre.html",
+      "destination": "/canalizador-esquentador-montalegre",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-moucos",
+      "destination": "/canalizador-desentupimento-moucos",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-moucos.html",
+      "destination": "/canalizador-desentupimento-moucos",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizador-freixo-de-espada-%C3%A0-cinta.html",
+      "destination": "/canalizador-freixo-espada-cinta",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizador-freixo-de-espada-a-cinta",
+      "destination": "/canalizador-freixo-espada-cinta",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizador-freixo-de-espada-a-cinta.html",
+      "destination": "/canalizador-freixo-espada-cinta",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-freixo-de-espada-a-cinta",
+      "destination": "/canalizador-esquentador-freixo-de-espada-a-cinta",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-freixo-de-espada-a-cinta.html",
+      "destination": "/canalizador-esquentador-freixo-de-espada-a-cinta",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-mogadouro",
+      "destination": "/canalizador-esquentador-mogadouro",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-mogadouro.html",
+      "destination": "/canalizador-esquentador-mogadouro",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-santo-estevao",
+      "destination": "/canalizador-esquentador-santo-estevao",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-santo-estevao.html",
+      "destination": "/canalizador-esquentador-santo-estevao",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-cambres",
+      "destination": "/canalizador-desentupimento-cambres",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-cambres.html",
+      "destination": "/canalizador-desentupimento-cambres",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-peso-da-regua",
+      "destination": "/canalizador-esquentador-peso-da-regua",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-peso-da-regua.html",
+      "destination": "/canalizador-esquentador-peso-da-regua",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-macedo-de-cavaleiros",
+      "destination": "/canalizador-esquentador-macedo-de-cavaleiros",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-macedo-de-cavaleiros.html",
+      "destination": "/canalizador-esquentador-macedo-de-cavaleiros",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-alijo",
+      "destination": "/canalizador-esquentador-alijo",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-alijo.html",
+      "destination": "/canalizador-esquentador-alijo",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-boticas",
+      "destination": "/canalizador-desentupimento-boticas",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-boticas.html",
+      "destination": "/canalizador-desentupimento-boticas",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-lazarim",
+      "destination": "/canalizador-desentupimento-lazarim",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-lazarim.html",
+      "destination": "/canalizador-desentupimento-lazarim",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-marialva",
+      "destination": "/canalizador-esquentador-marialva",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-marialva.html",
+      "destination": "/canalizador-esquentador-marialva",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/faq-canalizador-mirandela",
+      "destination": "/faq-canalizador-mirandela",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/faq-canalizador-mirandela.html",
+      "destination": "/faq-canalizador-mirandela",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-sao-martinho-de-anta",
+      "destination": "/canalizador-esquentador-sao-martinho-de-anta",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-sao-martinho-de-anta.html",
+      "destination": "/canalizador-esquentador-sao-martinho-de-anta",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-britiande",
+      "destination": "/canalizador-desentupimento-britiande",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-britiande.html",
+      "destination": "/canalizador-desentupimento-britiande",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-chaves",
+      "destination": "/canalizador-fuga-agua-chaves",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-chaves.html",
+      "destination": "/canalizador-fuga-agua-chaves",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-alijo",
+      "destination": "/canalizador-desentupimento-alijo",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-alijo.html",
+      "destination": "/canalizador-desentupimento-alijo",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-pinhao",
+      "destination": "/canalizador-esquentador-pinhao",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-pinhao.html",
+      "destination": "/canalizador-esquentador-pinhao",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-ribeira-de-pena",
+      "destination": "/canalizador-esquentador-ribeira-de-pena",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-ribeira-de-pena.html",
+      "destination": "/canalizador-esquentador-ribeira-de-pena",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-penedono",
+      "destination": "/canalizador-fuga-agua-penedono",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-penedono.html",
+      "destination": "/canalizador-fuga-agua-penedono",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-ervedosa-do-douro",
+      "destination": "/canalizador-desentupimento-ervedosa-do-douro",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-ervedosa-do-douro.html",
+      "destination": "/canalizador-desentupimento-ervedosa-do-douro",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-sendim",
+      "destination": "/canalizador-fuga-agua-sendim",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-sendim.html",
+      "destination": "/canalizador-fuga-agua-sendim",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-vidago",
+      "destination": "/canalizador-desentupimento-vidago",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-vidago.html",
+      "destination": "/canalizador-desentupimento-vidago",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-trevoes",
+      "destination": "/canalizador-esquentador-trevoes",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-trevoes.html",
+      "destination": "/canalizador-esquentador-trevoes",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-vila-pouca-de-aguiar",
+      "destination": "/canalizador-esquentador-vila-pouca-de-aguiar",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-vila-pouca-de-aguiar.html",
+      "destination": "/canalizador-esquentador-vila-pouca-de-aguiar",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-freixo-de-numao",
+      "destination": "/canalizador-desentupimento-freixo-de-numao",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-freixo-de-numao.html",
+      "destination": "/canalizador-desentupimento-freixo-de-numao",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-sao-joao-da-pesqueira",
+      "destination": "/canalizador-esquentador-sao-joao-da-pesqueira",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-sao-joao-da-pesqueira.html",
+      "destination": "/canalizador-esquentador-sao-joao-da-pesqueira",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-lordelo",
+      "destination": "/canalizador-desentupimento-lordelo",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-lordelo.html",
+      "destination": "/canalizador-desentupimento-lordelo",
+      "statusCode": 301
+    },
+    {
+      "source": "/perguntas-frequentes-canalizador-torre-de-moncorvo",
+      "destination": "/perguntas-frequentes-canalizador-torre-moncorvo",
+      "statusCode": 301
+    },
+    {
+      "source": "/perguntas-frequentes-canalizador-torre-de-moncorvo.html",
+      "destination": "/perguntas-frequentes-canalizador-torre-moncorvo",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-mirandela",
+      "destination": "/canalizador-esquentador-mirandela",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-mirandela.html",
+      "destination": "/canalizador-esquentador-mirandela",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-sernancelhe",
+      "destination": "/canalizador-esquentador-sernancelhe",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-sernancelhe.html",
+      "destination": "/canalizador-esquentador-sernancelhe",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-sendim",
+      "destination": "/canalizador-desentupimento-sendim",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-sendim.html",
+      "destination": "/canalizador-desentupimento-sendim",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-britiande",
+      "destination": "/canalizador-esquentador-britiande",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-britiande.html",
+      "destination": "/canalizador-esquentador-britiande",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-armamar",
+      "destination": "/canalizador-esquentador-armamar",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-armamar.html",
+      "destination": "/canalizador-esquentador-armamar",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-sao-joao-da-pesqueira",
+      "destination": "/canalizador-desentupimento-sao-joao-da-pesqueira",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-sao-joao-da-pesqueira.html",
+      "destination": "/canalizador-desentupimento-sao-joao-da-pesqueira",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-santa-marta-de-penaguiao",
+      "destination": "/canalizador-esquentador-santa-marta-de-penaguiao",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-santa-marta-de-penaguiao.html",
+      "destination": "/canalizador-esquentador-santa-marta-de-penaguiao",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-freixo-espada-cinta",
+      "destination": "/canalizador-fuga-agua-freixo-de-espada-a-cinta",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-freixo-espada-cinta.html",
+      "destination": "/canalizador-fuga-agua-freixo-de-espada-a-cinta",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-vila-pouca-aguiar",
+      "destination": "/canalizador-fuga-agua-vila-pouca-de-aguiar",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-vila-pouca-aguiar.html",
+      "destination": "/canalizador-fuga-agua-vila-pouca-de-aguiar",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-sao-cosmado",
+      "destination": "/canalizador-esquentador-sao-cosmado",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-sao-cosmado.html",
+      "destination": "/canalizador-esquentador-sao-cosmado",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-peso-da-regua",
+      "destination": "/canalizador-desentupimento-peso-da-regua",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-peso-da-regua.html",
+      "destination": "/canalizador-desentupimento-peso-da-regua",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-favaios",
+      "destination": "/canalizador-esquentador-favaios",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-favaios.html",
+      "destination": "/canalizador-esquentador-favaios",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-vinhais",
+      "destination": "/canalizador-esquentador-vinhais",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-vinhais.html",
+      "destination": "/canalizador-esquentador-vinhais",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-argozelo",
+      "destination": "/canalizador-desentupimento-argozelo",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-argozelo.html",
+      "destination": "/canalizador-desentupimento-argozelo",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-alfandega-da-fe",
+      "destination": "/canalizador-esquentador-alfandega-da-fe",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-alfandega-da-fe.html",
+      "destination": "/canalizador-esquentador-alfandega-da-fe",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-vilarandelo",
+      "destination": "/canalizador-desentupimento-vilarandelo",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-vilarandelo.html",
+      "destination": "/canalizador-desentupimento-vilarandelo",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizador-carrazeda-de-ansiaes",
+      "destination": "/canalizador-carrazeda-de-ansi%C3%A3es",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizador-carrazeda-de-ansiaes.html",
+      "destination": "/canalizador-carrazeda-de-ansi%C3%A3es",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-pedras-salgadas",
+      "destination": "/canalizador-esquentador-pedras-salgadas",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-pedras-salgadas.html",
+      "destination": "/canalizador-esquentador-pedras-salgadas",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-sanfins-do-douro",
+      "destination": "/canalizador-esquentador-sanfins-do-douro",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-sanfins-do-douro.html",
+      "destination": "/canalizador-esquentador-sanfins-do-douro",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-sabrosa",
+      "destination": "/canalizador-esquentador-sabrosa",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-sabrosa.html",
+      "destination": "/canalizador-esquentador-sabrosa",
+      "statusCode": 301
+    },
+    {
+      "source": "/instalacao-casa-banho-alfandega",
+      "destination": "/instalacao-casa-banho-alfandega-fe",
+      "statusCode": 301
+    },
+    {
+      "source": "/instalacao-casa-banho-alfandega.html",
+      "destination": "/instalacao-casa-banho-alfandega-fe",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-valpacos",
+      "destination": "/canalizador-esquentador-valpacos",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-valpacos.html",
+      "destination": "/canalizador-esquentador-valpacos",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-torre-moncorvo",
+      "destination": "/canalizador-fuga-agua-torre-de-moncorvo",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-torre-moncorvo.html",
+      "destination": "/canalizador-fuga-agua-torre-de-moncorvo",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-carrazeda-de-ansiaes",
+      "destination": "/canalizador-esquentador-carrazeda-de-ansiaes",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-carrazeda-de-ansiaes.html",
+      "destination": "/canalizador-esquentador-carrazeda-de-ansiaes",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-vimioso",
+      "destination": "/canalizador-desentupimento-vimioso",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-vimioso.html",
+      "destination": "/canalizador-desentupimento-vimioso",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-mondim-da-beira",
+      "destination": "/canalizador-esquentador-mondim-da-beira",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-mondim-da-beira.html",
+      "destination": "/canalizador-esquentador-mondim-da-beira",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-tabuaco",
+      "destination": "/canalizador-fuga-agua-tabuaco",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-tabuaco.html",
+      "destination": "/canalizador-fuga-agua-tabuaco",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizador-campo-de-viboras",
+      "destination": "/canalizador-campo-de-v%C3%ADboras",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizador-campo-de-viboras.html",
+      "destination": "/canalizador-campo-de-v%C3%ADboras",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-vinhais",
+      "destination": "/canalizador-fuga-agua-vinhais",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-vinhais.html",
+      "destination": "/canalizador-fuga-agua-vinhais",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-cedovim",
+      "destination": "/canalizador-desentupimento-cedovim",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-cedovim.html",
+      "destination": "/canalizador-desentupimento-cedovim",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-tabuaco",
+      "destination": "/canalizador-esquentador-tabuaco",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-tabuaco.html",
+      "destination": "/canalizador-esquentador-tabuaco",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizacao-nova-miranda-douro",
+      "destination": "/canalizador-canalizacao-nova-miranda-do-douro",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizacao-nova-miranda-douro.html",
+      "destination": "/canalizador-canalizacao-nova-miranda-do-douro",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizacao-nova-braganca",
+      "destination": "/canalizador-canalizacao-nova-braganca",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizacao-nova-braganca.html",
+      "destination": "/canalizador-canalizacao-nova-braganca",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-torre-de-moncorvo",
+      "destination": "/canalizador-esquentador-torre-de-moncorvo",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-torre-de-moncorvo.html",
+      "destination": "/canalizador-esquentador-torre-de-moncorvo",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-braganca",
+      "destination": "/canalizador-fuga-agua-braganca",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-braganca.html",
+      "destination": "/canalizador-fuga-agua-braganca",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-alfandega-fe",
+      "destination": "/canalizador-fuga-agua-alfandega-da-fe",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-alfandega-fe.html",
+      "destination": "/canalizador-fuga-agua-alfandega-da-fe",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-foz-coa",
+      "destination": "/canalizador-fuga-agua-vila-nova-de-foz-coa",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-foz-coa.html",
+      "destination": "/canalizador-fuga-agua-vila-nova-de-foz-coa",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-armamar",
+      "destination": "/canalizador-fuga-agua-armamar",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-armamar.html",
+      "destination": "/canalizador-fuga-agua-armamar",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-argozelo",
+      "destination": "/canalizador-esquentador-argozelo",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-argozelo.html",
+      "destination": "/canalizador-esquentador-argozelo",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-miranda-do-douro",
+      "destination": "/canalizador-desentupimento-miranda-do-douro",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-miranda-do-douro.html",
+      "destination": "/canalizador-desentupimento-miranda-do-douro",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-marialva",
+      "destination": "/canalizador-desentupimento-marialva",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-marialva.html",
+      "destination": "/canalizador-desentupimento-marialva",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-mirandela",
+      "destination": "/canalizador-desentupimento-mirandela",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-mirandela.html",
+      "destination": "/canalizador-desentupimento-mirandela",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-vila-flor",
+      "destination": "/canalizador-fuga-agua-vila-flor",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-vila-flor.html",
+      "destination": "/canalizador-fuga-agua-vila-flor",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-ribeira-pena",
+      "destination": "/canalizador-fuga-agua-ribeira-de-pena",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-ribeira-pena.html",
+      "destination": "/canalizador-fuga-agua-ribeira-de-pena",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizador-failde",
+      "destination": "/canalizador-fa%C3%ADlde",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizador-failde.html",
+      "destination": "/canalizador-fa%C3%ADlde",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-tarouca",
+      "destination": "/canalizador-esquentador-tarouca",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-tarouca.html",
+      "destination": "/canalizador-esquentador-tarouca",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizador-alijo",
+      "destination": "/canalizador-alij%C3%B3",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizador-alijo.html",
+      "destination": "/canalizador-alij%C3%B3",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alij%C3%B3-orcamento-gratis",
+      "destination": "/canalizador-alij%C3%B3",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alij%C3%B3-orcamento-gratis.html",
+      "destination": "/canalizador-alij%C3%B3",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-orcamento-gratis",
+      "destination": "/canalizador-alij%C3%B3",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-orcamento-gratis.html",
+      "destination": "/canalizador-alij%C3%B3",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alij%C3%B3-24-horas",
+      "destination": "/canalizador-alij%C3%B3",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alij%C3%B3-24-horas.html",
+      "destination": "/canalizador-alij%C3%B3",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-24-horas",
+      "destination": "/canalizador-alij%C3%B3",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-24-horas.html",
+      "destination": "/canalizador-alij%C3%B3",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-sabrosa",
+      "destination": "/canalizador-fuga-agua-sabrosa",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-sabrosa.html",
+      "destination": "/canalizador-fuga-agua-sabrosa",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-almendra",
+      "destination": "/canalizador-esquentador-almendra",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-almendra.html",
+      "destination": "/canalizador-esquentador-almendra",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-sendim",
+      "destination": "/canalizador-esquentador-sendim",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-sendim.html",
+      "destination": "/canalizador-esquentador-sendim",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-vilarandelo",
+      "destination": "/canalizador-esquentador-vilarandelo",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-vilarandelo.html",
+      "destination": "/canalizador-esquentador-vilarandelo",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-boticas",
+      "destination": "/canalizador-esquentador-boticas",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-boticas.html",
+      "destination": "/canalizador-esquentador-boticas",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-penedono",
+      "destination": "/canalizador-esquentador-penedono",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-penedono.html",
+      "destination": "/canalizador-esquentador-penedono",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-carrazedo-de-montenegro",
+      "destination": "/canalizador-desentupimento-carrazedo-de-montenegro",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-carrazedo-de-montenegro.html",
+      "destination": "/canalizador-desentupimento-carrazedo-de-montenegro",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-trevoes",
+      "destination": "/canalizador-desentupimento-trevoes",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-trevoes.html",
+      "destination": "/canalizador-desentupimento-trevoes",
+      "statusCode": 301
+    },
+    {
+      "source": "/instalacao-casa-banho-macedo",
+      "destination": "/instalacao-casa-banho-macedo-cavaleiros",
+      "statusCode": 301
+    },
+    {
+      "source": "/instalacao-casa-banho-macedo.html",
+      "destination": "/instalacao-casa-banho-macedo-cavaleiros",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-lalim",
+      "destination": "/canalizador-esquentador-lalim",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-lalim.html",
+      "destination": "/canalizador-esquentador-lalim",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-lalim",
+      "destination": "/canalizador-desentupimento-lalim",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-lalim.html",
+      "destination": "/canalizador-desentupimento-lalim",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-torre-de-dona-chama",
+      "destination": "/canalizador-esquentador-torre-de-dona-chama",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-torre-de-dona-chama.html",
+      "destination": "/canalizador-esquentador-torre-de-dona-chama",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-vidago",
+      "destination": "/canalizador-esquentador-vidago",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-vidago.html",
+      "destination": "/canalizador-esquentador-vidago",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-carrazeda-ansiaes",
+      "destination": "/canalizador-fuga-agua-carrazeda-de-ansiaes",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-carrazeda-ansiaes.html",
+      "destination": "/canalizador-fuga-agua-carrazeda-de-ansiaes",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-lordelo",
+      "destination": "/canalizador-esquentador-lordelo",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-lordelo.html",
+      "destination": "/canalizador-esquentador-lordelo",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-carrazeda-de-ansiaes",
+      "destination": "/canalizador-desentupimento-carrazeda-de-ansiaes",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-carrazeda-de-ansiaes.html",
+      "destination": "/canalizador-desentupimento-carrazeda-de-ansiaes",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-braganca",
+      "destination": "/canalizador-desentupimento-braganca",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-braganca.html",
+      "destination": "/canalizador-desentupimento-braganca",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-miranda-douro",
+      "destination": "/canalizador-fuga-agua-miranda-do-douro",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-miranda-douro.html",
+      "destination": "/canalizador-fuga-agua-miranda-do-douro",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-santa-marta-de-penaguiao",
+      "destination": "/canalizador-desentupimento-santa-marta-de-penaguiao",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-santa-marta-de-penaguiao.html",
+      "destination": "/canalizador-desentupimento-santa-marta-de-penaguiao",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizador-murca",
+      "destination": "/canalizador-mur%C3%A7a",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizador-murca.html",
+      "destination": "/canalizador-mur%C3%A7a",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-cambres",
+      "destination": "/canalizador-esquentador-cambres",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-cambres.html",
+      "destination": "/canalizador-esquentador-cambres",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimentos-miranda-douro",
+      "destination": "/desentupimentos-miranda-do-douro",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimentos-miranda-douro.html",
+      "destination": "/desentupimentos-miranda-do-douro",
+      "statusCode": 301
+    },
+    {
+      "source": "/reparar-vs-substituir-canalizacao",
+      "destination": "/reparar-vs-substituir-canaliza%C3%A7%C3%A3o",
+      "statusCode": 301
+    },
+    {
+      "source": "/reparar-vs-substituir-canalizacao.html",
+      "destination": "/reparar-vs-substituir-canaliza%C3%A7%C3%A3o",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizador-miranda-douro",
+      "destination": "/canalizador-miranda-do-douro",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizador-miranda-douro.html",
+      "destination": "/canalizador-miranda-do-douro",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-izeda",
+      "destination": "/canalizador-esquentador-izeda",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-izeda.html",
+      "destination": "/canalizador-esquentador-izeda",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-izeda",
+      "destination": "/canalizador-desentupimento-izeda",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-izeda.html",
+      "destination": "/canalizador-desentupimento-izeda",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-vila-franca-das-naves",
+      "destination": "/canalizador-desentupimento-vila-franca-das-naves",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-vila-franca-das-naves.html",
+      "destination": "/canalizador-desentupimento-vila-franca-das-naves",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-lamego",
+      "destination": "/canalizador-fuga-agua-lamego",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-lamego.html",
+      "destination": "/canalizador-fuga-agua-lamego",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-montalegre",
+      "destination": "/canalizador-fuga-agua-montalegre",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-montalegre.html",
+      "destination": "/canalizador-fuga-agua-montalegre",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-lazarim",
+      "destination": "/canalizador-esquentador-lazarim",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-lazarim.html",
+      "destination": "/canalizador-esquentador-lazarim",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-boticas",
+      "destination": "/canalizador-fuga-agua-boticas",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-boticas.html",
+      "destination": "/canalizador-fuga-agua-boticas",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-vila-flor",
+      "destination": "/canalizador-desentupimento-vila-flor",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-vila-flor.html",
+      "destination": "/canalizador-desentupimento-vila-flor",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-macedo-cavaleiros",
+      "destination": "/canalizador-fuga-agua-macedo-de-cavaleiros",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-macedo-cavaleiros.html",
+      "destination": "/canalizador-fuga-agua-macedo-de-cavaleiros",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-mogadouro",
+      "destination": "/canalizador-fuga-agua-mogadouro",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-mogadouro.html",
+      "destination": "/canalizador-fuga-agua-mogadouro",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-lamego",
+      "destination": "/canalizador-desentupimento-lamego",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-lamego.html",
+      "destination": "/canalizador-desentupimento-lamego",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-mesao-frio",
+      "destination": "/canalizador-fuga-agua-mesao-frio",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-mesao-frio.html",
+      "destination": "/canalizador-fuga-agua-mesao-frio",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-almendra",
+      "destination": "/canalizador-desentupimento-almendra",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-almendra.html",
+      "destination": "/canalizador-desentupimento-almendra",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-chaves",
+      "destination": "/canalizador-esquentador-chaves",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-chaves.html",
+      "destination": "/canalizador-esquentador-chaves",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-braganca",
+      "destination": "/canalizador-esquentador-braganca",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-braganca.html",
+      "destination": "/canalizador-esquentador-braganca",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-mirandela",
+      "destination": "/canalizador-fuga-agua-mirandela",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-mirandela.html",
+      "destination": "/canalizador-fuga-agua-mirandela",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizacao-nova-torre-moncorvo",
+      "destination": "/canalizador-canalizacao-nova-torre-de-moncorvo",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizacao-nova-torre-moncorvo.html",
+      "destination": "/canalizador-canalizacao-nova-torre-de-moncorvo",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-m%C3%AAda-orcamento-gratis",
+      "destination": "/canalizador-meda",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-m%C3%AAda-orcamento-gratis.html",
+      "destination": "/canalizador-meda",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-m%C3%AAda-24-horas",
+      "destination": "/canalizador-meda",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-m%C3%AAda-24-horas.html",
+      "destination": "/canalizador-meda",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-24-horas",
+      "destination": "/canalizador-meda",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-24-horas.html",
+      "destination": "/canalizador-meda",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-orcamento-gratis",
+      "destination": "/canalizador-meda",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-orcamento-gratis.html",
+      "destination": "/canalizador-meda",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-regua",
+      "destination": "/canalizador-fuga-agua-peso-da-regua",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-regua.html",
+      "destination": "/canalizador-fuga-agua-peso-da-regua",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-montalegre",
+      "destination": "/canalizador-desentupimento-montalegre",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-montalegre.html",
+      "destination": "/canalizador-desentupimento-montalegre",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-sao-joao-pesqueira",
+      "destination": "/canalizador-fuga-agua-sao-joao-da-pesqueira",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-sao-joao-pesqueira.html",
+      "destination": "/canalizador-fuga-agua-sao-joao-da-pesqueira",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-murca",
+      "destination": "/canalizador-esquentador-murca",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-murca.html",
+      "destination": "/canalizador-esquentador-murca",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-mondim-basto",
+      "destination": "/canalizador-fuga-agua-mondim-de-basto",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-mondim-basto.html",
+      "destination": "/canalizador-fuga-agua-mondim-de-basto",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-murca",
+      "destination": "/canalizador-desentupimento-murca",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-murca.html",
+      "destination": "/canalizador-desentupimento-murca",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizador-sao-joao-da-pesqueira",
+      "destination": "/canalizador-s%C3%A3o-jo%C3%A3o-da-pesqueira",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizador-sao-joao-da-pesqueira.html",
+      "destination": "/canalizador-s%C3%A3o-jo%C3%A3o-da-pesqueira",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-penedono",
+      "destination": "/canalizador-desentupimento-penedono",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-penedono.html",
+      "destination": "/canalizador-desentupimento-penedono",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-vila-franca-das-naves",
+      "destination": "/canalizador-esquentador-vila-franca-das-naves",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-vila-franca-das-naves.html",
+      "destination": "/canalizador-esquentador-vila-franca-das-naves",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-vimioso",
+      "destination": "/canalizador-fuga-agua-vimioso",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-vimioso.html",
+      "destination": "/canalizador-fuga-agua-vimioso",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-mesao-frio",
+      "destination": "/canalizador-desentupimento-mesao-frio",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-mesao-frio.html",
+      "destination": "/canalizador-desentupimento-mesao-frio",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-salzedas",
+      "destination": "/canalizador-esquentador-salzedas",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-salzedas.html",
+      "destination": "/canalizador-esquentador-salzedas",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-macedo-de-cavaleiros",
+      "destination": "/canalizador-desentupimento-macedo-de-cavaleiros",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-macedo-de-cavaleiros.html",
+      "destination": "/canalizador-desentupimento-macedo-de-cavaleiros",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-valdigem",
+      "destination": "/canalizador-esquentador-valdigem",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-valdigem.html",
+      "destination": "/canalizador-esquentador-valdigem",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-tarouca",
+      "destination": "/canalizador-desentupimento-tarouca",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-tarouca.html",
+      "destination": "/canalizador-desentupimento-tarouca",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-sao-martinho-de-anta",
+      "destination": "/canalizador-desentupimento-sao-martinho-de-anta",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-sao-martinho-de-anta.html",
+      "destination": "/canalizador-desentupimento-sao-martinho-de-anta",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-cumieira",
+      "destination": "/canalizador-esquentador-cumieira",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-cumieira.html",
+      "destination": "/canalizador-esquentador-cumieira",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-vila-real",
+      "destination": "/canalizador-fuga-agua-vila-real",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-vila-real.html",
+      "destination": "/canalizador-fuga-agua-vila-real",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-cumieira",
+      "destination": "/canalizador-desentupimento-cumieira",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-cumieira.html",
+      "destination": "/canalizador-desentupimento-cumieira",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-murca",
+      "destination": "/canalizador-fuga-agua-murca",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-murca.html",
+      "destination": "/canalizador-fuga-agua-murca",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-valdigem",
+      "destination": "/canalizador-desentupimento-valdigem",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-valdigem.html",
+      "destination": "/canalizador-desentupimento-valdigem",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-sao-joao-de-tarouca",
+      "destination": "/canalizador-esquentador-sao-joao-de-tarouca",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-sao-joao-de-tarouca.html",
+      "destination": "/canalizador-esquentador-sao-joao-de-tarouca",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-armamar",
+      "destination": "/canalizador-desentupimento-armamar",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-armamar.html",
+      "destination": "/canalizador-desentupimento-armamar",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-tabuaco",
+      "destination": "/canalizador-desentupimento-tabuaco",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-tabuaco.html",
+      "destination": "/canalizador-desentupimento-tabuaco",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizacao-nova-vinhais",
+      "destination": "/canalizador-canalizacao-nova-vinhais",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizacao-nova-vinhais.html",
+      "destination": "/canalizador-canalizacao-nova-vinhais",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-cedovim",
+      "destination": "/canalizador-esquentador-cedovim",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-cedovim.html",
+      "destination": "/canalizador-esquentador-cedovim",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-salzedas",
+      "destination": "/canalizador-desentupimento-salzedas",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-salzedas.html",
+      "destination": "/canalizador-desentupimento-salzedas",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-vinhais",
+      "destination": "/canalizador-desentupimento-vinhais",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-vinhais.html",
+      "destination": "/canalizador-desentupimento-vinhais",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-sanfins-do-douro",
+      "destination": "/canalizador-desentupimento-sanfins-do-douro",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-sanfins-do-douro.html",
+      "destination": "/canalizador-desentupimento-sanfins-do-douro",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-favaios",
+      "destination": "/canalizador-desentupimento-favaios",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-favaios.html",
+      "destination": "/canalizador-desentupimento-favaios",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/faq-canalizador-lamego",
+      "destination": "/faq-canalizador-lamego",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/faq-canalizador-lamego.html",
+      "destination": "/faq-canalizador-lamego",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-sabrosa",
+      "destination": "/canalizador-desentupimento-sabrosa",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-sabrosa.html",
+      "destination": "/canalizador-desentupimento-sabrosa",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-vimioso",
+      "destination": "/canalizador-esquentador-vimioso",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-vimioso.html",
+      "destination": "/canalizador-esquentador-vimioso",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-valpacos",
+      "destination": "/canalizador-fuga-agua-valpacos",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-valpacos.html",
+      "destination": "/canalizador-fuga-agua-valpacos",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizacao-nova-valpacos",
+      "destination": "/canalizador-canalizacao-nova-valpacos",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizacao-nova-valpacos.html",
+      "destination": "/canalizador-canalizacao-nova-valpacos",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-moucos",
+      "destination": "/canalizador-esquentador-moucos",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-moucos.html",
+      "destination": "/canalizador-esquentador-moucos",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-pinhao",
+      "destination": "/canalizador-desentupimento-pinhao",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-pinhao.html",
+      "destination": "/canalizador-desentupimento-pinhao",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-sernancelhe",
+      "destination": "/canalizador-desentupimento-sernancelhe",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-sernancelhe.html",
+      "destination": "/canalizador-desentupimento-sernancelhe",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-ribeira-de-pena",
+      "destination": "/canalizador-desentupimento-ribeira-de-pena",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-ribeira-de-pena.html",
+      "destination": "/canalizador-desentupimento-ribeira-de-pena",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-torre-de-moncorvo",
+      "destination": "/canalizador-desentupimento-torre-de-moncorvo",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-torre-de-moncorvo.html",
+      "destination": "/canalizador-desentupimento-torre-de-moncorvo",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/faq-canalizador-vila-real",
+      "destination": "/faq-canalizador-vila-real",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/faq-canalizador-vila-real.html",
+      "destination": "/faq-canalizador-vila-real",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-freixo-de-espada-a-cinta",
+      "destination": "/canalizador-desentupimento-freixo-de-espada-a-cinta",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-freixo-de-espada-a-cinta.html",
+      "destination": "/canalizador-desentupimento-freixo-de-espada-a-cinta",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-freixo-de-numao",
+      "destination": "/canalizador-esquentador-freixo-de-numao",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-freixo-de-numao.html",
+      "destination": "/canalizador-esquentador-freixo-de-numao",
+      "statusCode": 301
+    },
+    {
+      "source": "/perguntas-frequentes-canalizador-macedo-cavaleiros",
+      "destination": "/perguntas-frequentes-canalizador-macedo-de-cavaleiros",
+      "statusCode": 301
+    },
+    {
+      "source": "/perguntas-frequentes-canalizador-macedo-cavaleiros.html",
+      "destination": "/perguntas-frequentes-canalizador-macedo-de-cavaleiros",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-sao-joao-de-tarouca",
+      "destination": "/canalizador-desentupimento-sao-joao-de-tarouca",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-sao-joao-de-tarouca.html",
+      "destination": "/canalizador-desentupimento-sao-joao-de-tarouca",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-vila-real",
+      "destination": "/canalizador-esquentador-vila-real",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-vila-real.html",
+      "destination": "/canalizador-esquentador-vila-real",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-vilar-de-macada",
+      "destination": "/canalizador-desentupimento-vilar-de-macada",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-vilar-de-macada.html",
+      "destination": "/canalizador-desentupimento-vilar-de-macada",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizacao-nova-mirandela",
+      "destination": "/canalizador-canalizacao-nova-mirandela",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizacao-nova-mirandela.html",
+      "destination": "/canalizador-canalizacao-nova-mirandela",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-ervedosa-do-douro",
+      "destination": "/canalizador-esquentador-ervedosa-do-douro",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-ervedosa-do-douro.html",
+      "destination": "/canalizador-esquentador-ervedosa-do-douro",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizador-tabuaco",
+      "destination": "/canalizador-tabua%C3%A7o",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizador-tabuaco.html",
+      "destination": "/canalizador-tabua%C3%A7o",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizacao-nova-mogadouro",
+      "destination": "/canalizador-canalizacao-nova-mogadouro",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizacao-nova-mogadouro.html",
+      "destination": "/canalizador-canalizacao-nova-mogadouro",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-alfandega-da-fe",
+      "destination": "/canalizador-desentupimento-alfandega-da-fe",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-alfandega-da-fe.html",
+      "destination": "/canalizador-desentupimento-alfandega-da-fe",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizador-alfandega-da-fe",
+      "destination": "/canalizador-alf%C3%A2ndega-da-f%C3%A9",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizador-alfandega-da-fe.html",
+      "destination": "/canalizador-alf%C3%A2ndega-da-f%C3%A9",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-figueira-de-castelo-rodrigo",
+      "destination": "/canalizador-desentupimento-figueira-de-castelo-rodrigo",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-figueira-de-castelo-rodrigo.html",
+      "destination": "/canalizador-desentupimento-figueira-de-castelo-rodrigo",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-vila-nova-de-foz-coa",
+      "destination": "/canalizador-esquentador-vila-nova-de-foz-coa",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-vila-nova-de-foz-coa.html",
+      "destination": "/canalizador-esquentador-vila-nova-de-foz-coa",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-torre-de-dona-chama",
+      "destination": "/canalizador-desentupimento-torre-de-dona-chama",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-torre-de-dona-chama.html",
+      "destination": "/canalizador-desentupimento-torre-de-dona-chama",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizador-vila-nova-foz-coa",
+      "destination": "/canalizador-vila-nova-de-foz-coa",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizador-vila-nova-foz-coa.html",
+      "destination": "/canalizador-vila-nova-de-foz-coa",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-miranda-do-douro",
+      "destination": "/canalizador-esquentador-miranda-do-douro",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-miranda-do-douro.html",
+      "destination": "/canalizador-esquentador-miranda-do-douro",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/faq-canalizador-chaves",
+      "destination": "/faq-canalizador-chaves",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/faq-canalizador-chaves.html",
+      "destination": "/faq-canalizador-chaves",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-vila-nova-de-foz-coa",
+      "destination": "/canalizador-desentupimento-vila-nova-de-foz-coa",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-vila-nova-de-foz-coa.html",
+      "destination": "/canalizador-desentupimento-vila-nova-de-foz-coa",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-sernancelhe",
+      "destination": "/canalizador-fuga-agua-sernancelhe",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-sernancelhe.html",
+      "destination": "/canalizador-fuga-agua-sernancelhe",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-chaves",
+      "destination": "/canalizador-desentupimento-chaves",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-chaves.html",
+      "destination": "/canalizador-desentupimento-chaves",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-santo-estevao",
+      "destination": "/canalizador-desentupimento-santo-estevao",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-santo-estevao.html",
+      "destination": "/canalizador-desentupimento-santo-estevao",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/faq-canalizador-vinhais",
+      "destination": "/faq-canalizador-vinhais",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/faq-canalizador-vinhais.html",
+      "destination": "/faq-canalizador-vinhais",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-carrazedo-de-montenegro",
+      "destination": "/canalizador-esquentador-carrazedo-de-montenegro",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-carrazedo-de-montenegro.html",
+      "destination": "/canalizador-esquentador-carrazedo-de-montenegro",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-vila-flor",
+      "destination": "/canalizador-esquentador-vila-flor",
+      "statusCode": 301
+    },
+    {
+      "source": "/esquentador-vila-flor.html",
+      "destination": "/canalizador-esquentador-vila-flor",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-santa-marta-penaguiao",
+      "destination": "/canalizador-fuga-agua-santa-marta-de-penaguiao",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuga-agua-santa-marta-penaguiao.html",
+      "destination": "/canalizador-fuga-agua-santa-marta-de-penaguiao",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-pedras-salgadas",
+      "destination": "/canalizador-desentupimento-pedras-salgadas",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-pedras-salgadas.html",
+      "destination": "/canalizador-desentupimento-pedras-salgadas",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-mondim-da-beira",
+      "destination": "/canalizador-desentupimento-mondim-da-beira",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-mondim-da-beira.html",
+      "destination": "/canalizador-desentupimento-mondim-da-beira",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-domingo",
+      "destination": "/paa/canalizador-m%C3%AAda-domingo",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-domingo.html",
+      "destination": "/paa/canalizador-m%C3%AAda-domingo",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-urgente",
+      "destination": "/paa/canalizador-m%C3%AAda-urgente",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-urgente.html",
+      "destination": "/paa/canalizador-m%C3%AAda-urgente",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-reparacao-esquentador",
+      "destination": "/paa/canalizador-m%C3%AAda-reparacao-esquentador",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-reparacao-esquentador.html",
+      "destination": "/paa/canalizador-m%C3%AAda-reparacao-esquentador",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-aceita-cartao",
+      "destination": "/paa/canalizador-alij%C3%B3-aceita-cartao",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-aceita-cartao.html",
+      "destination": "/paa/canalizador-alij%C3%B3-aceita-cartao",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-preco-justo",
+      "destination": "/paa/canalizador-m%C3%AAda-preco-justo",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-preco-justo.html",
+      "destination": "/paa/canalizador-m%C3%AAda-preco-justo",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-confianca",
+      "destination": "/paa/canalizador-m%C3%AAda-confianca",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-confianca.html",
+      "destination": "/paa/canalizador-m%C3%AAda-confianca",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-aceita-cartao",
+      "destination": "/paa/canalizador-m%C3%AAda-aceita-cartao",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-aceita-cartao.html",
+      "destination": "/paa/canalizador-m%C3%AAda-aceita-cartao",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-avaliar-online",
+      "destination": "/paa/canalizador-alij%C3%B3-avaliar-online",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-avaliar-online.html",
+      "destination": "/paa/canalizador-alij%C3%B3-avaliar-online",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-noite",
+      "destination": "/paa/canalizador-m%C3%AAda-noite",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-noite.html",
+      "destination": "/paa/canalizador-m%C3%AAda-noite",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-trabalha-feriado",
+      "destination": "/paa/canalizador-alij%C3%B3-trabalha-feriado",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-trabalha-feriado.html",
+      "destination": "/paa/canalizador-alij%C3%B3-trabalha-feriado",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-emergencia-domingo",
+      "destination": "/paa/canalizador-m%C3%AAda-emergencia-domingo",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-emergencia-domingo.html",
+      "destination": "/paa/canalizador-m%C3%AAda-emergencia-domingo",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-fuga-agua",
+      "destination": "/paa/canalizador-alij%C3%B3-fuga-agua",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-fuga-agua.html",
+      "destination": "/paa/canalizador-alij%C3%B3-fuga-agua",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-emergencia-domingo",
+      "destination": "/paa/canalizador-alij%C3%B3-emergencia-domingo",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-emergencia-domingo.html",
+      "destination": "/paa/canalizador-alij%C3%B3-emergencia-domingo",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-avaliar-online",
+      "destination": "/paa/canalizador-m%C3%AAda-avaliar-online",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-avaliar-online.html",
+      "destination": "/paa/canalizador-m%C3%AAda-avaliar-online",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-perto-de-mim-meda",
+      "destination": "/paa/canalizador-perto-de-mim-m%C3%AAda",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-perto-de-mim-meda.html",
+      "destination": "/paa/canalizador-perto-de-mim-m%C3%AAda",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-barato",
+      "destination": "/paa/canalizador-m%C3%AAda-barato",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-barato.html",
+      "destination": "/paa/canalizador-m%C3%AAda-barato",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-perto-de-mim-alijo",
+      "destination": "/paa/canalizador-perto-de-mim-alij%C3%B3",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-perto-de-mim-alijo.html",
+      "destination": "/paa/canalizador-perto-de-mim-alij%C3%B3",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-urgente",
+      "destination": "/paa/canalizador-alij%C3%B3-urgente",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-urgente.html",
+      "destination": "/paa/canalizador-alij%C3%B3-urgente",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-recomendado",
+      "destination": "/paa/canalizador-m%C3%AAda-recomendado",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-recomendado.html",
+      "destination": "/paa/canalizador-m%C3%AAda-recomendado",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-confianca",
+      "destination": "/paa/canalizador-alij%C3%B3-confianca",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-confianca.html",
+      "destination": "/paa/canalizador-alij%C3%B3-confianca",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-trabalha-feriado",
+      "destination": "/paa/canalizador-m%C3%AAda-trabalha-feriado",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-trabalha-feriado.html",
+      "destination": "/paa/canalizador-m%C3%AAda-trabalha-feriado",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/quanto-custa-canalizador-meda",
+      "destination": "/paa/quanto-custa-canalizador-m%C3%AAda",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/quanto-custa-canalizador-meda.html",
+      "destination": "/paa/quanto-custa-canalizador-m%C3%AAda",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-desentupimento",
+      "destination": "/paa/canalizador-alij%C3%B3-desentupimento",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-desentupimento.html",
+      "destination": "/paa/canalizador-alij%C3%B3-desentupimento",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-fuga-agua",
+      "destination": "/paa/canalizador-m%C3%AAda-fuga-agua",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-fuga-agua.html",
+      "destination": "/paa/canalizador-m%C3%AAda-fuga-agua",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-preco-justo",
+      "destination": "/paa/canalizador-alij%C3%B3-preco-justo",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-preco-justo.html",
+      "destination": "/paa/canalizador-alij%C3%B3-preco-justo",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-desentupimento",
+      "destination": "/paa/canalizador-m%C3%AAda-desentupimento",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-meda-desentupimento.html",
+      "destination": "/paa/canalizador-m%C3%AAda-desentupimento",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-barato",
+      "destination": "/paa/canalizador-alij%C3%B3-barato",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-barato.html",
+      "destination": "/paa/canalizador-alij%C3%B3-barato",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-domingo",
+      "destination": "/paa/canalizador-alij%C3%B3-domingo",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-domingo.html",
+      "destination": "/paa/canalizador-alij%C3%B3-domingo",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-reparacao-esquentador",
+      "destination": "/paa/canalizador-alij%C3%B3-reparacao-esquentador",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-reparacao-esquentador.html",
+      "destination": "/paa/canalizador-alij%C3%B3-reparacao-esquentador",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-recomendado",
+      "destination": "/paa/canalizador-alij%C3%B3-recomendado",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-recomendado.html",
+      "destination": "/paa/canalizador-alij%C3%B3-recomendado",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-noite",
+      "destination": "/paa/canalizador-alij%C3%B3-noite",
+      "statusCode": 301
+    },
+    {
+      "source": "/paa/canalizador-alijo-noite.html",
+      "destination": "/paa/canalizador-alij%C3%B3-noite",
+      "statusCode": 301
+    },
+    {
       "source": "/canalizador-torre-de-moncorvo",
       "destination": "/canalizador-torre-moncorvo",
       "statusCode": 301
@@ -3410,7 +5835,7 @@
     },
     {
       "source": "/canalizador-freixo-de-espada-%C3%A0-cinta",
-      "destination": "/canalizador-freixo-de-espada-a-cinta",
+      "destination": "/canalizador-freixo-espada-cinta",
       "statusCode": 301
     },
     {
