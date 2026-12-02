@@ -234,6 +234,13 @@ def load_json(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+LOCAL_VILLES = (
+    load_json(DATA / "villes-10-local.json")
+    if (DATA / "villes-10-local.json").exists()
+    else {}
+)
+
+
 def concelho_map(concelhos):
     return {c["slug"]: c for c in concelhos}
 
@@ -560,10 +567,20 @@ def page_title(name: str, concelho: str) -> str:
 
 def concelho_page(c, official, localities, existing_slugs) -> str:
     canonical = f"{SITE}/canalizador-{c['slug']}"
-    title = page_title(c["name"], "")
-    description = (f"Canalizador em {c['name']}: deslocação {TRAVEL_DAY} ou {TRAVEL_NIGHT}, mão de obra {PRICE_DAY} ou {PRICE_NIGHT}, TTC. "
-                   f"Orçamento por escrito. Ligue {PHONE_DISPLAY}.")
+    local = LOCAL_VILLES.get(c["slug"])
+    title = local["title"] if local else page_title(c["name"], "")
+    description = local["description"] if local else (
+        f"Canalizador em {c['name']}: deslocação {TRAVEL_DAY} ou {TRAVEL_NIGHT}, mão de obra {PRICE_DAY} ou {PRICE_NIGHT}, TTC. "
+        f"Orçamento por escrito. Ligue {PHONE_DISPLAY}.")
     faqs = concelho_faqs(c, official)
+    if local:
+        faqs = faqs + [tuple(f) for f in local["faqs"]]
+    local_html = ""
+    if local:
+        paras = "".join(f"<p>{esc(p)}</p>" for p in local["local_paragraphs"])
+        reperes = "".join(f"<li>{esc(r)}</li>" for r in local["reperes"])
+        local_html = (f'<div class="card"><h2>{esc(local["local_title"])}</h2>{paras}'
+                      f'<p><strong>Referências locais:</strong></p><ul class="links">{reperes}</ul></div>')
     rows = []
     for f in official:
         if f["concelho_slug"] != c["slug"]:
@@ -585,7 +602,7 @@ def concelho_page(c, official, localities, existing_slugs) -> str:
     body = f"""{header()}
 <h1>Canalizador em {esc(c['name'])}</h1>
 <div class="answer">{esc(concelho_answer(c))}</div>
-{price_block()}
+{price_block()}{local_html}
 {services_block()}
 <div class="card"><h2>Freguesias servidas em {esc(c['name'])}</h2><p>O concelho tem {len(rows)} freguesias na base oficial. Quando existe página própria, o nome está ligado; as restantes são servidas a partir desta página.</p><ul class="links">{"".join(rows)}</ul></div>
 {loc_html}

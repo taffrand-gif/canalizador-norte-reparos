@@ -41,7 +41,7 @@ document.title = "💧 Canalizador Bragança — estimativa sem custo | Orçamen
  canonical.setAttribute('rel', 'canonical');
  document.head.appendChild(canonical);
  }
- canonical.setAttribute('href', 'https://canalizador-norte-reparos.pt/canalizador-bragança');
+ canonical.setAttribute('href', 'https://canalizador-norte-reparos.pt/canalizador-braganca');
 
  // Schema.org LocalBusiness para Bragança
  const cityAddress = getCityAddress('braganca');
