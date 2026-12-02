@@ -22,7 +22,7 @@ const districts: District[] = [
  { name: 'Miranda do Douro', href: '/canalizador-miranda-do-douro' },
  { name: 'Mogadouro', href: '/canalizador-mogadouro' },
  { name: 'Vinhais', href: '/canalizador-vinhais' },
- { name: 'Torre de Moncorvo', href: '/canalizador-torre-de-moncorvo' },
+ { name: 'Torre de Moncorvo', href: '/canalizador-torre-moncorvo' },
  { name: 'Freixo de Espada à Cinta', href: '/canalizador-freixo-de-espada-a-cinta' },
  { name: 'Alfândega da Fé', href: '/canalizador-alfandega-da-fe' },
  { name: 'Vila Flor', href: '/canalizador-vila-flor' },

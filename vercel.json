@@ -1689,6 +1689,16 @@
   ],
   "redirects": [
     {
+      "source": "/canalizador-torre-de-moncorvo",
+      "destination": "/canalizador-torre-moncorvo",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizador-torre-de-moncorvo.html",
+      "destination": "/canalizador-torre-moncorvo",
+      "statusCode": 301
+    },
+    {
       "source": "/guia-manutencao-casa",
       "statusCode": 410,
       "destination": "/"

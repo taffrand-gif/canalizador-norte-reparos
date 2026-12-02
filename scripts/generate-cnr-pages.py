@@ -49,6 +49,12 @@ GONE = {
     "cepelos": "Vale de Cambra (209 km; coordenadas 40.8431,-8.3442)",
 }
 
+# Concelho pages that duplicate a richer legacy page: 301 to the legacy URL.
+# torre-de-moncorvo is generated as a thin concelho page while
+# canalizador-torre-moncorvo.html is the richer hand-built page (5 JSON-LD,
+# 50 internal links, in the 121-URL core sitemap).
+ALIASED = {"torre-de-moncorvo": "torre-moncorvo"}
+
 # The 33 pages that were live before this lot. They are rewritten with the clean
 # template. When the slug is an official freguesia slug, the page is the official
 # page; otherwise it is listed as a "localidade" on the concelho page.
@@ -701,6 +707,8 @@ def generate_pages(concelhos, freguesias):
     written = []
     # Concelho pages
     for c in concelhos:
+        if c["slug"] in ALIASED:
+            continue
         content = concelho_page(c, official[c["slug"]], localities, existing_slugs)
         path = PUBLIC / f"canalizador-{c['slug']}.html"
         path.write_text(content, encoding="utf-8")
@@ -730,6 +738,8 @@ def generate_pages(concelhos, freguesias):
 def expected_urls(concelhos, pages, localities):
     urls = []
     for c in concelhos:
+        if c["slug"] in ALIASED:
+            continue
         urls.append(f"{SITE}/canalizador-{c['slug']}")
     for slug in pages:
         urls.append(f"{SITE}/canalizador-{slug}")
@@ -743,6 +753,7 @@ def expected_urls(concelhos, pages, localities):
 def update_sitemap(concelhos, pages, localities):
     text = SITEMAP.read_text(encoding="utf-8")
     gone_urls = {f"{SITE}/canalizador-{slug}" for slug in GONE} | {f"{SITE}/canalizador-{slug}.html" for slug in GONE}
+    gone_urls |= {f"{SITE}/canalizador-{slug}" for slug in ALIASED}
 
     def repl(match):
         block = match.group(0)
@@ -769,6 +780,7 @@ def update_sitemap(concelhos, pages, localities):
 def update_indexnow(concelhos, pages, localities):
     lines = [line.strip() for line in INDEXNOW.read_text(encoding="utf-8").splitlines() if line.strip()]
     gone = {f"{SITE}/canalizador-{slug}" for slug in GONE}
+    gone |= {f"{SITE}/canalizador-{slug}" for slug in ALIASED}
     kept = [line for line in lines if line not in gone and not any(line.startswith(g + "?") for g in gone)]
     existing = set(kept)
     for url in expected_urls(concelhos, pages, localities):
@@ -808,10 +820,14 @@ def update_vercel(concelhos, pages, localities):
     for slug in GONE:
         rules.append({"source": f"/canalizador-{slug}", "destination": "/", "statusCode": 410})
         rules.append({"source": f"/canalizador-{slug}.html", "destination": "/", "statusCode": 410})
-    # Remove any pre-existing 410 rules for the same sources to stay idempotent.
-    rule_sources = {r["source"] for r in rules}
-    cleaned = [r for r in cleaned if not (r.get("statusCode") == 410 and r.get("source") in rule_sources)]
-    data["redirects"] = rules + cleaned
+    alias_rules = []
+    for slug, target in ALIASED.items():
+        alias_rules.append({"source": f"/canalizador-{slug}", "destination": f"/canalizador-{target}", "statusCode": 301})
+        alias_rules.append({"source": f"/canalizador-{slug}.html", "destination": f"/canalizador-{target}", "statusCode": 301})
+    # Remove any pre-existing 301/410 rule for the same sources to stay idempotent.
+    rule_sources = {r["source"] for r in alias_rules + rules}
+    cleaned = [r for r in cleaned if not (r.get("statusCode") in (301, 410) and r.get("source") in rule_sources)]
+    data["redirects"] = alias_rules + rules + cleaned
     VERCEL.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return len(rules)
 
@@ -822,6 +838,8 @@ def check(concelhos, freguesias):
     c_by_slug = concelho_map(concelhos)
     expected = []
     for c in concelhos:
+        if c["slug"] in ALIASED:
+            continue
         expected.append(PUBLIC / f"canalizador-{c['slug']}.html")
     for slug in pages:
         expected.append(PUBLIC / f"canalizador-{slug}.html")
@@ -857,6 +875,10 @@ def check(concelhos, freguesias):
         found = any(r.get("source") == f"/canalizador-{slug}" and r.get("statusCode") == 410 and r.get("destination") == "/" for r in vercel.get("redirects", []))
         if not found:
             errors.append(f"no 410 {slug}")
+    for slug, target in ALIASED.items():
+        found = any(r.get("source") == f"/canalizador-{slug}" and r.get("statusCode") == 301 and r.get("destination") == f"/canalizador-{target}" for r in vercel.get("redirects", []))
+        if not found:
+            errors.append(f"no 301 {slug} -> {target}")
     for path in [PUBLIC / "zona-intervencao.html", PUBLIC / "zonas.html", PUBLIC / "zonas-e-precos.html", PUBLIC / "zonas-deslocacao.html", PUBLIC / "areas-atuacao.html", PUBLIC / "404.html"]:
         if path.exists():
             text = path.read_text(encoding="utf-8")
