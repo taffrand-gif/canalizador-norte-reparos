@@ -565,6 +565,27 @@ def page_title(name: str, concelho: str) -> str:
     return t[:65].rsplit(" ", 1)[0]
 
 
+def freguesia_description(f) -> str:
+    """Meta description <= 158 caracteres, telefone completo visível cedo."""
+    n = f["name"]
+    for prefix in UF_PREFIXES:
+        if n.startswith(prefix):
+            n = n[len(prefix):]
+            break
+    n = re.sub(r"\s*\(União (das )?freguesias? de [^)]*\)$", "", n).strip()
+    phone = "Ligue 928 484 451."
+    candidates = [
+        f"Canalizador em {n}, {f['concelho_name']}: {phone} Deslocação 30 €/50 €, mão de obra 70/100 €/h TTC, orçamento por escrito.",
+        f"Canalizador em {n}: {phone} Deslocação 30 €/50 €, mão de obra 70/100 €/h TTC, orçamento por escrito.",
+        f"Canalizador em {n}: {phone} Deslocação 30 €/50 €, mão de obra 70/100 €/h TTC.",
+        f"Canalizador em {n}: {phone} Deslocação 30 €/50 €.",
+    ]
+    for d in candidates:
+        if len(d) <= 158:
+            return d
+    return candidates[-1]
+
+
 def concelho_page(c, official, localities, existing_slugs) -> str:
     canonical = f"{SITE}/canalizador-{c['slug']}"
     local = LOCAL_VILLES.get(c["slug"])
@@ -622,8 +643,7 @@ def concelho_page(c, official, localities, existing_slugs) -> str:
 def freguesia_page(f, c, official, existing_slugs) -> str:
     canonical = f"{SITE}/canalizador-{f['slug']}"
     title = page_title(f["name"], f["concelho_name"])
-    description = (f"Canalizador em {f['name']}, {f['concelho_name']}: deslocação {TRAVEL_DAY}/{TRAVEL_NIGHT}, mão de obra {PRICE_DAY} ou {PRICE_NIGHT}, TTC. "
-                   f"Orçamento por escrito. Ligue {PHONE_DISPLAY}.")
+    description = freguesia_description(f)
     faqs = freguesia_faqs(f)
     siblings = [x for x in official if x["concelho_slug"] == f["concelho_slug"] and x["slug"] != f["slug"]]
     sib_rows = "".join(link_or_text(x["slug"], x["name"], existing_slugs) for x in siblings[:8])
