@@ -1162,7 +1162,6 @@ https://canalizador-norte-reparos.pt/canalizador-autoclismo-torre-de-moncorvo
 https://canalizador-norte-reparos.pt/canalizador-autoclismo-trevoes
 https://canalizador-norte-reparos.pt/canalizador-autoclismo-valdigem
 https://canalizador-norte-reparos.pt/canalizador-autoclismo-valpacos
-https://canalizador-norte-reparos.pt/canalizador-autoclismo-vern
 https://canalizador-norte-reparos.pt/canalizador-autoclismo-vidago
 https://canalizador-norte-reparos.pt/canalizador-autoclismo-vila-flor
 https://canalizador-norte-reparos.pt/canalizador-autoclismo-vila-franca-das-naves
@@ -1310,7 +1309,6 @@ https://canalizador-norte-reparos.pt/canalizador-canalizacao-nova-torre-de-monco
 https://canalizador-norte-reparos.pt/canalizador-canalizacao-nova-trevoes
 https://canalizador-norte-reparos.pt/canalizador-canalizacao-nova-valdigem
 https://canalizador-norte-reparos.pt/canalizador-canalizacao-nova-valpacos
-https://canalizador-norte-reparos.pt/canalizador-canalizacao-nova-vern
 https://canalizador-norte-reparos.pt/canalizador-canalizacao-nova-vidago
 https://canalizador-norte-reparos.pt/canalizador-canalizacao-nova-vila-flor
 https://canalizador-norte-reparos.pt/canalizador-canalizacao-nova-vila-franca-das-naves
@@ -1492,7 +1490,6 @@ https://canalizador-norte-reparos.pt/canalizador-desentupimento-torre-de-moncorv
 https://canalizador-norte-reparos.pt/canalizador-desentupimento-trevoes
 https://canalizador-norte-reparos.pt/canalizador-desentupimento-valdigem
 https://canalizador-norte-reparos.pt/canalizador-desentupimento-valpacos
-https://canalizador-norte-reparos.pt/canalizador-desentupimento-vern
 https://canalizador-norte-reparos.pt/canalizador-desentupimento-vidago
 https://canalizador-norte-reparos.pt/canalizador-desentupimento-vila-flor
 https://canalizador-norte-reparos.pt/canalizador-desentupimento-vila-franca-das-naves
@@ -1597,7 +1594,6 @@ https://canalizador-norte-reparos.pt/canalizador-esquentador-torre-de-moncorvo
 https://canalizador-norte-reparos.pt/canalizador-esquentador-trevoes
 https://canalizador-norte-reparos.pt/canalizador-esquentador-valdigem
 https://canalizador-norte-reparos.pt/canalizador-esquentador-valpacos
-https://canalizador-norte-reparos.pt/canalizador-esquentador-vern
 https://canalizador-norte-reparos.pt/canalizador-esquentador-vidago
 https://canalizador-norte-reparos.pt/canalizador-esquentador-vila-flor
 https://canalizador-norte-reparos.pt/canalizador-esquentador-vila-franca-das-naves
@@ -1724,7 +1720,6 @@ https://canalizador-norte-reparos.pt/canalizador-fuga-agua-torre-de-moncorvo
 https://canalizador-norte-reparos.pt/canalizador-fuga-agua-trevoes
 https://canalizador-norte-reparos.pt/canalizador-fuga-agua-valdigem
 https://canalizador-norte-reparos.pt/canalizador-fuga-agua-valpacos
-https://canalizador-norte-reparos.pt/canalizador-fuga-agua-vern
 https://canalizador-norte-reparos.pt/canalizador-fuga-agua-vidago
 https://canalizador-norte-reparos.pt/canalizador-fuga-agua-vila-flor
 https://canalizador-norte-reparos.pt/canalizador-fuga-agua-vila-franca-das-naves
@@ -2048,7 +2043,6 @@ https://canalizador-norte-reparos.pt/canalizador-pressao-agua-torre-de-moncorvo
 https://canalizador-norte-reparos.pt/canalizador-pressao-agua-trevoes
 https://canalizador-norte-reparos.pt/canalizador-pressao-agua-valdigem
 https://canalizador-norte-reparos.pt/canalizador-pressao-agua-valpacos
-https://canalizador-norte-reparos.pt/canalizador-pressao-agua-vern
 https://canalizador-norte-reparos.pt/canalizador-pressao-agua-vidago
 https://canalizador-norte-reparos.pt/canalizador-pressao-agua-vila-flor
 https://canalizador-norte-reparos.pt/canalizador-pressao-agua-vila-franca-das-naves
@@ -2062,7 +2056,6 @@ https://canalizador-norte-reparos.pt/canalizador-pressao-agua-vinhais
 https://canalizador-norte-reparos.pt/canalizador-pretarouca
 https://canalizador-norte-reparos.pt/canalizador-prova
 https://canalizador-norte-reparos.pt/canalizador-provesende
-https://canalizador-norte-reparos.pt/canalizador-pruoba
 https://canalizador-norte-reparos.pt/canalizador-queimadela
 https://canalizador-norte-reparos.pt/canalizador-quinta-da-roca
 https://canalizador-norte-reparos.pt/canalizador-quinta-de-montezinho
@@ -2125,7 +2118,6 @@ https://canalizador-norte-reparos.pt/canalizador-samil
 https://canalizador-norte-reparos.pt/canalizador-samodaes
 https://canalizador-norte-reparos.pt/canalizador-samoes
 https://canalizador-norte-reparos.pt/canalizador-sampaio
-https://canalizador-norte-reparos.pt/canalizador-san-pedro-de-la-silba
 https://canalizador-norte-reparos.pt/canalizador-sanceriz
 https://canalizador-norte-reparos.pt/canalizador-sanche
 https://canalizador-norte-reparos.pt/canalizador-sande
@@ -2310,7 +2302,6 @@ https://canalizador-norte-reparos.pt/canalizador-torneira-torre-de-moncorvo
 https://canalizador-norte-reparos.pt/canalizador-torneira-trevoes
 https://canalizador-norte-reparos.pt/canalizador-torneira-valdigem
 https://canalizador-norte-reparos.pt/canalizador-torneira-valpacos
-https://canalizador-norte-reparos.pt/canalizador-torneira-vern
 https://canalizador-norte-reparos.pt/canalizador-torneira-vidago
 https://canalizador-norte-reparos.pt/canalizador-torneira-vila-flor
 https://canalizador-norte-reparos.pt/canalizador-torneira-vila-franca-das-naves
