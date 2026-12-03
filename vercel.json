@@ -155,31 +155,31 @@
     },
     {
       "source": "/blog",
-      "destination": "/index.html"
+      "destination": "/app"
     },
     {
       "source": "/fugas-agua",
-      "destination": "/index.html"
+      "destination": "/app"
     },
     {
       "source": "/esquentadores",
-      "destination": "/index.html"
+      "destination": "/app"
     },
     {
       "source": "/casas-banho",
-      "destination": "/index.html"
+      "destination": "/app"
     },
     {
       "source": "/canalizacao",
-      "destination": "/index.html"
+      "destination": "/app"
     },
     {
       "source": "/:service-:city",
-      "destination": "/index.html"
+      "destination": "/app"
     },
     {
       "source": "/:service-:freguesia-:parentCity",
-      "destination": "/index.html"
+      "destination": "/app"
     }
   ],
   "headers": [
@@ -1696,6 +1696,11 @@
     }
   ],
   "redirects": [
+    {
+      "source": "/home",
+      "destination": "/",
+      "statusCode": 301
+    },
     {
       "source": "/desentupimento-mogadouro",
       "destination": "/canalizador-desentupimento-mogadouro",

@@ -1,0 +1,1020 @@
+#!/usr/bin/env node
+/**
+ * CNR — génération des 11 pages socles (Lot 0 homepage + Lot A).
+ *
+ * Source éditoriale unique : ce fichier. Il rend du HTML statique dans
+ * client/public, avec JSON-LD sérialisé côté build. Aucune page supprimée.
+ *
+ * Doctrine : NORTE-GOVERNANCE.md §9 ; faits : 20-BUSINESS-FACTS.json.
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const PUBLIC = path.join(ROOT, 'client', 'public');
+const DOMAIN = 'https://canalizador-norte-reparos.pt';
+const PHONE_DISPLAY = '+351 928 484 451';
+const PHONE = '+351928484451';
+const WHATSAPP = '351928484451';
+const EMAIL = 'contacto@canalizador-norte-reparos.pt';
+const OG_IMAGE = `${DOMAIN}/og-image.png`;
+const TRACKING_SEED = path.join(PUBLIC, 'politica-cookies.html');
+
+const esc = (value) => String(value).replace(/[&<>"']/g, (c) => ({
+  '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+}[c]));
+
+const p = (text) => `<p>${text}</p>`;
+const ul = (items) => `<ul>${items.map((item) => `<li>${item}</li>`).join('')}</ul>`;
+const ol = (items) => `<ol>${items.map((item) => `<li>${item}</li>`).join('')}</ol>`;
+const section = (title, body) => `<section class="card"><h2>${title}</h2>${body}</section>`;
+
+const priceTable = `
+<table>
+  <caption>Preços de mão de obra e deslocação</caption>
+  <thead><tr><th>Período</th><th>Mão de obra</th><th>Deslocação</th></tr></thead>
+  <tbody>
+    <tr><td>Dias úteis, 09:00–18:00</td><td>70 €/hora</td><td>30 €</td></tr>
+    <tr><td>Noite, fins de semana e feriados</td><td>100 €/hora</td><td>50 €</td></tr>
+  </tbody>
+</table>`;
+
+const priceSection = (title = 'Quanto custa?') => section(title, `
+  <p>A tabela abaixo é a referência de mão de obra e deslocação. O orçamento por escrito é confirmado antes de qualquer intervenção.</p>
+  ${priceTable}
+  <p><strong>Valores TTC, IVA incluído.</strong> A hora começada é devida. A deslocação é devida quando é realizada.</p>
+`);
+
+const ZONES = [
+  'Macedo de Cavaleiros', 'Bragança', 'Mirandela', 'Vila Real', 'Chaves',
+  'Lamego', 'Peso da Régua', 'Alijó', 'Mêda', 'Pinhel', 'Vinhais',
+  'Miranda do Douro', 'Mogadouro', 'Torre de Moncorvo', 'Valpaços'
+];
+
+const zonesSection = (intro) => section('Que zonas cobre?', `
+  <p>${intro}</p>
+  <p>A base de trabalho é Macedo de Cavaleiros. A referência de cobertura é um máximo de 130 km por estrada em Portugal. A disponibilidade é confirmada conforme a localização e a situação operacional.</p>
+  <p>Localidades de referência para pedidos:</p>
+  ${ul(ZONES)}
+  <p>A lista é de referência e não constitui uma promessa de cobertura imediata. Indique sempre a freguesia e o código postal.</p>
+`);
+
+const stepsSection = (steps, after = '') => section('Como funciona?', `
+  ${ol(steps)}
+  <p>A janela de chegada é confirmada por telefone e depende da situação operacional. Não é anunciado um prazo de chegada.</p>
+  ${after}
+`);
+
+const faqSection = (faqs) => `<section class="card faq"><h2>Perguntas frequentes</h2>${faqs.map((f) => `<h3>${f.q}</h3>${p(f.a)}`).join('')}</section>`;
+
+const relatedSection = (links) => section('Onde continuar?', `<ul class="links">${links.map(([href, label]) => `<li><a href="${href}">${label}</a></li>`).join('')}</ul>`);
+
+const commonRelated = [
+  ['/instalacao-esquentadores', 'Instalação de esquentadores'],
+  ['/instalacao-caldeiras', 'Instalação e substituição de caldeiras'],
+  ['/remodelacao-casa-de-banho', 'Remodelação de casas de banho'],
+  ['/instalacao-sanitaria', 'Instalação sanitária'],
+  ['/manutencao-canalizacao', 'Manutenção de canalização'],
+  ['/contactos', 'Contactos e pedido de orçamento']
+];
+
+const pages = [
+  {
+    slug: 'home',
+    file: 'home.html',
+    path: '/',
+    title: 'Canalizador de instalação e remodelação em Trás-os-Montes | Norte Reparos',
+    description: 'Canalização de instalação, remodelação e manutenção em Trás-os-Montes. Esquentadores, caldeiras, casas de banho e redes de água e esgoto. Orçamento por escrito.',
+    h1: 'Canalizador de instalação e remodelação em Trás-os-Montes',
+    answer: 'A Norte Reparos é uma equipa de canalização dedicada a instalação, remodelação e manutenção em Trás-os-Montes. Trabalhamos com esquentadores, caldeiras, casas de banho e redes de água e esgoto. O âmbito e o preço são confirmados por escrito antes de qualquer intervenção.',
+    serviceName: 'Instalação, remodelação e manutenção de canalização',
+    serviceType: 'Canalização',
+    sections: [
+      section('O que fazemos?', `
+        <p>Organizamos o trabalho em cinco frentes. Cada pedido começa por uma conversa sobre o que precisa de ser instalado, substituído ou corrigido.</p>
+        <div class="service-grid">
+          <a class="service-card" href="/instalacao-esquentadores"><strong>Esquentadores</strong><span>Instalação e substituição de esquentadores elétricos e a gás.</span></a>
+          <a class="service-card" href="/instalacao-caldeiras"><strong>Caldeiras</strong><span>Instalação e substituição com avaliação do local e da evacuação de fumos.</span></a>
+          <a class="service-card" href="/remodelacao-casa-de-banho"><strong>Casas de banho</strong><span>Remodelação da canalização, pontos de água e esgoto.</span></a>
+          <a class="service-card" href="/instalacao-sanitaria"><strong>Instalação sanitária</strong><span>Redes de água fria e quente, esgotos e pontos para equipamentos.</span></a>
+          <a class="service-card" href="/manutencao-canalizacao"><strong>Manutenção</strong><span>Diagnóstico, prevenção e correção de problemas de canalização.</span></a>
+        </div>
+        <p>Para uma urgência ativa, como uma fuga ou um entupimento, o percurso é diferente: primeiro confirmamos a situação por telefone e depois indicamos a melhor forma de avançar.</p>
+      `),
+      section('Como trabalhamos?', `
+        ${ol([
+          'Ouvimos o pedido e confirmamos a localidade, o tipo de trabalho e o estado atual da instalação.',
+          'Pedimos fotografias, medidas ou plantas quando ajudam a compreender o espaço.',
+          'Definimos o âmbito e apresentamos um orçamento por escrito antes de qualquer intervenção.',
+          'Executamos o trabalho combinado e testamos os pontos de água, os esgotos e os equipamentos instalados.'
+        ])}
+        <p>O objetivo é que saiba o que vai ser feito, como e por que valor antes de começar. Não avançamos com trabalhos que não estejam definidos no orçamento.</p>
+      `),
+      priceSection(),
+      zonesSection('Trabalhamos a partir de Macedo de Cavaleiros e recebemos pedidos de toda a região de Trás-os-Montes dentro da cobertura definida.'),
+      section('Porque escolher a Norte Reparos?', `
+        ${ul([
+          'Orçamento por escrito antes da intervenção.',
+          'Preços TTC, com IVA incluído, sem zonas de preço nem preço ao quilómetro.',
+          'Equipa com habilitação necessária para intervenções em esquentadores a gás.',
+          'Seguro de responsabilidade civil profissional até 50.000 €.',
+          'Nos equipamentos, aplica-se a garantia do fabricante.'
+        ])}
+        <p>O trabalho é planeado e comunicado. Se o âmbito mudar durante a intervenção, explicamos a razão e só avançamos com a sua autorização.</p>
+      `)
+    ],
+    faqs: [
+      { q: 'Quanto custa uma intervenção?', a: 'Em dias úteis, entre as 09:00 e as 18:00, a mão de obra é de 70 €/hora e a deslocação de 30 €. À noite, aos fins de semana e feriados, a mão de obra é de 100 €/hora e a deslocação de 50 €. Os valores são TTC, com IVA incluído. A hora começada é devida.' },
+      { q: 'Como peço um orçamento?', a: 'Ligue para 928 484 451 ou envie uma mensagem por WhatsApp. Indique a localidade, o tipo de trabalho e envie fotografias, medidas ou plantas quando existirem. O orçamento é confirmado por escrito antes da intervenção.' },
+      { q: 'Que zonas cobre?', a: 'A base de trabalho é Macedo de Cavaleiros. A referência de cobertura é um máximo de 130 km por estrada em Portugal. A disponibilidade é confirmada conforme a localização e a situação operacional.' },
+      { q: 'Fazem intervenções em esquentadores a gás?', a: 'Sim. A nossa equipa realiza intervenções em esquentadores elétricos e a gás, com a habilitação necessária. A avaliação prévia do local e da evacuação de gases faz parte do processo.' },
+      { q: 'Os valores incluem IVA?', a: 'Sim. Todos os valores indicados são TTC, com IVA incluído. O orçamento por escrito apresenta o âmbito e os valores aplicáveis antes de qualquer intervenção.' }
+    ],
+    related: commonRelated
+  },
+  {
+    slug: 'instalacao-esquentadores',
+    file: 'instalacao-esquentadores.html',
+    path: '/instalacao-esquentadores',
+    title: 'Instalação de esquentadores em Trás-os-Montes | Norte Reparos',
+    description: 'Instalação e substituição de esquentadores elétricos e a gás em Trás-os-Montes. Avaliação do local, evacuação de gases e pontos de água. Orçamento por escrito.',
+    h1: 'Instalação de esquentadores em Trás-os-Montes',
+    answer: 'Instalamos e substituímos esquentadores elétricos e a gás em habitações de Trás-os-Montes. Avaliamos o local, a evacuação de gases e os pontos de água antes de propor o equipamento e o âmbito. Envie a localidade e fotografias para preparar um orçamento por escrito.',
+    serviceName: 'Instalação de esquentadores',
+    serviceType: 'Instalação de esquentadores elétricos e a gás',
+    sections: [
+      section('O que está incluído?', `
+        <p>A instalação começa por uma avaliação do espaço e das condições existentes. O objetivo é evitar surpresas e definir o âmbito com clareza.</p>
+        ${ul([
+          'Avaliação do local, da ventilação e da evacuação de gases.',
+          'Verificação dos pontos de água fria e quente e da ligação elétrica quando aplicável.',
+          'Remoção do equipamento antigo, quando o âmbito inclui essa operação.',
+          'Instalação do novo esquentador e ligação aos pontos de água e gás.',
+          'Testes de funcionamento e explicação dos cuidados de utilização.'
+        ])}
+        <p>A nossa equipa realiza intervenções em esquentadores elétricos e a gás, com a habilitação necessária. A ligação elétrica deve ser verificada por um profissional habilitado para essa especialidade.</p>
+      `),
+      stepsSection([
+        'Ligue para 928 484 451 ou envie WhatsApp com a localidade e o modelo atual.',
+        'Enviamos as indicações para fotografias e medidas do espaço.',
+        'Avaliamos o local, a evacuação de gases e os pontos de água.',
+        'Apresentamos o orçamento por escrito com o âmbito definido.',
+        'Executamos a instalação e testamos o funcionamento com a sua presença.'
+      ]),
+      priceSection(),
+      section('Quanto tempo demora?', `
+        <p>A duração depende do modelo, do estado da instalação e da necessidade de adaptar ligações. Não anunciamos um prazo fixo antes de conhecer o local.</p>
+        <p>Depois da avaliação, o orçamento indica o âmbito e as condições da intervenção. A janela de chegada é confirmada por telefone e depende da situação operacional.</p>
+      `),
+      zonesSection('Recebemos pedidos de instalação de esquentadores em habitações de Trás-os-Montes dentro da cobertura definida.'),
+      section('Esquentador elétrico ou a gás?', `
+        <p>A escolha depende do espaço, da instalação existente e do uso previsto. Um esquentador elétrico exige uma ligação elétrica adequada; um esquentador a gás exige ventilação e evacuação de gases em condições.</p>
+        ${ul([
+          'Elétrico: avaliar potência, circuito e proteção da instalação.',
+          'A gás: avaliar ventilação, evacuação de fumos e pontos de gás.',
+          'Em ambos os casos: confirmar os pontos de água e o local de fixação.'
+        ])}
+        <p>Não escolhemos o equipamento por si. Explicamos os critérios e o orçamento identifica o modelo e o âmbito considerados.</p>
+      `)
+    ],
+    faqs: [
+      { q: 'Instalam esquentadores elétricos e a gás?', a: 'Sim. A nossa equipa realiza intervenções em esquentadores elétricos e a gás, com a habilitação necessária. A avaliação prévia do local e da evacuação de gases faz parte do processo.' },
+      { q: 'Quanto custa a instalação?', a: 'Em dias úteis, entre as 09:00 e as 18:00, a mão de obra é de 70 €/hora e a deslocação de 30 €. À noite, aos fins de semana e feriados, a mão de obra é de 100 €/hora e a deslocação de 50 €. Os valores são TTC, com IVA incluído.' },
+      { q: 'O que devo enviar antes do orçamento?', a: 'Envie a localidade, fotografias do local, o modelo atual e as medidas disponíveis. Se existir, envie também a planta ou a indicação do ponto de gás e da evacuação de fumos.' },
+      { q: 'Quanto tempo demora a substituição?', a: 'A duração depende do estado da instalação e das adaptações necessárias. Não anunciamos um prazo fixo antes da avaliação. A janela de chegada é confirmada por telefone e depende da situação operacional.' },
+      { q: 'O equipamento está incluído no preço?', a: 'O orçamento por escrito apresenta o âmbito e os valores aplicáveis. O modelo e as condições são definidos antes da intervenção, para que saiba o que está a contratar.' }
+    ],
+    related: [
+      ['/instalacao-caldeiras', 'Instalação e substituição de caldeiras'],
+      ['/manutencao-canalizacao', 'Manutenção de esquentadores e canalização'],
+      ['/transparence-prix', 'Tabela de preços e condições'],
+      ...commonRelated.slice(2)
+    ]
+  },
+  {
+    slug: 'instalacao-caldeiras',
+    file: 'instalacao-caldeiras.html',
+    path: '/instalacao-caldeiras',
+    title: 'Instalação e substituição de caldeiras em Trás-os-Montes | Norte Reparos',
+    description: 'Instalação e substituição de caldeiras em Trás-os-Montes. Avaliação do local, ventilação, evacuação de fumos e pontos de água e gás. Orçamento por escrito.',
+    h1: 'Instalação e substituição de caldeiras',
+    answer: 'Instalamos e substituímos caldeiras em habitações de Trás-os-Montes. Avaliamos o local, a evacuação de fumos, a ventilação e os pontos de água e gás antes de definir o âmbito. Envie a localidade, fotografias e o modelo existente para receber um orçamento por escrito.',
+    serviceName: 'Instalação e substituição de caldeiras',
+    serviceType: 'Instalação e substituição de caldeiras',
+    sections: [
+      section('O que avaliamos?', `
+        <p>A substituição de uma caldeira não é apenas a troca de um equipamento. O local, a evacuação de fumos e a instalação existente condicionam o trabalho.</p>
+        ${ul([
+          'Local de instalação, ventilação e acesso para manutenção.',
+          'Evacuação de fumos e compatibilidade com o novo equipamento.',
+          'Estado da tubagem, dos radiadores e dos pontos de água.',
+          'Pressão da instalação e condições de funcionamento.',
+          'Pontos de gás e espaço disponível para a intervenção.'
+        ])}
+        <p>A intervenção em gás é realizada com a habilitação necessária. O âmbito e as condições são confirmados por escrito antes de começar.</p>
+      `),
+      stepsSection([
+        'Indique a localidade e o modelo da caldeira atual.',
+        'Envie fotografias do local, da evacuação de fumos e da placa do equipamento.',
+        'Avaliamos o espaço e a instalação existente.',
+        'Apresentamos o orçamento por escrito com o âmbito definido.',
+        'Executamos a substituição e testamos o funcionamento.'
+      ]),
+      priceSection(),
+      section('Quanto tempo demora?', `
+        <p>A duração depende do estado da instalação, da compatibilidade do novo equipamento e das adaptações necessárias. Não anunciamos um prazo fixo antes da avaliação.</p>
+        <p>O orçamento define o âmbito e as condições da intervenção. A janela de chegada é confirmada por telefone e depende da situação operacional.</p>
+      `),
+      zonesSection('Recebemos pedidos de instalação e substituição de caldeiras em habitações de Trás-os-Montes dentro da cobertura definida.'),
+      section('A manutenção é importante?', `
+        <p>A manutenção regular ajuda a manter o equipamento a funcionar dentro das condições previstas pelo fabricante. Também permite identificar sinais de desgaste antes de uma avaria maior.</p>
+        ${ul([
+          'Verificação do estado geral e da pressão da instalação.',
+          'Observação de fugas, ruídos ou variações de funcionamento.',
+          'Limpeza e verificação dos componentes acessíveis.',
+          'Registo do que foi observado e do que deve ser acompanhado.'
+        ])}
+        <p>Nos equipamentos, aplica-se a garantia do fabricante. O orçamento identifica o equipamento e o âmbito da intervenção.</p>
+      `)
+    ],
+    faqs: [
+      { q: 'Substituem caldeiras de qualquer modelo?', a: 'Avaliamos o modelo existente, o local e a evacuação de fumos antes de confirmar a substituição. O novo equipamento tem de ser compatível com o espaço e com a instalação.' },
+      { q: 'Quanto custa a substituição?', a: 'Em dias úteis, entre as 09:00 e as 18:00, a mão de obra é de 70 €/hora e a deslocação de 30 €. À noite, aos fins de semana e feriados, a mão de obra é de 100 €/hora e a deslocação de 50 €. Os valores são TTC, com IVA incluído.' },
+      { q: 'O que devo enviar para o orçamento?', a: 'Envie a localidade, fotografias do local, a placa do modelo atual, a indicação da evacuação de fumos e as medidas disponíveis. Se existir, envie também a planta da instalação.' },
+      { q: 'Quanto tempo demora?', a: 'Depende do estado da instalação e das adaptações necessárias. Não anunciamos um prazo fixo antes da avaliação. A janela de chegada é confirmada por telefone e depende da situação operacional.' },
+      { q: 'Fazem manutenção depois da instalação?', a: 'Sim. A manutenção pode ser pedida separadamente. O âmbito é definido após a observação do equipamento e o orçamento é confirmado por escrito antes da intervenção.' }
+    ],
+    related: [
+      ['/instalacao-esquentadores', 'Instalação de esquentadores'],
+      ['/manutencao-canalizacao', 'Manutenção de caldeiras e canalização'],
+      ['/transparence-prix', 'Tabela de preços e condições'],
+      ...commonRelated.slice(2)
+    ]
+  },
+  {
+    slug: 'remodelacao-casa-de-banho',
+    file: 'remodelacao-casa-de-banho.html',
+    path: '/remodelacao-casa-de-banho',
+    title: 'Remodelação de casas de banho em Trás-os-Montes | Norte Reparos',
+    description: 'Remodelação de casas de banho em Trás-os-Montes: canalização, pontos de água, esgoto e preparação de equipamentos. Orçamento por escrito antes da intervenção.',
+    h1: 'Remodelação de casas de banho',
+    answer: 'Remodelamos casas de banho em Trás-os-Montes, com foco na canalização, nos pontos de água, no esgoto e na preparação para os novos equipamentos. Avaliamos o espaço, o estado das tubagens e o âmbito antes de apresentar um orçamento por escrito. Envie fotografias, medidas e a localidade.',
+    serviceName: 'Remodelação de casas de banho',
+    serviceType: 'Remodelação de casas de banho',
+    sections: [
+      section('O que está incluído?', `
+        <p>A remodelação começa por perceber o que vai mudar e o que pode ser aproveitado. A canalização é avaliada antes de definir os novos pontos de água e esgoto.</p>
+        ${ul([
+          'Levantamento do espaço e das ligações existentes.',
+          'Definição dos novos pontos de água fria e quente.',
+          'Adaptação da rede de esgoto para sanita, lavatório e duche ou banheira.',
+          'Preparação dos pontos para os equipamentos escolhidos.',
+          'Testes de estanquidade e de funcionamento antes de fechar os trabalhos.'
+        ])}
+        <p>A parte de canalização é coordenada com os restantes trabalhos da obra. A ligação elétrica deve ser executada por um profissional habilitado para essa especialidade.</p>
+      `),
+      stepsSection([
+        'Envie fotografias, medidas e uma descrição do que pretende alterar.',
+        'Avaliamos o espaço, as tubagens e os pontos de água existentes.',
+        'Definimos o âmbito da canalização e dos esgotos.',
+        'Apresentamos o orçamento por escrito antes de começar.',
+        'Executamos os trabalhos e testamos os pontos de água e esgoto.'
+      ]),
+      priceSection(),
+      section('Quanto tempo demora?', `
+        <p>A duração depende do tamanho da casa de banho, do estado das tubagens e do número de pontos a alterar. Não anunciamos um prazo fixo antes de conhecer o espaço.</p>
+        <p>O orçamento define o âmbito e a sequência dos trabalhos. A janela de chegada é confirmada por telefone e depende da situação operacional.</p>
+      `),
+      zonesSection('Recebemos pedidos de remodelação de casas de banho em habitações de Trás-os-Montes dentro da cobertura definida.'),
+      section('Que materiais preciso de escolher?', `
+        <p>Antes do orçamento, definimos os equipamentos e os pontos de água necessários. A escolha dos materiais deve considerar o espaço, a utilização e a compatibilidade com a instalação existente.</p>
+        ${ul([
+          'Sanita, lavatório, base de duche ou banheira.',
+          'Torneiras e sistemas de descarga.',
+          'Revestimentos e elementos de fixação.',
+          'Acessórios de segurança e manutenção.'
+        ])}
+        <p>O orçamento por escrito apresenta o âmbito e os valores aplicáveis. Se houver alterações durante a obra, explicamos o impacto antes de avançar.</p>
+      `)
+    ],
+    faqs: [
+      { q: 'Fazem a remodelação completa da casa de banho?', a: 'A nossa intervenção concentra-se na canalização, nos pontos de água, no esgoto e na preparação para os equipamentos. A parte elétrica e os restantes trabalhos são coordenados com profissionais habilitados para essas especialidades.' },
+      { q: 'Quanto custa uma remodelação?', a: 'Em dias úteis, entre as 09:00 e as 18:00, a mão de obra é de 70 €/hora e a deslocação de 30 €. À noite, aos fins de semana e feriados, a mão de obra é de 100 €/hora e a deslocação de 50 €. Os valores são TTC, com IVA incluído.' },
+      { q: 'O que devo enviar para o orçamento?', a: 'Envie fotografias da casa de banho, as medidas, a localidade e uma descrição do que pretende alterar. Se existir, envie também a planta ou o desenho dos novos pontos de água.' },
+      { q: 'Posso mudar a posição da sanita ou do duche?', a: 'A possibilidade depende da rede de esgoto e da estrutura do espaço. Avaliamos o local e explicamos as soluções viáveis antes de apresentar o orçamento.' },
+      { q: 'Quanto tempo demora?', a: 'Depende do tamanho do espaço e do estado das tubagens. Não anunciamos um prazo fixo antes da avaliação. A janela de chegada é confirmada por telefone e depende da situação operacional.' }
+    ],
+    related: [
+      ['/instalacao-sanitaria', 'Instalação sanitária e redes de água e esgoto'],
+      ['/manutencao-canalizacao', 'Manutenção de canalização'],
+      ['/transparence-prix', 'Tabela de preços e condições'],
+      ...commonRelated.slice(2)
+    ]
+  },
+  {
+    slug: 'instalacao-sanitaria',
+    file: 'instalacao-sanitaria.html',
+    path: '/instalacao-sanitaria',
+    title: 'Instalação sanitária e redes de água e esgoto | Norte Reparos',
+    description: 'Instalação sanitária em obras novas e remodelações: redes de água fria e quente, esgotos e pontos para sanitas, lavatórios, banheiras e duches. Orçamento por escrito.',
+    h1: 'Instalação sanitária e redes de água e esgoto',
+    answer: 'Executamos instalação sanitária em obras novas e remodelações: redes de água fria e quente, esgotos e pontos para sanitas, lavatórios, banheiras e duches. O âmbito é levantado no local e confirmado por escrito. Envie plantas, medidas e a localidade para preparar o orçamento.',
+    serviceName: 'Instalação sanitária',
+    serviceType: 'Instalação sanitária e redes de água e esgoto',
+    sections: [
+      section('O que está incluído?', `
+        <p>A instalação sanitária é planeada a partir da planta e do uso previsto para cada espaço. O objetivo é deixar os pontos de água e esgoto prontos para os equipamentos.</p>
+        ${ul([
+          'Leitura da planta e definição dos pontos de água fria e quente.',
+          'Execução da rede de esgoto e das quedas necessárias.',
+          'Preparação dos pontos para sanita, lavatório, banheira ou duche.',
+          'Ligação aos equipamentos e verificação de estanquidade.',
+          'Testes de funcionamento e identificação dos pontos para o cliente.'
+        ])}
+        <p>A parte elétrica deve ser executada por um profissional habilitado. A nossa intervenção concentra-se na canalização e nos esgotos.</p>
+      `),
+      stepsSection([
+        'Envie a planta, as medidas e a localidade do trabalho.',
+        'Avaliamos os pontos de água, os esgotos e as condicionantes do espaço.',
+        'Definimos o âmbito e os materiais considerados.',
+        'Apresentamos o orçamento por escrito antes de começar.',
+        'Executamos a instalação e testamos os pontos de água e esgoto.'
+      ]),
+      priceSection(),
+      section('Quanto tempo demora?', `
+        <p>A duração depende da dimensão da rede, do número de pontos e das condições de acesso. Não anunciamos um prazo fixo antes de conhecer o espaço.</p>
+        <p>O orçamento define o âmbito e a sequência dos trabalhos. A janela de chegada é confirmada por telefone e depende da situação operacional.</p>
+      `),
+      zonesSection('Recebemos pedidos de instalação sanitária em obras novas e remodelações de Trás-os-Montes dentro da cobertura definida.'),
+      section('Trabalha com outras especialidades?', `
+        <p>A instalação sanitária é coordenada com os restantes trabalhos da obra. A parte elétrica deve ser executada por um profissional habilitado; a nossa intervenção concentra-se na canalização e nos esgotos.</p>
+        <p>Quando o trabalho envolve várias especialidades, o orçamento identifica o que está incluído na nossa intervenção e o que depende de outros profissionais. Assim evita-se sobreposição de responsabilidades.</p>
+        <p>Antes de começar, confirmamos os pontos de água, os esgotos e as cotas do espaço. As alterações de última hora são avaliadas antes de avançar.</p>
+      `)
+    ],
+    faqs: [
+      { q: 'Fazem instalação sanitária em obras novas?', a: 'Sim. Executamos redes de água fria e quente, esgotos e pontos para sanitas, lavatórios, banheiras e duches. O âmbito é levantado a partir da planta e confirmado por escrito antes da intervenção.' },
+      { q: 'Quanto custa a instalação?', a: 'Em dias úteis, entre as 09:00 e as 18:00, a mão de obra é de 70 €/hora e a deslocação de 30 €. À noite, aos fins de semana e feriados, a mão de obra é de 100 €/hora e a deslocação de 50 €. Os valores são TTC, com IVA incluído.' },
+      { q: 'O que devo enviar para o orçamento?', a: 'Envie a planta, as medidas, a localidade e a descrição dos pontos de água e esgoto necessários. Se existir, envie também o desenho dos equipamentos previstos.' },
+      { q: 'Quanto tempo demora?', a: 'Depende da dimensão da rede e das condições de acesso. Não anunciamos um prazo fixo antes da avaliação. A janela de chegada é confirmada por telefone e depende da situação operacional.' },
+      { q: 'Fazem a ligação elétrica dos equipamentos?', a: 'A parte elétrica deve ser executada por um profissional habilitado para essa especialidade. A nossa intervenção concentra-se na canalização e nos esgotos, em coordenação com os restantes trabalhos.' }
+    ],
+    related: [
+      ['/remodelacao-casa-de-banho', 'Remodelação de casas de banho'],
+      ['/manutencao-canalizacao', 'Manutenção de canalização'],
+      ['/transparence-prix', 'Tabela de preços e condições'],
+      ...commonRelated.slice(2)
+    ]
+  },
+  {
+    slug: 'manutencao-canalizacao',
+    file: 'manutencao-canalizacao.html',
+    path: '/manutencao-canalizacao',
+    title: 'Manutenção de canalização em Trás-os-Montes | Norte Reparos',
+    description: 'Manutenção preventiva e corretiva de canalização em Trás-os-Montes: fugas, pressão, pontos de água, esquentadores e caldeiras. Orçamento por escrito.',
+    h1: 'Manutenção de canalização',
+    answer: 'Fazemos manutenção preventiva e corretiva de canalização em habitações e pequenos espaços de Trás-os-Montes: verificação de fugas, pressão, pontos de água, esquentadores e caldeiras. A intervenção começa por um diagnóstico e um orçamento por escrito. Envie a localidade e uma descrição do problema.',
+    serviceName: 'Manutenção de canalização',
+    serviceType: 'Manutenção preventiva e corretiva de canalização',
+    sections: [
+      section('O que inclui a manutenção?', `
+        <p>A manutenção começa por ouvir o que observou e por verificar os pontos que podem explicar o problema. O objetivo é distinguir o que precisa de correção imediata do que pode ser acompanhado.</p>
+        ${ul([
+          'Inspeção visual de tubagens, torneiras, autoclismos e ligações.',
+          'Verificação de fugas visíveis e de sinais de humidade.',
+          'Leitura da pressão e observação do funcionamento dos pontos de água.',
+          'Verificação do estado de esquentadores e caldeiras.',
+          'Registo do que foi observado e das recomendações.'
+        ])}
+        <p>Quando é necessária uma reparação, o âmbito é explicado antes de avançar. O orçamento por escrito apresenta os valores aplicáveis.</p>
+      `),
+      stepsSection([
+        'Descreva o problema e indique a localidade.',
+        'Envie fotografias ou um vídeo curto quando possível.',
+        'Avaliamos o que pode ser verificado à distância e o que exige visita.',
+        'Apresentamos o orçamento por escrito para a intervenção proposta.',
+        'Executamos a manutenção ou a reparação e confirmamos o resultado.'
+      ]),
+      priceSection(),
+      section('Quando devo pedir manutenção?', `
+        <p>Há sinais que justificam uma verificação antes de se transformarem numa reparação maior. Não é necessário esperar por uma fuga ativa para pedir ajuda.</p>
+        ${ul([
+          'Manchas de humidade ou água a aparecer em paredes ou pavimentos.',
+          'Ruídos de água corrente quando tudo está fechado.',
+          'Pressão baixa ou irregular nas torneiras e no duche.',
+          'Água quente com variações ou equipamento a apagar.',
+          'Autoclismo a correr ou torneira a pingar de forma persistente.'
+        ])}
+        <p>Descreva o que observa e há quanto tempo. Essa informação ajuda a preparar a visita e a definir o âmbito.</p>
+      `),
+      zonesSection('Recebemos pedidos de manutenção de canalização em habitações e pequenos espaços de Trás-os-Montes dentro da cobertura definida.'),
+      section('Quanto tempo demora?', `
+        <p>A duração depende do que for encontrado no diagnóstico e do acesso aos pontos de canalização. Não anunciamos um prazo fixo antes de conhecer a situação.</p>
+        <p>O orçamento define o âmbito e as condições da intervenção. A janela de chegada é confirmada por telefone e depende da situação operacional.</p>
+      `)
+    ],
+    faqs: [
+      { q: 'Fazem manutenção preventiva?', a: 'Sim. A manutenção pode incluir a verificação de fugas, pressão, pontos de água, esquentadores e caldeiras. O âmbito é definido depois de ouvir a descrição do problema e de avaliar o que é possível verificar.' },
+      { q: 'Quanto custa uma visita de manutenção?', a: 'Em dias úteis, entre as 09:00 e as 18:00, a mão de obra é de 70 €/hora e a deslocação de 30 €. À noite, aos fins de semana e feriados, a mão de obra é de 100 €/hora e a deslocação de 50 €. Os valores são TTC, com IVA incluído.' },
+      { q: 'O que devo enviar antes da visita?', a: 'Envie a localidade, uma descrição do problema, fotografias ou um vídeo curto. Indique também se a água foi cortada ou se existe alguma situação urgente a considerar.' },
+      { q: 'Quanto tempo demora?', a: 'Depende do que for encontrado no diagnóstico e do acesso aos pontos de canalização. Não anunciamos um prazo fixo antes da avaliação. A janela de chegada é confirmada por telefone e depende da situação operacional.' },
+      { q: 'A manutenção inclui a reparação?', a: 'A manutenção e a reparação são âmbitos diferentes. Se for necessária uma reparação, explicamos o que foi encontrado e apresentamos o orçamento por escrito antes de avançar.' }
+    ],
+    related: [
+      ['/instalacao-esquentadores', 'Instalação de esquentadores'],
+      ['/instalacao-caldeiras', 'Instalação e substituição de caldeiras'],
+      ['/transparence-prix', 'Tabela de preços e condições'],
+      ...commonRelated.slice(2)
+    ]
+  },
+  {
+    slug: 'zona-intervencao',
+    file: 'zona-intervencao.html',
+    path: '/zona-intervencao',
+    title: 'Zona de intervenção em Trás-os-Montes | Norte Reparos',
+    description: 'Zona de intervenção da Norte Reparos: base em Macedo de Cavaleiros, máximo de 130 km por estrada em Portugal. Disponibilidade confirmada conforme a localização.',
+    h1: 'Zona de intervenção em Trás-os-Montes',
+    answer: 'A Norte Reparos trabalha a partir de Macedo de Cavaleiros e cobre pedidos de canalização num máximo de 130 km por estrada em Portugal. A disponibilidade de cada localidade é confirmada conforme a localização e a situação operacional. Indique a freguesia e o código postal quando pedir um orçamento.',
+    serviceName: 'Canalização em Trás-os-Montes',
+    serviceType: 'Canalização',
+    sections: [
+      section('Como é definida a zona?', `
+        <p>A base de trabalho é Macedo de Cavaleiros. A referência de cobertura é um máximo de 130 km por estrada em Portugal, medida a partir dessa base. Não usamos distâncias em linha reta nem prometemos cobertura fora deste limite.</p>
+        <p>As localidades entre 125 km e 135 km são verificadas manualmente antes de confirmar a disponibilidade. Viseu e Tavira ficam fora da zona. Não assumimos pedidos fora de Portugal.</p>
+        <p>A zona é uma referência operacional, não uma promessa de cobertura imediata. A confirmação depende da localização, do tipo de trabalho e da situação operacional.</p>
+        <p>Quando a localidade está próxima do limite, pedimos o código postal e confirmamos a estrada utilizada. Não prometemos uma hora de chegada antes de validar a localização e a situação operacional.</p>
+        <p>Se a localidade não estiver na lista, isso não significa que esteja automaticamente fora da cobertura. A confirmação é feita caso a caso.</p>
+      `),
+      section('Que localidades são referência?', `
+        <p>As localidades abaixo são exemplos de referência para pedidos. A lista não substitui a confirmação por telefone.</p>
+        ${ul(ZONES)}
+        <p>Se a sua localidade não estiver na lista, indique a freguesia e o código postal. A disponibilidade é confirmada conforme a localização e a situação operacional.</p>
+      `),
+      section('Como confirmar a disponibilidade?', `
+        ${ol([
+          'Ligue para 928 484 451 ou envie WhatsApp com a freguesia e o código postal.',
+          'Indique o tipo de trabalho e o prazo desejado, se existir.',
+          'Enviamos as indicações para fotografias ou medidas quando ajudam a avaliar o pedido.',
+          'Confirmamos se a localidade está dentro da cobertura e qual é a próxima etapa.'
+        ])}
+        <p>A confirmação é feita caso a caso. O facto de uma localidade estar na lista não significa que exista uma vaga imediata.</p>
+      `),
+      priceSection('Quanto custa a deslocação?'),
+      section('A zona é uma promessa de cobertura?', `
+        <p>Não. A lista de localidades é uma referência de trabalho, não um contrato de cobertura imediata. A disponibilidade é confirmada conforme a localização e a situação operacional.</p>
+        <p>Quando a localidade está próxima do limite de 130 km, a confirmação é feita com mais cuidado. Se não for possível garantir a deslocação, dizemo-lo antes de marcar a intervenção.</p>
+      `)
+    ],
+    faqs: [
+      { q: 'Qual é a base de trabalho?', a: 'A base de trabalho é Macedo de Cavaleiros. A referência de cobertura é um máximo de 130 km por estrada em Portugal. A disponibilidade é confirmada conforme a localização e a situação operacional.' },
+      { q: 'Cobrem Viseu ou Tavira?', a: 'Não. Viseu e Tavira ficam fora da zona de referência. A disponibilidade é confirmada apenas dentro do limite de 130 km por estrada a partir de Macedo de Cavaleiros.' },
+      { q: 'Como sei se a minha localidade está coberta?', a: 'Indique a freguesia e o código postal por telefone ou WhatsApp. Confirmamos a localização e a disponibilidade antes de marcar qualquer intervenção.' },
+      { q: 'A deslocação tem um preço fixo?', a: 'Em dias úteis, entre as 09:00 e as 18:00, a deslocação é de 30 €. À noite, aos fins de semana e feriados, é de 50 €. Os valores são TTC, com IVA incluído. Não há preço ao quilómetro.' },
+      { q: 'Fazem intervenções fora de Portugal?', a: 'Não assumimos pedidos fora de Portugal. A cobertura é definida em Portugal, num máximo de 130 km por estrada a partir de Macedo de Cavaleiros.' }
+    ],
+    related: [
+      ['/contactos', 'Contactos e pedido de orçamento'],
+      ['/transparence-prix', 'Tabela de preços e condições'],
+      ...commonRelated.slice(0, 4)
+    ]
+  },
+  {
+    slug: 'sobre',
+    file: 'sobre.html',
+    path: '/sobre',
+    title: 'Sobre a Norte Reparos | Canalização em Trás-os-Montes',
+    description: 'Conheça a Norte Reparos: equipa de canalização com base em Macedo de Cavaleiros, dedicada a instalação, remodelação e manutenção em Trás-os-Montes.',
+    h1: 'Sobre a Norte Reparos',
+    answer: 'A Norte Reparos é uma equipa de canalização com base em Macedo de Cavaleiros, dedicada a instalação, remodelação e manutenção em Trás-os-Montes. O trabalho é planeado, o âmbito é confirmado por escrito e os valores são TTC. Falamos português europeu e trabalhamos em Portugal.',
+    serviceName: 'Canalização em Trás-os-Montes',
+    serviceType: 'Canalização',
+    sections: [
+      section('Quem somos?', `
+        <p>Somos uma equipa de canalização dedicada a trabalhos planeados: instalação, remodelação e manutenção. A base de trabalho é Macedo de Cavaleiros e os pedidos são organizados por telefone e WhatsApp.</p>
+        <p>O nosso foco são as habitações e os pequenos espaços de Trás-os-Montes. Cada pedido é avaliado antes de ser marcado, para que o âmbito e as condições fiquem claros.</p>
+        <p>Não publicamos uma morada de atendimento ao público. A base de trabalho e a cobertura são confirmadas no contacto.</p>
+      `),
+      section('O que fazemos?', `
+        <p>O trabalho organiza-se em cinco áreas de canalização. Cada uma tem um processo próprio, mas todas seguem a mesma lógica: avaliar, definir o âmbito e confirmar por escrito.</p>
+        ${ul([
+          '<a href="/instalacao-esquentadores">Instalação de esquentadores</a> elétricos e a gás.',
+          '<a href="/instalacao-caldeiras">Instalação e substituição de caldeiras</a>.',
+          '<a href="/remodelacao-casa-de-banho">Remodelação de casas de banho</a> e pontos de água.',
+          '<a href="/instalacao-sanitaria">Instalação sanitária</a> e redes de água e esgoto.',
+          '<a href="/manutencao-canalizacao">Manutenção de canalização</a> preventiva e corretiva.'
+        ])}
+        <p>A parte elétrica é executada por profissionais habilitados para essa especialidade. A nossa intervenção concentra-se na canalização e nos esgotos.</p>
+      `),
+      section('Como trabalhamos?', `
+        ${ol([
+          'Ouvimos o pedido e confirmamos a localidade e o tipo de trabalho.',
+          'Pedimos fotografias, medidas ou plantas quando ajudam a compreender o espaço.',
+          'Definimos o âmbito e apresentamos um orçamento por escrito.',
+          'Executamos o trabalho combinado e testamos o resultado.',
+          'Explicamos o que foi feito e o que deve ser acompanhado.'
+        ])}
+        <p>O orçamento é a referência do trabalho. Se for necessário alterar o âmbito, explicamos a razão e o impacto antes de avançar.</p>
+      `),
+      priceSection(),
+      section('Que compromissos assumimos?', `
+        ${ul([
+          'Orçamento por escrito antes de qualquer intervenção.',
+          'Preços TTC, com IVA incluído, sem zonas de preço nem preço ao quilómetro.',
+          'Confirmação da disponibilidade conforme a localização e a situação operacional.',
+          'Seguro de responsabilidade civil profissional até 50.000 €.',
+          'Nos equipamentos, aplica-se a garantia do fabricante.'
+        ])}
+        <p>Estes compromissos são a base da relação de trabalho. Não anunciamos prazos de chegada antes de confirmar a situação operacional.</p>
+      `),
+      section('Onde estamos?', `
+        <p>A base de trabalho é Macedo de Cavaleiros, no distrito de Bragança. A cobertura de referência é um máximo de 130 km por estrada em Portugal.</p>
+        <p>Os pedidos são organizados por telefone e WhatsApp. Indique a freguesia e o código postal para confirmarmos a localização.</p>
+        <p>Não temos uma morada de atendimento ao público publicada neste site. A base de trabalho é o ponto de partida das deslocações.</p>
+      `)
+    ],
+    faqs: [
+      { q: 'Onde fica a Norte Reparos?', a: 'A base de trabalho é Macedo de Cavaleiros, no distrito de Bragança. A cobertura de referência é um máximo de 130 km por estrada em Portugal. A disponibilidade é confirmada conforme a localização e a situação operacional.' },
+      { q: 'Que serviços prestam?', a: 'Instalação de esquentadores, instalação e substituição de caldeiras, remodelação de casas de banho, instalação sanitária e manutenção de canalização. O âmbito de cada trabalho é confirmado por escrito.' },
+      { q: 'Trabalham com eletricidade?', a: 'A nossa intervenção concentra-se na canalização e nos esgotos. A parte elétrica deve ser executada por um profissional habilitado para essa especialidade.' },
+      { q: 'Têm seguro?', a: 'Sim. Temos seguro de responsabilidade civil profissional até 50.000 €. O detalhe do âmbito do seguro não é apresentado como cobertura automática de todas as situações.' },
+      { q: 'Como peço um orçamento?', a: 'Ligue para 928 484 451 ou envie WhatsApp. Indique a localidade, o tipo de trabalho e envie fotografias ou medidas quando existirem. O orçamento é confirmado por escrito antes da intervenção.' }
+    ],
+    related: [
+      ['/zona-intervencao', 'Zona de intervenção'],
+      ['/contactos', 'Contactos'],
+      ['/transparence-prix', 'Transparência de preços'],
+      ...commonRelated.slice(0, 4)
+    ]
+  },
+  {
+    slug: 'perguntas-frequentes',
+    file: 'perguntas-frequentes.html',
+    path: '/perguntas-frequentes',
+    title: 'Perguntas frequentes sobre canalização | Norte Reparos',
+    description: 'Respostas sobre instalação, remodelação e manutenção de canalização em Trás-os-Montes: preços TTC, orçamento por escrito, zona de intervenção e garantias.',
+    h1: 'Perguntas frequentes sobre canalização',
+    answer: 'Reunimos as perguntas mais comuns sobre instalação, remodelação e manutenção de canalização em Trás-os-Montes. As respostas explicam o processo, os preços TTC, a zona de intervenção e o que precisa de enviar para receber um orçamento por escrito com o âmbito definido.',
+    serviceName: 'Canalização em Trás-os-Montes',
+    serviceType: 'Canalização',
+    sections: [
+      priceSection('Quanto custa uma intervenção?'),
+      stepsSection([
+        'Ligue para 928 484 451 ou envie WhatsApp com a localidade.',
+        'Descreva o trabalho e envie fotografias, medidas ou plantas quando existirem.',
+        'Confirmamos o âmbito e a disponibilidade.',
+        'Apresentamos o orçamento por escrito antes da intervenção.'
+      ]),
+      zonesSection('Recebemos pedidos de canalização em Trás-os-Montes dentro da cobertura definida.'),
+      section('Os valores incluem IVA?', `
+        <p>Sim. Todos os valores indicados são TTC, com IVA incluído. A hora começada é devida e a deslocação é devida quando é realizada.</p>
+        <p>O orçamento por escrito apresenta o âmbito e os valores aplicáveis. Não usamos uma tabela separada com valores sem imposto.</p>
+      `),
+      section('Que garantia tenho?', `
+        <p>Nos equipamentos, aplica-se a garantia do fabricante. O orçamento identifica o equipamento e o âmbito da intervenção.</p>
+        <p>Não anunciamos uma garantia comercial própria nem prometemos resultados que dependam de condições que não controlamos. O que está incluído é explicado antes de começar.</p>
+      `)
+    ],
+    faqs: [
+      { q: 'Como é calculado o preço?', a: 'O preço tem duas componentes: mão de obra por hora e deslocação. Em dias úteis, entre as 09:00 e as 18:00, a mão de obra é de 70 €/hora e a deslocação de 30 €. À noite, aos fins de semana e feriados, a mão de obra é de 100 €/hora e a deslocação de 50 €. A hora começada é devida.' },
+      { q: 'O orçamento é gratuito?', a: 'O orçamento por escrito é apresentado antes da intervenção. Quando é necessária uma deslocação para avaliar o trabalho, essa deslocação segue a tabela indicada. Não prometemos orçamento gratuito com deslocação.' },
+      { q: 'Quanto tempo demora a chegar?', a: 'Não é anunciado um prazo de chegada. A janela de chegada é confirmada por telefone e depende da situação operacional.' },
+      { q: 'Trabalham ao fim de semana?', a: 'A tabela inclui o período de noite, fins de semana e feriados. A disponibilidade real é confirmada por telefone, conforme a localização e a situação operacional.' },
+      { q: 'Fazem intervenções em esquentadores a gás?', a: 'Sim. A nossa equipa realiza intervenções em esquentadores elétricos e a gás, com a habilitação necessária. A avaliação prévia do local e da evacuação de gases faz parte do processo.' },
+      { q: 'Que zonas cobrem?', a: 'A base de trabalho é Macedo de Cavaleiros. A referência de cobertura é um máximo de 130 km por estrada em Portugal. A disponibilidade é confirmada conforme a localização e a situação operacional.' },
+      { q: 'Os equipamentos têm garantia?', a: 'Nos equipamentos, aplica-se a garantia do fabricante. O orçamento identifica o equipamento e o âmbito da intervenção. Não anunciamos uma garantia comercial própria.' },
+      { q: 'Como peço um orçamento?', a: 'Ligue para 928 484 451 ou envie WhatsApp. Indique a localidade, o tipo de trabalho e envie fotografias ou medidas quando existirem. O orçamento é confirmado por escrito antes da intervenção.' }
+    ],
+    related: [
+      ['/transparence-prix', 'Transparência de preços'],
+      ['/zona-intervencao', 'Zona de intervenção'],
+      ['/contactos', 'Contactos'],
+      ...commonRelated.slice(0, 3)
+    ]
+  },
+  {
+    slug: 'contactos',
+    file: 'contactos.html',
+    path: '/contactos',
+    title: 'Contactos da Norte Reparos | Canalização em Trás-os-Montes',
+    description: 'Contacte a Norte Reparos pelo telefone 928 484 451 ou WhatsApp. Peça um orçamento de canalização em Trás-os-Montes com âmbito confirmado por escrito.',
+    h1: 'Contactos da Norte Reparos',
+    answer: 'Pode pedir um orçamento de canalização pelo telefone 928 484 451 ou por WhatsApp. Indique a localidade, o tipo de trabalho e envie fotografias ou medidas quando existirem. Confirmamos as próximas etapas e a disponibilidade conforme a localização e a situação operacional.',
+    serviceName: 'Canalização em Trás-os-Montes',
+    serviceType: 'Canalização',
+    sections: [
+      section('Como pedir um orçamento?', `
+        ${ol([
+          'Ligue para 928 484 451 ou envie uma mensagem por WhatsApp.',
+          'Indique a localidade, a freguesia e o código postal.',
+          'Descreva o trabalho e o que pretende instalar, substituir ou corrigir.',
+          'Envie fotografias, medidas ou plantas quando existirem.',
+          'Confirmamos o âmbito e apresentamos o orçamento por escrito.'
+        ])}
+        <p>Se preferir, comece por uma mensagem escrita. A chamada serve para confirmar os detalhes e a disponibilidade.</p>
+      `),
+      section('Que informações devo enviar?', `
+        <p>Quanto mais claro for o pedido, mais rápida é a preparação do orçamento. Não precisa de ter tudo no primeiro contacto.</p>
+        ${ul([
+          'Localidade, freguesia e código postal.',
+          'Tipo de trabalho: instalação, substituição, remodelação ou manutenção.',
+          'Fotografias do espaço e do equipamento existente.',
+          'Medidas, planta ou desenho dos pontos de água, quando existirem.',
+          'Descrição do problema e há quanto tempo o observa.'
+        ])}
+        <p>Não envie documentos pessoais nem informação sensível na primeira mensagem. Os dados necessários para o orçamento são os do trabalho.</p>
+      `),
+      section('O que acontece depois do contacto?', `
+        <p>Depois do primeiro contacto, confirmamos a localidade e o tipo de trabalho. Se necessário, pedimos fotografias ou medidas adicionais para compreender melhor o espaço.</p>
+        <p>Em seguida, indicamos se o pedido pode ser avaliado à distância ou se precisa de uma visita. O orçamento por escrito apresenta o âmbito e os valores aplicáveis antes de qualquer intervenção.</p>
+        <p>Se a localidade estiver próxima do limite de cobertura, a confirmação é feita com mais cuidado. Dizemos-lhe com clareza se a deslocação é possível antes de marcar.</p>
+      `),
+      priceSection(),
+      zonesSection('A base de trabalho é Macedo de Cavaleiros. Recebemos pedidos de Trás-os-Montes dentro da cobertura definida.'),
+      section('Onde fica a base de trabalho?', `
+        <p>A base de trabalho é Macedo de Cavaleiros, no distrito de Bragança. Os pedidos são organizados por telefone e WhatsApp, com confirmação da localização antes da deslocação.</p>
+        <p>Não publicamos uma morada de atendimento ao público. A cobertura de referência é um máximo de 130 km por estrada em Portugal.</p>
+      `)
+    ],
+    faqs: [
+      { q: 'Qual é o número de telefone?', a: 'O número é 928 484 451. O mesmo número está disponível por WhatsApp. Indique a localidade e o tipo de trabalho para prepararmos o pedido.' },
+      { q: 'Posso pedir orçamento por WhatsApp?', a: 'Sim. Envie a localidade, a descrição do trabalho e fotografias ou medidas quando existirem. Confirmamos o âmbito e apresentamos o orçamento por escrito.' },
+      { q: 'Quanto custa a deslocação?', a: 'Em dias úteis, entre as 09:00 e as 18:00, a deslocação é de 30 €. À noite, aos fins de semana e feriados, é de 50 €. Os valores são TTC, com IVA incluído.' },
+      { q: 'Qual é a zona de intervenção?', a: 'A base é Macedo de Cavaleiros. A referência é um máximo de 130 km por estrada em Portugal. A disponibilidade é confirmada conforme a localização e a situação operacional.' },
+      { q: 'Atendem fora de Portugal?', a: 'Não assumimos pedidos fora de Portugal. A cobertura é definida em Portugal, num máximo de 130 km por estrada a partir de Macedo de Cavaleiros.' }
+    ],
+    related: [
+      ['/zona-intervencao', 'Zona de intervenção'],
+      ['/transparence-prix', 'Transparência de preços'],
+      ['/perguntas-frequentes', 'Perguntas frequentes'],
+      ...commonRelated.slice(0, 3)
+    ]
+  },
+  {
+    slug: 'transparence-prix',
+    file: 'transparence-prix.html',
+    path: '/transparence-prix',
+    title: 'Transparência de preços | Norte Reparos',
+    description: 'Tabela de preços da Norte Reparos: 70 €/hora + 30 € de deslocação em dias úteis, 100 €/hora + 50 € à noite, fins de semana e feriados. Valores TTC.',
+    h1: 'Transparência de preços',
+    answer: 'Os valores de mão de obra e deslocação da Norte Reparos são fixos por período: 70 €/hora e 30 € de deslocação em dias úteis das 09:00 às 18:00; 100 €/hora e 50 € à noite, fins de semana e feriados. Todos os valores são TTC, com IVA incluído.',
+    serviceName: 'Canalização em Trás-os-Montes',
+    serviceType: 'Canalização',
+    sections: [
+      section('Qual é a tabela de preços?', `
+        <p>A tabela é a referência para a mão de obra e a deslocação. O orçamento por escrito apresenta o âmbito e os valores aplicáveis antes da intervenção.</p>
+        ${priceTable}
+        <p><strong>Valores TTC, IVA incluído.</strong> A hora começada é devida. A deslocação é devida quando é realizada.</p>
+      `),
+      section('O que significa TTC?', `
+        <p>TTC significa que o valor apresentado já inclui o IVA. Não acrescentamos IVA no fim nem usamos uma tabela separada com valores sem imposto.</p>
+        <p>A hora começada é devida, mesmo que o trabalho termine antes da hora completa. O orçamento explica o que está incluído e o que depende de materiais ou equipamentos.</p>
+      `),
+      section('Como é calculado o preço?', `
+        ${ol([
+          'Confirmamos o tipo de trabalho e o período em que é realizado.',
+          'Aplicamos a tabela de mão de obra e deslocação correspondente.',
+          'Definimos o âmbito e os materiais ou equipamentos considerados.',
+          'Apresentamos o orçamento por escrito antes de começar.'
+        ])}
+        <p>Não há zonas de preço nem preço ao quilómetro. A deslocação tem um valor fixo por período, dentro da cobertura definida.</p>
+      `),
+      section('Existem taxas escondidas?', `
+        <p>Não. A tabela acima é a referência de mão de obra e deslocação. O orçamento por escrito apresenta o âmbito e os valores aplicáveis.</p>
+        <p>Se o trabalho exigir uma alteração ao âmbito, explicamos a razão e o impacto antes de avançar. Não acrescentamos valores que não estejam explicados.</p>
+        <p>A hora começada é devida. A deslocação é devida quando é realizada. Estas condições são explicadas antes da intervenção.</p>
+      `),
+      zonesSection('A tabela aplica-se dentro da cobertura definida, com base em Macedo de Cavaleiros e um máximo de 130 km por estrada em Portugal.'),
+      section('O que pode alterar o valor final?', `
+        <p>O valor final pode variar com o âmbito, o estado da instalação e os materiais ou equipamentos necessários. Essas variáveis são identificadas no orçamento.</p>
+        ${ul([
+          'Número de pontos de água ou de esgoto a instalar.',
+          'Necessidade de adaptar tubagens ou ligações existentes.',
+          'Equipamento escolhido e condições do local.',
+          'Trabalhos adicionais pedidos durante a intervenção.'
+        ])}
+        <p>Qualquer alteração é explicada antes de ser executada. O objetivo é que o valor final corresponda ao que foi acordado por escrito.</p>
+      `)
+    ],
+    faqs: [
+      { q: 'Qual é o preço por hora?', a: 'Em dias úteis, entre as 09:00 e as 18:00, a mão de obra é de 70 €/hora. À noite, aos fins de semana e feriados, é de 100 €/hora. A hora começada é devida.' },
+      { q: 'Quanto custa a deslocação?', a: 'Em dias úteis, entre as 09:00 e as 18:00, a deslocação é de 30 €. À noite, aos fins de semana e feriados, é de 50 €. A deslocação é devida quando é realizada.' },
+      { q: 'Os valores incluem IVA?', a: 'Sim. Todos os valores são TTC, com IVA incluído. Não apresentamos uma tabela separada com valores sem imposto.' },
+      { q: 'Há preço ao quilómetro?', a: 'Não. A deslocação tem um valor fixo por período. Não usamos zonas de preço nem preço ao quilómetro.' },
+      { q: 'O orçamento é sempre por escrito?', a: 'Sim. O orçamento por escrito é confirmado antes de qualquer intervenção. Se o âmbito mudar, explicamos o impacto antes de avançar.' }
+    ],
+    related: [
+      ['/contactos', 'Contactos e pedido de orçamento'],
+      ['/zona-intervencao', 'Zona de intervenção'],
+      ['/perguntas-frequentes', 'Perguntas frequentes'],
+      ...commonRelated.slice(0, 4)
+    ]
+  }
+];
+
+function extractScripts(html, predicate) {
+  const scripts = html.match(/<script\b[^>]*>[\s\S]*?<\/script>/gi) || [];
+  return scripts.filter((script) => !/application\/ld\+json/i.test(script) && predicate(script));
+}
+
+function trackingFragments() {
+  const seed = fs.readFileSync(TRACKING_SEED, 'utf8');
+  const rgpd = extractScripts(seed, (s) => s.includes('data-rgpd-marker')).join('\n');
+  const ga4 = extractScripts(seed, (s) => s.includes('googletagmanager') || s.includes('G-VWSWFQB71H')).join('\n');
+  const consent = extractScripts(seed, (s) => s.includes('rgpd-accept-cnr')).join('\n');
+  const ctaStack = extractScripts(seed, (s) => s.includes('data-cta-stack="v1"')).join('\n');
+  return [rgpd, ga4, consent, ctaStack].filter(Boolean).join('\n');
+}
+
+function jsonLd(page) {
+  const pageUrl = `${DOMAIN}${page.path}`;
+  const breadcrumbItems = page.path === '/'
+    ? [{ '@type': 'ListItem', position: 1, name: 'Início', item: `${DOMAIN}/` }]
+    : [
+        { '@type': 'ListItem', position: 1, name: 'Início', item: `${DOMAIN}/` },
+        { '@type': 'ListItem', position: 2, name: page.h1, item: pageUrl }
+      ];
+  return JSON.stringify({
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': ['Plumber', 'LocalBusiness'],
+        '@id': `${DOMAIN}/#organization`,
+        name: 'Norte Reparos',
+        url: `${DOMAIN}/`,
+        telephone: PHONE,
+        email: EMAIL,
+        image: OG_IMAGE,
+        priceRange: '70–100 €/hora; deslocação 30–50 €; TTC',
+        address: {
+          '@type': 'PostalAddress',
+          addressLocality: 'Macedo de Cavaleiros',
+          addressRegion: 'Bragança',
+          addressCountry: 'PT'
+        },
+        areaServed: [
+          { '@type': 'AdministrativeArea', name: 'Trás-os-Montes' },
+          { '@type': 'Country', name: 'Portugal' }
+        ],
+        contactPoint: {
+          '@type': 'ContactPoint',
+          telephone: PHONE,
+          contactType: 'customer service',
+          areaServed: 'PT',
+          availableLanguage: 'Portuguese'
+        },
+        sameAs: [
+          'https://eletricista-norte-reparos.pt',
+          'https://canalizador-urgente.pt',
+          'https://eletricista-urgente.pt'
+        ]
+      },
+      {
+        '@type': 'WebSite',
+        '@id': `${DOMAIN}/#website`,
+        url: `${DOMAIN}/`,
+        name: 'Norte Reparos',
+        inLanguage: 'pt-PT',
+        publisher: { '@id': `${DOMAIN}/#organization` }
+      },
+      {
+        '@type': 'WebPage',
+        '@id': `${pageUrl}#webpage`,
+        url: pageUrl,
+        name: page.title,
+        description: page.description,
+        inLanguage: 'pt-PT',
+        isPartOf: { '@id': `${DOMAIN}/#website` },
+        about: { '@id': `${pageUrl}#service` },
+        primaryImageOfPage: { '@type': 'ImageObject', url: OG_IMAGE }
+      },
+      {
+        '@type': 'Service',
+        '@id': `${pageUrl}#service`,
+        name: page.serviceName,
+        serviceType: page.serviceType,
+        provider: { '@id': `${DOMAIN}/#organization` },
+        areaServed: { '@type': 'AdministrativeArea', name: 'Trás-os-Montes' },
+        offers: {
+          '@type': 'Offer',
+          priceCurrency: 'EUR',
+          description: 'Mão de obra: 70 €/hora em dias úteis das 09:00 às 18:00; 100 €/hora à noite, fins de semana e feriados. Deslocação: 30 € ou 50 €. Valores TTC, IVA incluído.',
+          priceSpecification: [
+            { '@type': 'UnitPriceSpecification', price: '70', priceCurrency: 'EUR', unitText: 'HORA', description: 'Dias úteis, 09:00–18:00' },
+            { '@type': 'UnitPriceSpecification', price: '30', priceCurrency: 'EUR', unitText: 'DESLOCAÇÃO', description: 'Dias úteis, 09:00–18:00' },
+            { '@type': 'UnitPriceSpecification', price: '100', priceCurrency: 'EUR', unitText: 'HORA', description: 'Noite, fins de semana e feriados' },
+            { '@type': 'UnitPriceSpecification', price: '50', priceCurrency: 'EUR', unitText: 'DESLOCAÇÃO', description: 'Noite, fins de semana e feriados' }
+          ]
+        }
+      },
+      {
+        '@type': 'FAQPage',
+        '@id': `${pageUrl}#faq`,
+        mainEntity: page.faqs.map((f) => ({
+          '@type': 'Question',
+          name: f.q,
+          acceptedAnswer: { '@type': 'Answer', text: f.a }
+        }))
+      },
+      {
+        '@type': 'BreadcrumbList',
+        '@id': `${pageUrl}#breadcrumb`,
+        itemListElement: breadcrumbItems
+      }
+    ]
+  });
+}
+
+function render(page, tracking) {
+  const pageUrl = `${DOMAIN}${page.path}`;
+  const breadcrumb = page.path === '/'
+    ? ''
+    : `<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Início</a><span aria-hidden="true">/</span><span>${esc(page.h1)}</span></nav>`;
+  const nav = `
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/" aria-label="Norte Reparos — página inicial"><span class="brand-mark">NR</span><span>Norte Reparos<small>Canalização · Trás-os-Montes</small></span></a>
+        <nav aria-label="Navegação principal">
+          <a href="/instalacao-esquentadores">Esquentadores</a>
+          <a href="/instalacao-caldeiras">Caldeiras</a>
+          <a href="/remodelacao-casa-de-banho">Casas de banho</a>
+          <a href="/instalacao-sanitaria">Instalação sanitária</a>
+          <a href="/manutencao-canalizacao">Manutenção</a>
+          <a href="/zona-intervencao">Zona</a>
+        </nav>
+        <a class="header-phone" href="tel:${PHONE}">${PHONE_DISPLAY}</a>
+      </div>
+    </header>`;
+  const hero = `
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Instalação · Remodelação · Manutenção</p>
+        <h1>${esc(page.h1)}</h1>
+        <p class="answer">${esc(page.answer)}</p>
+        <div class="cta-row">
+          <a class="button" href="tel:${PHONE}">Ligar ${PHONE_DISPLAY}</a>
+          <a class="button whatsapp" href="https://wa.me/${WHATSAPP}">Pedir por WhatsApp</a>
+        </div>
+        <ul class="trust">
+          <li>Orçamento por escrito</li>
+          <li>Valores TTC, IVA incluído</li>
+          <li>Disponibilidade confirmada por telefone</li>
+        </ul>
+      </div>
+    </section>`;
+  const footer = `
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <strong>Norte Reparos</strong>
+          <p>Canalização de instalação, remodelação e manutenção em Trás-os-Montes.</p>
+          <p>Base de trabalho: Macedo de Cavaleiros.</p>
+          <p>Valores TTC, IVA incluído.</p>
+        </div>
+        <div>
+          <strong>Serviços</strong>
+          <ul>
+            <li><a href="/instalacao-esquentadores">Esquentadores</a></li>
+            <li><a href="/instalacao-caldeiras">Caldeiras</a></li>
+            <li><a href="/remodelacao-casa-de-banho">Casas de banho</a></li>
+            <li><a href="/instalacao-sanitaria">Instalação sanitária</a></li>
+            <li><a href="/manutencao-canalizacao">Manutenção</a></li>
+          </ul>
+        </div>
+        <div>
+          <strong>Confiança</strong>
+          <ul>
+            <li><a href="/sobre">Sobre</a></li>
+            <li><a href="/zona-intervencao">Zona de intervenção</a></li>
+            <li><a href="/perguntas-frequentes">Perguntas frequentes</a></li>
+            <li><a href="/transparence-prix">Transparência de preços</a></li>
+            <li><a href="/contactos">Contactos</a></li>
+          </ul>
+        </div>
+        <div>
+          <strong>Contacto</strong>
+          <p><a href="tel:${PHONE}">${PHONE_DISPLAY}</a></p>
+          <p><a href="https://wa.me/${WHATSAPP}">WhatsApp</a></p>
+          <p>Seguro de responsabilidade civil profissional até 50.000 €.</p>
+        </div>
+      </div>
+      <div class="wrap legal">
+        <p>© 2026 Norte Reparos. Conteúdo em português europeu. As condições de cada intervenção são confirmadas por escrito.</p>
+      </div>
+    </footer>
+    <div class="sticky-cta"><a href="tel:${PHONE}">Ligar</a><a class="wa" href="https://wa.me/${WHATSAPP}">WhatsApp</a></div>`;
+  const schema = jsonLd(page);
+  return `<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(page.title)}</title>
+<meta name="description" content="${esc(page.description)}">
+<meta name="robots" content="index,follow">
+<meta name="cnr-socle" content="v1">
+<link rel="canonical" href="${pageUrl}">
+<link rel="alternate" hreflang="pt-PT" href="${pageUrl}">
+<meta name="theme-color" content="#0e7490">
+<meta property="og:title" content="${esc(page.title)}">
+<meta property="og:description" content="${esc(page.description)}">
+<meta property="og:url" content="${pageUrl}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:site_name" content="Norte Reparos">
+<meta property="og:image" content="${OG_IMAGE}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${esc(page.title)}">
+<meta name="twitter:description" content="${esc(page.description)}">
+<meta name="twitter:image" content="${OG_IMAGE}">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<script src="/counter.js" defer></script>
+<script type="application/ld+json">${schema}</script>
+${tracking}
+</head>
+<body>
+${nav}
+${breadcrumb}
+${hero}
+<main id="conteudo">
+  <div class="wrap content">
+    ${page.sections.join('\n')}
+    ${faqSection(page.faqs)}
+    ${relatedSection(page.related)}
+  </div>
+</main>
+${footer}
+<script>
+(function(){
+  function bind(){
+    document.querySelectorAll('a[href^="tel:"]').forEach(function(a){a.addEventListener('click',function(){if(window.trackTelClick)window.trackTelClick('${PHONE}');});});
+    document.querySelectorAll('a[href*="wa.me/"]').forEach(function(a){a.addEventListener('click',function(){if(window.trackWhatsAppClick)window.trackWhatsAppClick('${page.slug}');});});
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',bind);}else{bind();}
+})();
+</script>
+<style>
+:root{--brand:#0e7490;--brand-dark:#155e75;--ink:#17202a;--muted:#4b5563;--bg:#f5f7f9;--card:#fff;--line:#d7dee3;--wa:#25d366}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+a{color:var(--brand);text-decoration-thickness:.08em;text-underline-offset:.15em}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1rem}
+.site-header{background:var(--brand);color:#fff;position:sticky;top:0;z-index:50;box-shadow:0 2px 10px #0002}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:72px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:.65rem;color:#fff;text-decoration:none;font-weight:800;line-height:1.1}
+.brand-mark{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:#fff;color:var(--brand);font-size:.95rem}
+.brand small{display:block;font-size:.7rem;font-weight:500;opacity:.9;margin-top:.15rem}
+.site-header nav{display:flex;gap:.85rem;flex-wrap:wrap;font-size:.88rem;margin-left:auto}
+.site-header nav a{color:#fff;text-decoration:none;opacity:.95}
+.site-header nav a:hover{text-decoration:underline}
+.header-phone{background:#fff;color:var(--brand);padding:.55rem .8rem;border-radius:8px;text-decoration:none;font-weight:800;font-size:.9rem;white-space:nowrap}
+.breadcrumb{max-width:1080px;margin:1rem auto 0;padding:0 1rem;font-size:.85rem;color:var(--muted);display:flex;gap:.5rem;flex-wrap:wrap}
+.breadcrumb a{color:var(--brand)}
+.hero{background:linear-gradient(135deg,var(--brand),var(--brand-dark));color:#fff;padding:2.6rem 0 2rem}
+.hero h1{font-size:clamp(1.9rem,5vw,3.1rem);line-height:1.12;margin:.35rem 0 1rem;max-width:900px}
+.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:.75rem;font-weight:800;opacity:.9;margin:0}
+.answer{font-size:1.1rem;max-width:820px;margin:0 0 1.3rem}
+.cta-row{display:flex;gap:.7rem;flex-wrap:wrap}
+.button{display:inline-block;background:#fff;color:var(--brand);padding:.8rem 1rem;border-radius:8px;text-decoration:none;font-weight:800}
+.button.whatsapp{background:var(--wa);color:#062d16}
+.trust{list-style:none;padding:0;margin:1.4rem 0 0;display:flex;gap:1rem;flex-wrap:wrap;font-size:.88rem}
+.trust li::before{content:"✓";font-weight:900;margin-right:.35rem}
+.content{padding:1.2rem 0 2rem}
+.card{background:var(--card);border-radius:12px;padding:1.25rem;margin:1rem 0;box-shadow:0 2px 10px #0000000d}
+.card h2{color:var(--brand-dark);font-size:1.35rem;line-height:1.25;margin:.1rem 0 .8rem}
+.card h3{font-size:1.05rem;margin:1.1rem 0 .4rem}
+.card p{margin:.55rem 0}
+.card ul,.card ol{margin:.6rem 0 .8rem;padding-left:1.3rem}
+.card li{margin:.3rem 0}
+table{width:100%;border-collapse:collapse;margin:.8rem 0}
+caption{text-align:left;font-weight:700;padding:.2rem 0 .5rem}
+th,td{padding:.7rem;border:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#eaf4f6}
+.service-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.8rem;margin:1rem 0}
+.service-card{display:flex;flex-direction:column;gap:.25rem;background:#f0f9fb;border:1px solid #cfe7ec;border-radius:10px;padding:.9rem;text-decoration:none;color:var(--ink)}
+.service-card strong{color:var(--brand-dark)}
+.service-card span{font-size:.9rem;color:var(--muted)}
+.service-card:hover{border-color:var(--brand)}
+.faq h3{color:var(--brand-dark)}
+.links{columns:2;column-gap:1.5rem}
+.site-footer{background:#16232d;color:#fff;margin-top:2rem;padding:2rem 0 1rem}
+.footer-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr 1.2fr;gap:1.2rem}
+.site-footer strong{display:block;margin-bottom:.5rem}
+.site-footer p{margin:.35rem 0;font-size:.9rem;color:#d7e2e8}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.site-footer li{margin:.3rem 0}
+.site-footer a{color:#fff}
+.legal{border-top:1px solid #ffffff26;margin-top:1.2rem;padding-top:.8rem;font-size:.8rem;color:#b8c7d0}
+.sticky-cta{display:none}
+@media(max-width:820px){.footer-grid{grid-template-columns:1fr 1fr}.site-header nav{order:3;width:100%;margin-left:0;gap:.7rem}.header-phone{margin-left:auto}}
+@media(max-width:640px){.header-inner{padding:.6rem 0}.brand small{display:none}.hero{padding:1.8rem 0 1.5rem}.card{padding:1rem}.links{columns:1}.footer-grid{grid-template-columns:1fr}.sticky-cta{display:flex;position:fixed;left:0;right:0;bottom:0;background:var(--brand);padding:.55rem;gap:.5rem;z-index:100}.sticky-cta a{flex:1;text-align:center;background:#fff;color:var(--brand);padding:.7rem;border-radius:8px;text-decoration:none;font-weight:800}.sticky-cta a.wa{background:var(--wa);color:#062d16}body{padding-bottom:64px}th,td{font-size:.86rem;padding:.55rem}}
+</style>
+</body>
+</html>`;
+}
+
+const tracking = trackingFragments();
+for (const page of pages) {
+  fs.writeFileSync(path.join(PUBLIC, page.file), render(page, tracking).replace(/[ \t]+$/gm, '') + '\n');
+  console.log(`WROTE ${page.path} -> client/public/${page.file}`);
+}

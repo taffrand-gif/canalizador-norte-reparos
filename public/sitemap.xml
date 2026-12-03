@@ -297,8 +297,15 @@
     <changefreq>monthly</changefreq>
   </url>
 <url><loc>https://canalizador-norte-reparos.pt/guia-completo-canalizacao-tras-os-montes</loc><lastmod>2026-06-23</lastmod><priority>0.7</priority></url>
+<url><loc>https://canalizador-norte-reparos.pt/instalacao-caldeiras</loc><lastmod>2026-12-03</lastmod><priority>0.9</priority></url>
+<url><loc>https://canalizador-norte-reparos.pt/instalacao-esquentadores</loc><lastmod>2026-12-03</lastmod><priority>0.9</priority></url>
+<url><loc>https://canalizador-norte-reparos.pt/instalacao-sanitaria</loc><lastmod>2026-12-03</lastmod><priority>0.9</priority></url>
+<url><loc>https://canalizador-norte-reparos.pt/manutencao-canalizacao</loc><lastmod>2026-12-03</lastmod><priority>0.9</priority></url>
+<url><loc>https://canalizador-norte-reparos.pt/perguntas-frequentes</loc><lastmod>2026-12-03</lastmod><priority>0.7</priority></url>
 <url><loc>https://canalizador-norte-reparos.pt/precos</loc><lastmod>2026-06-23</lastmod><priority>0.85</priority></url>
+<url><loc>https://canalizador-norte-reparos.pt/remodelacao-casa-de-banho</loc><lastmod>2026-12-03</lastmod><priority>0.9</priority></url>
 <url><loc>https://canalizador-norte-reparos.pt/sobre</loc><lastmod>2026-06-23</lastmod><priority>0.7</priority></url>
+<url><loc>https://canalizador-norte-reparos.pt/transparence-prix</loc><lastmod>2026-12-03</lastmod><priority>0.85</priority></url>
 <url>
     <loc>https://canalizador-norte-reparos.pt/tuto/como-desentupir-lava-loica</loc>
     <lastmod>2026-07-03</lastmod>
@@ -381,4 +388,5 @@
   </url>
 <url><loc>https://canalizador-norte-reparos.pt/desentupimento</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
 <url><loc>https://canalizador-norte-reparos.pt/assistencia-redes</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
+<url><loc>https://canalizador-norte-reparos.pt/zona-intervencao</loc><lastmod>2026-12-03</lastmod><priority>0.7</priority></url>
 </urlset>
