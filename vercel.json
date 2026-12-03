@@ -147,31 +147,31 @@
     },
     {
       "source": "/blog",
-      "destination": "/app.html"
+      "destination": "/app"
     },
     {
       "source": "/fugas-agua",
-      "destination": "/app.html"
+      "destination": "/app"
     },
     {
       "source": "/esquentadores",
-      "destination": "/app.html"
+      "destination": "/app"
     },
     {
       "source": "/casas-banho",
-      "destination": "/app.html"
+      "destination": "/app"
     },
     {
       "source": "/canalizacao",
-      "destination": "/app.html"
+      "destination": "/app"
     },
     {
       "source": "/:service-:city",
-      "destination": "/app.html"
+      "destination": "/app"
     },
     {
       "source": "/:service-:freguesia-:parentCity",
-      "destination": "/app.html"
+      "destination": "/app"
     }
   ],
   "headers": [
