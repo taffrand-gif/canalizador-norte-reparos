@@ -6,6 +6,10 @@
   "framework": "vite",
   "rewrites": [
     {
+      "source": "/",
+      "destination": "/home.html"
+    },
+    {
       "source": "/canalizador-:city",
       "destination": "/canalizador-:city.html"
     },
@@ -1688,6 +1692,11 @@
     }
   ],
   "redirects": [
+    {
+      "source": "/home",
+      "destination": "/",
+      "statusCode": 301
+    },
     {
       "source": "/desentupimento-mogadouro",
       "destination": "/canalizador-desentupimento-mogadouro",
