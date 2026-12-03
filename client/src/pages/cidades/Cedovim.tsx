@@ -15,7 +15,7 @@ export default function Cedovim() {
   const faqs = [
     {
       question: "Qual o preço de canalizador em Cedovim?",
-      answer: "Em Cedovim, a deslocação é de 30€ (zona de cobertura a partir de Macedo de Cavaleiros). A mão de obra é 70€/h. Mínimo faturado: 100 € em dias úteis e 150 € à noite, fins de semana e feriados (deslocação + 1 hora; cada hora começada é devida). O preço é sempre comunicado antes de qualquer intervenção."
+      answer: "Em Cedovim, a deslocação é de 30€ (zona de cobertura em Trás-os-Montes). A mão de obra é 70€/h. Mínimo faturado: 100 € em dias úteis e 150 € à noite, fins de semana e feriados (deslocação + 1 hora; cada hora começada é devida). O preço é sempre comunicado antes de qualquer intervenção."
     },
     {
       question: "Fazem urgências de canalizações 24h em Cedovim?",

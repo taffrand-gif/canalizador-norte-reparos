@@ -320,7 +320,7 @@ export default function StructuredData() {
  "name": "Qual é a zona de cobertura?",
  "acceptedAnswer": {
  "@type": "Answer",
- "text": "Trabalhamos até 130 km por estrada desde Macedo de Cavaleiros, incluindo Bragança, Mirandela, Miranda do Douro, Vinhais, Chaves, Vila Real, Mogadouro, Torre de Moncorvo, Freixo de Espada à Cinta, Valpaços e Alfândega da Fé. A disponibilidade é confirmada conforme a localização e a situação operacional."
+ "text": "Trabalhamos até 130 km por estrada em Trás-os-Montes, incluindo Bragança, Mirandela, Miranda do Douro, Vinhais, Chaves, Vila Real, Mogadouro, Torre de Moncorvo, Freixo de Espada à Cinta, Valpaços e Alfândega da Fé. A disponibilidade é confirmada conforme a localização e a situação operacional."
  }
  },
  {

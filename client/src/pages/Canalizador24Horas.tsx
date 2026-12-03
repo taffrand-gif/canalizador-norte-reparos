@@ -238,7 +238,7 @@ export default function Canalizador24Horas() {
               <p className="text-blue-900 font-semibold">
                 Deslocação 30 € (50 € noite/fim de semana)
                 confirmada por telefone no momento do contacto, com base na
-                distância rodoviária desde Macedo de Cavaleiros. Cada
+                distância rodoviária em Trás-os-Montes. Cada
                 intervenção é precedida de orçamento por escrito. Casos
                 variáveis (instalações complexas, remodelações): sempre
                 avaliados e orçamentados antes.

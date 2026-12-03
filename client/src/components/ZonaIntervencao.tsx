@@ -1,10 +1,10 @@
-// Secção "Zona de Intervenção" - Cidades cobertas até 130 km por estrada desde Macedo de Cavaleiros
+// Secção "Zona de Intervenção" - Cidades cobertas até 130 km por estrada em Trás-os-Montes
 import { useSite } from '@/contexts/SiteContext';
 import { MapPin } from 'lucide-react';
 const cidades = [
  { nome: 'Bragança', slug: 'braganca', distancia: '40 km', destaque: true },
  { nome: 'Mirandela', slug: 'mirandela', distancia: '25 km', destaque: true },
- { nome: 'Trás-os-Montes', slug: 'macedo-de-cavaleiros', distancia: 'Sede', destaque: true },
+ { nome: 'Trás-os-Montes', slug: 'macedo-de-cavaleiros', distancia: '0 km', destaque: true },
  { nome: 'Vila Real', slug: 'vila-real', distancia: '90 km', destaque: true },
  { nome: 'Chaves', slug: 'chaves', distancia: '85 km', destaque: true },
  { nome: 'Lamego', slug: 'lamego', distancia: '95 km', destaque: true },
@@ -34,7 +34,7 @@ export default function ZonaIntervencao() {
  </h2>
  <p className="text-lg text-gray-600 max-w-3xl mx-auto">
  Prestamos serviços de canalização em Trás-os-Montes, até 130 km por estrada
- desde Macedo de Cavaleiros. A disponibilidade é confirmada conforme a
+ em Trás-os-Montes. A disponibilidade é confirmada conforme a
  localização e a situação operacional.
  </p>
  </div>

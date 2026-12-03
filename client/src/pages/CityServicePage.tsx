@@ -145,7 +145,7 @@ export default function CityServicePage() {
  ))}
  </div>
  <p className="text-xs text-gray-500 mt-4">
- Deslocação desde Macedo de Cavaleiros (base operacional): <strong>{localContext.distanceFromBase}</strong>.
+ Deslocação em Trás-os-Montes (base operacional): <strong>{localContext.distanceFromBase}</strong>.
  </p>
  </div>
  </div>
@@ -259,7 +259,7 @@ function generateFAQs(service: any, city: any, isPlumber: boolean, localContext:
  if (localContext) {
  baseFAQs.push({
  question: `Quais freguesias de ${city.name} são cobertas pelo serviço de ${service.name.toLowerCase()}?`,
- answer: localContext.answerFirst + ` Cobrimos ${localContext.freguesias.length} freguesias em ${city.name}: ${localContext.freguesias.slice(0, 6).join(', ')}${localContext.freguesias.length > 6 ? ` e outras` : ''}. Deslocação desde Macedo de Cavaleiros: ${localContext.distanceFromBase}.`
+ answer: localContext.answerFirst + ` Cobrimos ${localContext.freguesias.length} freguesias em ${city.name}: ${localContext.freguesias.slice(0, 6).join(', ')}${localContext.freguesias.length > 6 ? ` e outras` : ''}. Deslocação em Trás-os-Montes: ${localContext.distanceFromBase}.`
  });
  }
  return baseFAQs;
