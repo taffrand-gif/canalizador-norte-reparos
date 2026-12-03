@@ -5,7 +5,7 @@ import { useEffect, useState } from 'react';
 // - Clé localStorage : 'rgpd-consent-cnr-v1'
 // - Valeurs : 'granted' | 'denied'
 // Conformité : Google Consent Mode v2 (Consent Mode v2 = default denied + opt-in/out UI)
-// GA4 reste chargé sans cookie tant que pas d'opt-in (security_storage: granted pour anti-fraude)
+// GA4 : chargé seulement après consentement explicite (plus aucun tag pré-consentement).
 const KEY = 'rgpd-consent-cnr-v1';
 const STORAGES = [
   'ad_storage',
@@ -17,10 +17,31 @@ const STORAGES = [
 ];
 
 function applyConsent(value: 'granted' | 'denied') {
-  if (typeof window === 'undefined' || !window.gtag) return;
+  if (typeof window === 'undefined') return;
+  if (!window.gtag) {
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () {
+      window.dataLayer.push(arguments);
+    };
+  }
   const payload: Record<string, string> = {};
   for (const k of STORAGES) payload[k] = value;
   window.gtag('consent', 'update', payload);
+  if (value === 'granted' && !(window as any).__ga4Loaded) {
+    (window as any).__ga4Loaded = 1;
+    const g = document.createElement('script');
+    g.async = true;
+    g.onload = () => {
+      window.gtag('js', new Date());
+      window.gtag('config', 'G-VWSWFQB71H', {
+        send_page_view: true,
+        anonymize_ip: true,
+        cookie_flags: 'SameSite=None;Secure',
+      });
+    };
+    g.src = 'https://www.googletagmanager.com/gtag/js?id=G-VWSWFQB71H';
+    document.head.appendChild(g);
+  }
 }
 
 export default function CookieConsent() {

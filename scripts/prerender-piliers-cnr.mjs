@@ -13,7 +13,6 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
-import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -119,18 +118,12 @@ function extractScript(html, token) {
   return scripts.find((script) => !/application\/ld\+json/i.test(script) && script.includes(token)) || '';
 }
 
-function extractScripts(html, predicate) {
-  const scripts = html.match(/<script\b[^>]*>[\s\S]*?<\/script>/gi) || [];
-  return scripts.filter((script) => !/application\/ld\+json/i.test(script) && predicate(script));
-}
-
 function trackingFragments() {
-  const seed = execFileSync('git', ['show', 'HEAD:client/public/canalizador-distrito-de-braganca.html'], { cwd: ROOT, encoding: 'utf8' });
-  const rgpd = extractScript(seed, 'data-rgpd-marker');
-  const ga4 = extractScripts(seed, (script) => script.includes('googletagmanager') || script.includes('G-VWSWFQB71H')).join('\n');
-  const consent = extractScript(seed, 'rgpd-accept-cnr');
+  const seed = fs.readFileSync(path.join(PUBLIC, 'canalizador-distrito-de-braganca.html'), 'utf8');
+  const consentDefault = extractScript(seed, 'consent-default-denied');
+  const banner = extractScript(seed, 'BANNER-cnr-v1');
   const ctaStack = extractScript(seed, 'data-cta-stack="v1"');
-  return [rgpd, ga4, consent, ctaStack].filter(Boolean).join('\n');
+  return [consentDefault, banner, ctaStack].filter(Boolean).join('\n');
 }
 
 function priceTable() {

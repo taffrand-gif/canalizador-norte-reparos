@@ -14,13 +14,10 @@ gtag('consent', 'default', {
 });
 </script>
 <!-- GA4 — canalizador-norte-reparos.pt G-VWSWFQB71H (injecté 2026-08-04, mission t_e145af0d) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-VWSWFQB71H"></script>
+<!-- GA4 gtag.js : chargé seulement après consentement explicite (bandeau RGPD) -->
 <script>
 window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-VWSWFQB71H', {'send_page_view': true, 'anonymize_ip': true, 'cookie_flags': 'SameSite=None;Secure'});
-window.trackTelClick = function(phone) { gtag('event', 'click_tel', {'event_category': 'conversion', 'event_label': phone, 'value': 1}); };
+function gtag(){dataLayer.push(arguments);}window.trackTelClick = function(phone) { gtag('event', 'click_tel', {'event_category': 'conversion', 'event_label': phone, 'value': 1}); };
 window.trackWhatsAppClick = function(source) { gtag('event', 'click_whatsapp', {'event_category': 'conversion', 'event_label': source, 'value': 1}); };
 </script>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="dns-prefetch" href="https://wa.me"><meta charset="UTF-8"><meta property="og:title" content="Pressão Água Baixa em Murça | Norte Reparos"><meta property="og:description" content="Pressão Água Baixa em Murça? Atendemos urgências 24h. Tel: 928 484 451"><meta property="og:url" content="https://canalizador-norte-reparos.pt/pressao-agua-baixa-murca"><meta property="og:type" content="website"><meta property="og:locale" content="pt_PT"><meta property="og:site_name" content="Norte Reparos" /><meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="canonical" href="https://canalizador-norte-reparos.pt/pressao-agua-baixa-murca"><title>Pressão Água Baixa em Murça | Norte Reparos</title><meta name="description" content="Pressao Agua Baixa em Murça (deslocação 30 € + 70 €/h). Orçamento por escrito antes de qualquer intervenção. Ligue 928 484 451."><meta property="og:image" content="https://canalizador-norte-reparos.pt/og-image.png">
@@ -93,10 +90,10 @@ Tem problema de <strong>pressão água baixa em Murça</strong>? Atendemos urgê
 (function(){
 var KEY="rgpd-consent-cnr-v1";
 var saved=null;try{saved=localStorage.getItem(KEY);}catch(e){}
-if(saved==="granted"||saved==="denied"){var v=saved;gtag("consent","update",{ad_storage:v,ad_user_data:v,ad_personalization:v,analytics_storage:v,functionality_storage:v,personalization_storage:v});return;}
+if(saved==="granted"||saved==="denied"){var v=saved;gtag("consent","update",{ad_storage:v,ad_user_data:v,ad_personalization:v,analytics_storage:v,functionality_storage:v,personalization_storage:v});if(v==="granted"&&!window.__ga4Loaded){window.__ga4Loaded=1;var g=document.createElement("script");g.async=true;g.onload=function(){gtag("js",new Date());gtag("config","G-VWSWFQB71H",{"send_page_view":true,"anonymize_ip":true,"cookie_flags":"SameSite=None;Secure"});};g.src="https://www.googletagmanager.com/gtag/js?id=G-VWSWFQB71H";document.head.appendChild(g);}return;}
 function applyChoice(v){
 try{localStorage.setItem(KEY,v);}catch(e){}
-gtag("consent","update",{ad_storage:v,ad_user_data:v,ad_personalization:v,analytics_storage:v,functionality_storage:v,personalization_storage:v});
+gtag("consent","update",{ad_storage:v,ad_user_data:v,ad_personalization:v,analytics_storage:v,functionality_storage:v,personalization_storage:v});if(v==="granted"&&!window.__ga4Loaded){window.__ga4Loaded=1;var g=document.createElement("script");g.async=true;g.onload=function(){gtag("js",new Date());gtag("config","G-VWSWFQB71H",{"send_page_view":true,"anonymize_ip":true,"cookie_flags":"SameSite=None;Secure"});};g.src="https://www.googletagmanager.com/gtag/js?id=G-VWSWFQB71H";document.head.appendChild(g);}
 var el=document.getElementById("rgpd-banner-cnr");if(el)el.remove();
 }
 function showBanner(){
