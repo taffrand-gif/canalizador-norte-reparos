@@ -5,15 +5,15 @@ import { useSite } from '@/contexts/SiteContext';
 import { useUserLocation } from '@/hooks/useUserLocation';
 export default function SEOHead() {
  const { config } = useSite();
- const { city, loading } = useUserLocation();
+ const { city, loading, isLocalCity } = useUserLocation();
  
  // Criar um título dinâmico baseado na localização
  const dynamicTitle = useMemo(() => {
- if (loading) return config.title; // Título padrão durante o carregamento
- // Substituir "Bragança" pela cidade detetada
+ // Sem cidade detectada: manter o título estático da página (geo neutro)
+ if (loading || !isLocalCity) return config.title;
  const serviceType = config.serviceType; // "Canalizador" ou "Eletricista"
- return `${serviceType} 24h ${city} | Urgências Trás-os-Montes`;
- }, [config, city, loading]);
+ return `${serviceType} em ${city} | Trás-os-Montes`;
+ }, [config, city, loading, isLocalCity]);
  useEffect(() => {
  // Update document title with dynamic location
  document.title = dynamicTitle;

@@ -7,7 +7,6 @@ interface LocationData {
 const TRAS_OS_MONTES_CITIES = [
  'Bragança',
  'Mirandela',
- 'Trás-os-Montes',
  'Miranda do Douro',
  'Vinhais',
  'Mogadouro',
@@ -20,23 +19,23 @@ const TRAS_OS_MONTES_CITIES = [
 ];
 export function useUserLocation() {
  const [location, setLocation] = useState<LocationData | null>({
- city: 'Bragança',
- region: 'Bragança',
+ city: 'Trás-os-Montes',
+ region: 'Trás-os-Montes',
  country: 'Portugal'
  });
  const [loading, setLoading] = useState(false);
  useEffect(() => {
  // ipapi.co disabled — causes 429 errors and not needed for local site
- // Default to Bragança which covers our main service area
+ // No city by default (geo neutre) — Trás-os-Montes is the service area
  }, []);
  // Vérifier si la ville détectée est dans Trás-os-Montes
  const isLocalCity = location ? TRAS_OS_MONTES_CITIES.includes(location.city) : false;
  
- // Retourner la ville locale ou Bragança par défaut
- const displayCity = isLocalCity && location ? location.city : 'Bragança';
+ // Retourner la ville locale ou la zone de service par défaut
+ const displayCity = isLocalCity && location ? location.city : 'Trás-os-Montes';
  return {
  city: displayCity,
- region: location?.region || 'Bragança',
+ region: location?.region || 'Trás-os-Montes',
  country: location?.country || 'Portugal',
  loading,
  isLocalCity

@@ -189,10 +189,9 @@ export function generateLocalBusinessSchema(ville?: string) {
  "opens": "00:00",
  "closes": "23:59"
  },
- "areaServed": {
- "@type": "City",
- "name": ville || "Bragança"
- },
+ "areaServed": ville
+ ? { "@type": "City", "name": ville }
+ : { "@type": "AdministrativeArea", "name": "Trás-os-Montes" },
  "hasOfferCatalog": {
  "@type": "OfferCatalog",
  "name": "Serviços de Canalização",
