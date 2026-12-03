@@ -175,13 +175,13 @@ PILLARS = [
     },
     {
         "slug": "desentupimento",
-        "title": "Desentupimento com FlexShaft K9-204 | Norte Reparos",
-        "h1": "Desentupimento com FlexShaft K9-204",
-        "description": "Desobstrução de canalizações com FlexShaft K9-204 e alta pressão, conforme o diagnóstico. Orçamento por escrito. Ligue 928 484 451.",
-        "answer": "A Norte Reparos desentope canalizações com o FlexShaft K9-204 e, quando o diagnóstico o justifica, com alta pressão. O método é escolhido depois de identificar o tipo de obstrução e o traçado da rede. O orçamento é escrito antes da intervenção.",
+        "title": "Desentupimento com FlexShaft K9-102 | Norte Reparos",
+        "h1": "Desentupimento com FlexShaft K9-102",
+        "description": "Desobstrução de canalizações com FlexShaft K9-102 e alta pressão, conforme o diagnóstico. Orçamento por escrito. Ligue 928 484 451.",
+        "answer": "A Norte Reparos desentope canalizações com o FlexShaft K9-102 e, quando o diagnóstico o justifica, com alta pressão. O método é escolhido depois de identificar o tipo de obstrução e o traçado da rede. O orçamento é escrito antes da intervenção.",
         "sections": [
-            ("Que tipos de obstrução tratamos?", "Acumulação de gordura e resíduos em cozinhas, cabelos e sabão em lavatórios e duches, papéis e detritos em sanitas, raízes e sedimentos em redes exteriores quando o acesso é seguro. O diagnóstico define se o FlexShaft K9-204 ou a alta pressão é o método adequado."),
-            ("O FlexShaft K9-204 parte a canalização?", "É um equipamento de limpeza e desobstrução. A utilização é ajustada ao diâmetro e ao material da tubagem. Quando existe risco de dano, explicamos antes e propomos uma alternativa."),
+            ("Que tipos de obstrução tratamos?", "Acumulação de gordura e resíduos em cozinhas, cabelos e sabão em lavatórios e duches, papéis e detritos em sanitas, raízes e sedimentos em redes exteriores quando o acesso é seguro. O diagnóstico define se o FlexShaft K9-102 ou a alta pressão é o método adequado."),
+            ("O FlexShaft K9-102 parte a canalização?", "É um equipamento de limpeza e desobstrução. A utilização é ajustada ao diâmetro e ao material da tubagem. Quando existe risco de dano, explicamos antes e propomos uma alternativa."),
             ("O que precisam de saber?", "Indique onde está o entupimento, se há vários pontos afetados, se existem caixas de visita acessíveis e se já foram usados produtos químicos. Essas informações ajudam a escolher o método e a evitar danos."),
             ("Como pedir?", "Ligue para 928 484 451 ou envie mensagem por WhatsApp com a morada e uma descrição do problema. A deslocação é de 30 € em dias úteis (9h–18h) e 50 € à noite, fins de semana e feriados."),
         ],
@@ -483,7 +483,7 @@ def services_block() -> str:
     return """<div class="card"><h2>Serviços Norte Reparos</h2><div class="grid">
 <div class="svc"><h3><a href="/deteccao-fugas">Deteção de fugas não destrutiva</a></h3><p>Deteção acústica, câmara endoscópica, fluoresceína e UV quando pertinente, detetor de humidade e ROLeak Aqua 3 Plus Set.</p></div>
 <div class="svc"><h3><a href="/relatorio-seguradora">Relatório para seguradora</a></h3><p>Constatação, fotografias, localização, causa provável e recomendações. A aceitação depende da apólice.</p></div>
-<div class="svc"><h3><a href="/desentupimento">Desentupimento</a></h3><p>Desobstrução com FlexShaft K9-204 e alta pressão, conforme o diagnóstico.</p></div>
+<div class="svc"><h3><a href="/desentupimento">Desentupimento</a></h3><p>Desobstrução com FlexShaft K9-102 e alta pressão, conforme o diagnóstico.</p></div>
 <div class="svc"><h3><a href="/substituicao-esquentadores">Esquentadores e termoacumuladores</a></h3><p>Substituição de aparelhos elétricos e a gás, com verificação de ligação, ventilação e segurança.</p></div>
 <div class="svc"><h3><a href="/assistencia-redes">Assistência a redes e seguradoras</a></h3><p>Prestação de assistência técnica no âmbito de redes de assistência e seguradoras, incluindo a AXA.</p></div>
 <div class="svc"><h3><a href="/servicos">Todos os serviços</a></h3><p>Reparação de canalização, substituição de equipamentos, instalação e manutenção.</p></div>
