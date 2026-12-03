@@ -5924,11 +5924,6 @@
       "statusCode": 301
     },
     {
-      "source": "/canalizador-campo-de-v%C3%ADboras",
-      "destination": "/canalizador-campo-de-viboras",
-      "statusCode": 301
-    },
-    {
       "source": "/canalizador-vila-boa-de-ousilh%C3%A3o",
       "destination": "/canalizador-vila-boa-de-ousilhao",
       "statusCode": 301
@@ -6024,11 +6019,6 @@
       "statusCode": 301
     },
     {
-      "source": "/canalizador-carrazeda-de-ansi%C3%A3es",
-      "destination": "/canalizador-carrazeda-de-ansiaes",
-      "statusCode": 301
-    },
-    {
       "source": "/canalizador-aba%C3%A7as",
       "destination": "/canalizador-abacas",
       "statusCode": 301
@@ -6046,11 +6036,6 @@
     {
       "source": "/canalizador-po%C3%A7o-do-canto",
       "destination": "/canalizador-poco-do-canto",
-      "statusCode": 301
-    },
-    {
-      "source": "/reparar-vs-substituir-canaliza%C3%A7%C3%A3o",
-      "destination": "/reparar-vs-substituir-canalizacao",
       "statusCode": 301
     },
     {
@@ -6086,11 +6071,6 @@
     {
       "source": "/canalizador-bairro-do-fundo-de-fomento-%C3%A0-habita%C3%A7%C3%A3o",
       "destination": "/canalizador-bairro-do-fundo-de-fomento-a-habitacao",
-      "statusCode": 301
-    },
-    {
-      "source": "/canalizador-s%C3%A3o-jo%C3%A3o-da-pesqueira",
-      "destination": "/canalizador-sao-joao-da-pesqueira",
       "statusCode": 301
     },
     {
@@ -6166,11 +6146,6 @@
     {
       "source": "/canalizador-be%C3%A7a",
       "destination": "/canalizador-beca",
-      "statusCode": 301
-    },
-    {
-      "source": "/canalizador-alij%C3%B3",
-      "destination": "/canalizador-alijo",
       "statusCode": 301
     },
     {
@@ -6314,18 +6289,8 @@
       "statusCode": 301
     },
     {
-      "source": "/canalizador-alf%C3%A2ndega-da-f%C3%A9",
-      "destination": "/canalizador-alfandega-da-fe",
-      "statusCode": 301
-    },
-    {
       "source": "/canalizador-gouv%C3%A3es-do-douro",
       "destination": "/canalizador-gouvaes-do-douro",
-      "statusCode": 301
-    },
-    {
-      "source": "/canalizador-fa%C3%ADlde",
-      "destination": "/canalizador-failde",
       "statusCode": 301
     },
     {
@@ -6341,11 +6306,6 @@
     {
       "source": "/canalizador-vilar-de-ma%C3%A7ada",
       "destination": "/canalizador-vilar-de-macada",
-      "statusCode": 301
-    },
-    {
-      "source": "/canalizador-tabua%C3%A7o",
-      "destination": "/canalizador-tabuaco",
       "statusCode": 301
     },
     {
@@ -6514,11 +6474,6 @@
       "statusCode": 301
     },
     {
-      "source": "/canalizador-mou%C3%A7%C3%B3s",
-      "destination": "/canalizador-moucos",
-      "statusCode": 301
-    },
-    {
       "source": "/canalizador-gui%C3%A3es",
       "destination": "/canalizador-guiaes",
       "statusCode": 301
@@ -6526,11 +6481,6 @@
     {
       "source": "/canalizador-fi%C3%A3es-do-t%C3%A2mega",
       "destination": "/canalizador-fiaes-do-tamega",
-      "statusCode": 301
-    },
-    {
-      "source": "/canalizador-mur%C3%A7a",
-      "destination": "/canalizador-murca",
       "statusCode": 301
     },
     {
