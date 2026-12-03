@@ -16,7 +16,6 @@ import CookieConsent from "./components/CookieConsent";
 import OptimizedHome from "./pages/OptimizedHome";
 
 // Lazy load conversion widgets (below-fold)
-const ExitIntentPopup = lazy(() => import('@/components/ExitIntentPopup'));
 const QuoteCalculator = lazy(() => import('@/components/QuoteCalculator'));
 const LocationDetector = lazy(() => import('@/components/LocationDetector'));
 // Lazy load all pages except homepage for better LCP
@@ -281,10 +280,9 @@ function App() {
  <StructuredData />
 
  <Suspense fallback={null}>
- <ExitIntentPopup />
  <QuoteCalculator />
  <LocationDetector />
- </Suspense>
+</Suspense>
  <Router />
  <FloatingCTA />
 

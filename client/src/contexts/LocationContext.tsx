@@ -104,7 +104,9 @@ export function LocationProvider({ children }: { children: ReactNode }) {
  cacheLocation(city);
  };
  const getCurrentCity = (): string => {
- return selectedCity || detectedCity || 'Bragança';
+ // Géo-neutre (doctrine 20-BUSINESS-FACTS.json > geo_default_city) :
+ // aucune ville injectée par défaut quand la localité du visiteur est inconnue.
+ return selectedCity || detectedCity || 'Trás-os-Montes';
  };
  return (
  <LocationContext.Provider
