@@ -48,7 +48,7 @@ export default function CidadesProximas({ currentCity, cidades, serviceType }: C
  </div>
  <div className="mt-8 text-center">
  <p className="text-gray-600">
- Trabalhamos até 130 km por estrada desde Macedo de Cavaleiros
+ Trabalhamos até 130 km por estrada em Trás-os-Montes
  </p>
  </div>
  </div>

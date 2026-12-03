@@ -54,7 +54,7 @@ const ZONES = [
 
 const zonesSection = (intro) => section('Que zonas cobre?', `
   <p>${intro}</p>
-  <p>A base de trabalho é Macedo de Cavaleiros. A referência de cobertura é um máximo de 130 km por estrada em Portugal. A disponibilidade é confirmada conforme a localização e a situação operacional.</p>
+  <p>A área de trabalho é Trás-os-Montes. A referência de cobertura é um máximo de 130 km por estrada em Portugal. A disponibilidade é confirmada conforme a localização e a situação operacional.</p>
   <p>Localidades de referência para pedidos:</p>
   ${ul(ZONES)}
   <p>A lista é de referência e não constitui uma promessa de cobertura imediata. Indique sempre a freguesia e o código postal.</p>
@@ -112,7 +112,7 @@ const pages = [
         <p>O objetivo é que saiba o que vai ser feito, como e por que valor antes de começar. Não avançamos com trabalhos que não estejam definidos no orçamento.</p>
       `),
       priceSection(),
-      zonesSection('Trabalhamos a partir de Macedo de Cavaleiros e recebemos pedidos de toda a região de Trás-os-Montes dentro da cobertura definida.'),
+      zonesSection('Trabalhamos em toda a região de Trás-os-Montes e recebemos pedidos dentro da cobertura definida.'),
       section('Porque escolher a Norte Reparos?', `
         ${ul([
           'Orçamento por escrito antes da intervenção.',
@@ -127,7 +127,7 @@ const pages = [
     faqs: [
       { q: 'Quanto custa uma intervenção?', a: 'Em dias úteis, entre as 09:00 e as 18:00, a mão de obra é de 70 €/hora e a deslocação de 30 €. À noite, aos fins de semana e feriados, a mão de obra é de 100 €/hora e a deslocação de 50 €. Os valores são TTC, com IVA incluído. A hora começada é devida.' },
       { q: 'Como peço um orçamento?', a: 'Ligue para 928 484 451 ou envie uma mensagem por WhatsApp. Indique a localidade, o tipo de trabalho e envie fotografias, medidas ou plantas quando existirem. O orçamento é confirmado por escrito antes da intervenção.' },
-      { q: 'Que zonas cobre?', a: 'A base de trabalho é Macedo de Cavaleiros. A referência de cobertura é um máximo de 130 km por estrada em Portugal. A disponibilidade é confirmada conforme a localização e a situação operacional.' },
+      { q: 'Que zonas cobre?', a: 'A área de trabalho é Trás-os-Montes. A referência de cobertura é um máximo de 130 km por estrada em Portugal. A disponibilidade é confirmada conforme a localização e a situação operacional.' },
       { q: 'Fazem intervenções em esquentadores a gás?', a: 'Sim. A nossa equipa realiza intervenções em esquentadores elétricos e a gás, com a habilitação necessária. A avaliação prévia do local e da evacuação de gases faz parte do processo.' },
       { q: 'Os valores incluem IVA?', a: 'Sim. Todos os valores indicados são TTC, com IVA incluído. O orçamento por escrito apresenta o âmbito e os valores aplicáveis antes de qualquer intervenção.' }
     ],
@@ -435,12 +435,12 @@ const pages = [
     title: 'Zona de intervenção em Trás-os-Montes | Norte Reparos',
     description: 'Zona de intervenção da Norte Reparos: base em Macedo de Cavaleiros, máximo de 130 km por estrada em Portugal. Disponibilidade confirmada conforme a localização.',
     h1: 'Zona de intervenção em Trás-os-Montes',
-    answer: 'A Norte Reparos trabalha a partir de Macedo de Cavaleiros e cobre pedidos de canalização num máximo de 130 km por estrada em Portugal. A disponibilidade de cada localidade é confirmada conforme a localização e a situação operacional. Indique a freguesia e o código postal quando pedir um orçamento.',
+    answer: 'A Norte Reparos trabalha em Trás-os-Montes e cobre pedidos de canalização num máximo de 130 km por estrada em Portugal. A disponibilidade de cada localidade é confirmada conforme a localização e a situação operacional. Indique a freguesia e o código postal quando pedir um orçamento.',
     serviceName: 'Canalização em Trás-os-Montes',
     serviceType: 'Canalização',
     sections: [
       section('Como é definida a zona?', `
-        <p>A base de trabalho é Macedo de Cavaleiros. A referência de cobertura é um máximo de 130 km por estrada em Portugal, medida a partir dessa base. Não usamos distâncias em linha reta nem prometemos cobertura fora deste limite.</p>
+        <p>A área de trabalho é Trás-os-Montes. A referência de cobertura é um máximo de 130 km por estrada em Portugal, medida a partir dessa base. Não usamos distâncias em linha reta nem prometemos cobertura fora deste limite.</p>
         <p>As localidades entre 125 km e 135 km são verificadas manualmente antes de confirmar a disponibilidade. Viseu e Tavira ficam fora da zona. Não assumimos pedidos fora de Portugal.</p>
         <p>A zona é uma referência operacional, não uma promessa de cobertura imediata. A confirmação depende da localização, do tipo de trabalho e da situação operacional.</p>
         <p>Quando a localidade está próxima do limite, pedimos o código postal e confirmamos a estrada utilizada. Não prometemos uma hora de chegada antes de validar a localização e a situação operacional.</p>
@@ -467,11 +467,11 @@ const pages = [
       `)
     ],
     faqs: [
-      { q: 'Qual é a base de trabalho?', a: 'A base de trabalho é Macedo de Cavaleiros. A referência de cobertura é um máximo de 130 km por estrada em Portugal. A disponibilidade é confirmada conforme a localização e a situação operacional.' },
-      { q: 'Cobrem Viseu ou Tavira?', a: 'Não. Viseu e Tavira ficam fora da zona de referência. A disponibilidade é confirmada apenas dentro do limite de 130 km por estrada a partir de Macedo de Cavaleiros.' },
+      { q: 'Qual é a base de trabalho?', a: 'A área de trabalho é Trás-os-Montes. A referência de cobertura é um máximo de 130 km por estrada em Portugal. A disponibilidade é confirmada conforme a localização e a situação operacional.' },
+      { q: 'Cobrem Viseu ou Tavira?', a: 'Não. Viseu e Tavira ficam fora da zona de referência. A disponibilidade é confirmada apenas dentro do limite de 130 km por estrada em Trás-os-Montes.' },
       { q: 'Como sei se a minha localidade está coberta?', a: 'Indique a freguesia e o código postal por telefone ou WhatsApp. Confirmamos a localização e a disponibilidade antes de marcar qualquer intervenção.' },
       { q: 'A deslocação tem um preço fixo?', a: 'Em dias úteis, entre as 09:00 e as 18:00, a deslocação é de 30 €. À noite, aos fins de semana e feriados, é de 50 €. Os valores são TTC, com IVA incluído. Não há preço ao quilómetro.' },
-      { q: 'Fazem intervenções fora de Portugal?', a: 'Não assumimos pedidos fora de Portugal. A cobertura é definida em Portugal, num máximo de 130 km por estrada a partir de Macedo de Cavaleiros.' }
+      { q: 'Fazem intervenções fora de Portugal?', a: 'Não assumimos pedidos fora de Portugal. A cobertura é definida em Portugal, num máximo de 130 km por estrada em Trás-os-Montes.' }
     ],
     related: [
       ['/contactos', 'Contactos e pedido de orçamento'],
@@ -484,14 +484,14 @@ const pages = [
     file: 'sobre.html',
     path: '/sobre',
     title: 'Sobre a Norte Reparos | Canalização em Trás-os-Montes',
-    description: 'Conheça a Norte Reparos: equipa de canalização com base em Macedo de Cavaleiros, dedicada a instalação, remodelação e manutenção em Trás-os-Montes.',
+    description: 'Conheça a Norte Reparos: equipa de canalização em Trás-os-Montes, dedicada a instalação, remodelação e manutenção em Trás-os-Montes.',
     h1: 'Sobre a Norte Reparos',
-    answer: 'A Norte Reparos é uma equipa de canalização com base em Macedo de Cavaleiros, dedicada a instalação, remodelação e manutenção em Trás-os-Montes. O trabalho é planeado, o âmbito é confirmado por escrito e os valores são TTC. Falamos português europeu e trabalhamos em Portugal.',
+    answer: 'A Norte Reparos é uma equipa de canalização em Trás-os-Montes, dedicada a instalação, remodelação e manutenção em Trás-os-Montes. O trabalho é planeado, o âmbito é confirmado por escrito e os valores são TTC. Falamos português europeu e trabalhamos em Portugal.',
     serviceName: 'Canalização em Trás-os-Montes',
     serviceType: 'Canalização',
     sections: [
       section('Quem somos?', `
-        <p>Somos uma equipa de canalização dedicada a trabalhos planeados: instalação, remodelação e manutenção. A base de trabalho é Macedo de Cavaleiros e os pedidos são organizados por telefone e WhatsApp.</p>
+        <p>Somos uma equipa de canalização dedicada a trabalhos planeados: instalação, remodelação e manutenção. A área de trabalho é Trás-os-Montes e os pedidos são organizados por telefone e WhatsApp.</p>
         <p>O nosso foco são as habitações e os pequenos espaços de Trás-os-Montes. Cada pedido é avaliado antes de ser marcado, para que o âmbito e as condições fiquem claros.</p>
         <p>Não publicamos uma morada de atendimento ao público. A base de trabalho e a cobertura são confirmadas no contacto.</p>
       `),
@@ -528,13 +528,13 @@ const pages = [
         <p>Estes compromissos são a base da relação de trabalho. Não anunciamos prazos de chegada antes de confirmar a situação operacional.</p>
       `),
       section('Onde estamos?', `
-        <p>A base de trabalho é Macedo de Cavaleiros, no distrito de Bragança. A cobertura de referência é um máximo de 130 km por estrada em Portugal.</p>
+        <p>A área de trabalho é Trás-os-Montes, no norte de Portugal. A cobertura de referência é um máximo de 130 km por estrada em Portugal.</p>
         <p>Os pedidos são organizados por telefone e WhatsApp. Indique a freguesia e o código postal para confirmarmos a localização.</p>
         <p>Não temos uma morada de atendimento ao público publicada neste site. A base de trabalho é o ponto de partida das deslocações.</p>
       `)
     ],
     faqs: [
-      { q: 'Onde fica a Norte Reparos?', a: 'A base de trabalho é Macedo de Cavaleiros, no distrito de Bragança. A cobertura de referência é um máximo de 130 km por estrada em Portugal. A disponibilidade é confirmada conforme a localização e a situação operacional.' },
+      { q: 'Onde fica a Norte Reparos?', a: 'A área de trabalho é Trás-os-Montes, no norte de Portugal. A cobertura de referência é um máximo de 130 km por estrada em Portugal. A disponibilidade é confirmada conforme a localização e a situação operacional.' },
       { q: 'Que serviços prestam?', a: 'Instalação de esquentadores, instalação e substituição de caldeiras, remodelação de casas de banho, instalação sanitária e manutenção de canalização. O âmbito de cada trabalho é confirmado por escrito.' },
       { q: 'Trabalham com eletricidade?', a: 'A nossa intervenção concentra-se na canalização e nos esgotos. A parte elétrica deve ser executada por um profissional habilitado para essa especialidade.' },
       { q: 'Têm seguro?', a: 'Sim. Temos seguro de responsabilidade civil profissional até 50.000 €. O detalhe do âmbito do seguro não é apresentado como cobertura automática de todas as situações.' },
@@ -581,7 +581,7 @@ const pages = [
       { q: 'Quanto tempo demora a chegar?', a: 'Não é anunciado um prazo de chegada. A janela de chegada é confirmada por telefone e depende da situação operacional.' },
       { q: 'Trabalham ao fim de semana?', a: 'A tabela inclui o período de noite, fins de semana e feriados. A disponibilidade real é confirmada por telefone, conforme a localização e a situação operacional.' },
       { q: 'Fazem intervenções em esquentadores a gás?', a: 'Sim. A nossa equipa realiza intervenções em esquentadores elétricos e a gás, com a habilitação necessária. A avaliação prévia do local e da evacuação de gases faz parte do processo.' },
-      { q: 'Que zonas cobrem?', a: 'A base de trabalho é Macedo de Cavaleiros. A referência de cobertura é um máximo de 130 km por estrada em Portugal. A disponibilidade é confirmada conforme a localização e a situação operacional.' },
+      { q: 'Que zonas cobrem?', a: 'A área de trabalho é Trás-os-Montes. A referência de cobertura é um máximo de 130 km por estrada em Portugal. A disponibilidade é confirmada conforme a localização e a situação operacional.' },
       { q: 'Os equipamentos têm garantia?', a: 'Nos equipamentos, aplica-se a garantia do fabricante. O orçamento identifica o equipamento e o âmbito da intervenção. Não anunciamos uma garantia comercial própria.' },
       { q: 'Como peço um orçamento?', a: 'Ligue para 928 484 451 ou envie WhatsApp. Indique a localidade, o tipo de trabalho e envie fotografias ou medidas quando existirem. O orçamento é confirmado por escrito antes da intervenção.' }
     ],
@@ -630,9 +630,9 @@ const pages = [
         <p>Se a localidade estiver próxima do limite de cobertura, a confirmação é feita com mais cuidado. Dizemos-lhe com clareza se a deslocação é possível antes de marcar.</p>
       `),
       priceSection(),
-      zonesSection('A base de trabalho é Macedo de Cavaleiros. Recebemos pedidos de Trás-os-Montes dentro da cobertura definida.'),
+      zonesSection('A área de trabalho é Trás-os-Montes. Recebemos pedidos de Trás-os-Montes dentro da cobertura definida.'),
       section('Onde fica a base de trabalho?', `
-        <p>A base de trabalho é Macedo de Cavaleiros, no distrito de Bragança. Os pedidos são organizados por telefone e WhatsApp, com confirmação da localização antes da deslocação.</p>
+        <p>A área de trabalho é Trás-os-Montes, no norte de Portugal. Os pedidos são organizados por telefone e WhatsApp, com confirmação da localização antes da deslocação.</p>
         <p>Não publicamos uma morada de atendimento ao público. A cobertura de referência é um máximo de 130 km por estrada em Portugal.</p>
       `)
     ],
@@ -641,7 +641,7 @@ const pages = [
       { q: 'Posso pedir orçamento por WhatsApp?', a: 'Sim. Envie a localidade, a descrição do trabalho e fotografias ou medidas quando existirem. Confirmamos o âmbito e apresentamos o orçamento por escrito.' },
       { q: 'Quanto custa a deslocação?', a: 'Em dias úteis, entre as 09:00 e as 18:00, a deslocação é de 30 €. À noite, aos fins de semana e feriados, é de 50 €. Os valores são TTC, com IVA incluído.' },
       { q: 'Qual é a zona de intervenção?', a: 'A base é Macedo de Cavaleiros. A referência é um máximo de 130 km por estrada em Portugal. A disponibilidade é confirmada conforme a localização e a situação operacional.' },
-      { q: 'Atendem fora de Portugal?', a: 'Não assumimos pedidos fora de Portugal. A cobertura é definida em Portugal, num máximo de 130 km por estrada a partir de Macedo de Cavaleiros.' }
+      { q: 'Atendem fora de Portugal?', a: 'Não assumimos pedidos fora de Portugal. A cobertura é definida em Portugal, num máximo de 130 km por estrada em Trás-os-Montes.' }
     ],
     related: [
       ['/zona-intervencao', 'Zona de intervenção'],
@@ -684,7 +684,7 @@ const pages = [
         <p>Se o trabalho exigir uma alteração ao âmbito, explicamos a razão e o impacto antes de avançar. Não acrescentamos valores que não estejam explicados.</p>
         <p>A hora começada é devida. A deslocação é devida quando é realizada. Estas condições são explicadas antes da intervenção.</p>
       `),
-      zonesSection('A tabela aplica-se dentro da cobertura definida, com base em Macedo de Cavaleiros e um máximo de 130 km por estrada em Portugal.'),
+      zonesSection('A tabela aplica-se dentro da cobertura definida, em Trás-os-Montes e um máximo de 130 km por estrada em Portugal.'),
       section('O que pode alterar o valor final?', `
         <p>O valor final pode variar com o âmbito, o estado da instalação e os materiais ou equipamentos necessários. Essas variáveis são identificadas no orçamento.</p>
         ${ul([

@@ -77,7 +77,7 @@ export default function PrecoCanalizadorDesentupimentoUrgente() {
                 "name": "Cobertura geográfica?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "~34 concelhos num raio de cerca de 130 km a partir de Macedo de Cavaleiros. Confirme-nos a sua localidade para saber a zona exata."
+                  "text": "~34 concelhos num raio de cerca de 130 km em Trás-os-Montes. Confirme-nos a sua localidade para saber a zona exata."
                 }
               }
             ]
