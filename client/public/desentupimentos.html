@@ -11,13 +11,10 @@
       personalization_storage: 'denied', security_storage: 'granted', wait_for_update: 500
     });
   </script>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VWSWFQB71H"></script>
+  <!-- GA4 gtag.js : chargé seulement après consentement explicite (bandeau RGPD) -->
   <script>
     window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-VWSWFQB71H', {send_page_view: true, anonymize_ip: true, cookie_flags: 'SameSite=None;Secure'});
-    window.trackTelClick = function(phone) { gtag('event', 'click_tel', {event_category: 'conversion', event_label: phone, value: 1}); };
+    function gtag(){dataLayer.push(arguments);}window.trackTelClick = function(phone) { gtag('event', 'click_tel', {event_category: 'conversion', event_label: phone, value: 1}); };
     window.trackWhatsAppClick = function(source) { gtag('event', 'click_whatsapp', {event_category: 'conversion', event_label: source, value: 1}); };
   </script>
   <meta charset="UTF-8" />

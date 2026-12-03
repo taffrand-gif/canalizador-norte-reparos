@@ -719,11 +719,10 @@ function extractScripts(html, predicate) {
 
 function trackingFragments() {
   const seed = fs.readFileSync(TRACKING_SEED, 'utf8');
-  const rgpd = extractScripts(seed, (s) => s.includes('data-rgpd-marker')).join('\n');
-  const ga4 = extractScripts(seed, (s) => s.includes('googletagmanager') || s.includes('G-VWSWFQB71H')).join('\n');
-  const consent = extractScripts(seed, (s) => s.includes('rgpd-accept-cnr')).join('\n');
+  const consentDefault = extractScripts(seed, (s) => s.includes('consent-default-denied')).join('\n');
+  const banner = extractScripts(seed, (s) => s.includes('BANNER-cnr-v1')).join('\n');
   const ctaStack = extractScripts(seed, (s) => s.includes('data-cta-stack="v1"')).join('\n');
-  return [rgpd, ga4, consent, ctaStack].filter(Boolean).join('\n');
+  return [consentDefault, banner, ctaStack].filter(Boolean).join('\n');
 }
 
 function jsonLd(page) {
