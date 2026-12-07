@@ -23,7 +23,7 @@ As emergências de canalização podem causar danos significativos em poucas hor
 3. **Falta de água em toda a casa** - Diagnóstico e restauro profissional
 4. **Retorno de águas residuais** - Situações de risco sanitário
 5. **Avarias em sistemas de aquecimento central** - Crítico no inverno
-6. **Problemas com esgotos e fossas** - Soluções imediatas
+6. **Problemas com esgotos** - Soluções imediatas
 
 ## Como Funciona o Nosso Serviço de Urgência 24h em Vila Real
 
@@ -31,7 +31,7 @@ As emergências de canalização podem causar danos significativos em poucas hor
 Ao ligar para **+351 928 484 451**, nossa equipa responde imediatamente e direciona o técnico mais próximo.
 
 ### 2. Diagnóstico Avançado no Local
-Chegamos em até **1 hora** na zona urbana de Vila Real com tecnologia de ponta:
+Chegamos com janela confirmada por telefone na zona urbana de Vila Real com tecnologia de ponta:
 - **Câmara de inspeção Ridgid SeeSnake** - Identifica problemas sem quebrar paredes
 - **Detetores de humidade por infravermelhos** - Localiza fugas ocultas
 - **Equipamento de desentupimento hidrodinâmico** - Para obstruções complexas

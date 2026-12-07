@@ -131,7 +131,7 @@ export default function CanoRebentado() {
  {
  icon: 'clock',
  title: 'Confirmação por telefone',
- description: 'Em emergências, garantimos Disponível 24h/7 dias. Técnico sai mediante confirmação.'
+ description: 'Em emergências, atendimento telefónico 24h/7 dias. Técnico sai mediante confirmação.'
  },
  {
  icon: 'shield',

@@ -11,7 +11,7 @@ export default function PremiumBar() {
  { icon: '📡', label: 'Geofone Deteção' },
  ]
  : [
- { icon: '🔬', label: 'Câmara FLIR' },
+ { icon: '🔬', label: 'Câmara ' },
  { icon: '📊', label: 'Fluke 87V MAX' },
  { icon: '🔍', label: 'Endoscópio Ridgid' },
  { icon: '📋', label: ' Certificado' },

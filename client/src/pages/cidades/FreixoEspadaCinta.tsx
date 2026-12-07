@@ -82,7 +82,7 @@ export default function FreixoEspadaCinta() {
  { question: "Qual o preço de canalizador em Freixo de Espada à Cinta?", answer: "Dias úteis (9h–18h): mão de obra 70 €/hora e deslocação 30 €. Noite (18h–9h), fins de semana e feriados: 100 €/hora e deslocação 50 €. Desentupimentos, arranjo de fugas, instalação sanitários. Orçamento por escrito antes de qualquer intervenção." },
  { question: "Fazem urgências em Freixo de Espada à Cinta?", answer: "Sim, atendimento 24h, 7 dias por semana, em Freixo de Espada à Cinta. Ligue +351 928 484 451." },
  { question: "Atendem propriedades rurais?", answer: "Sim, servimos todo o conselho incluindo propriedades rurais e aldeias isoladas." },
- { question: "Têm câmara termográfica para deteção de fugas?", answer: "Sim, utilizamos câmara termográfica FLIR para localização precisa de fugas sem demolição." },
+ { question: "Têm câmara termográfica para deteção de fugas?", answer: "Sim, utilizamos câmara termográfica para localização precisa de fugas sem demolição." },
  { question: "Fornecem factura com NIF?", answer: "Sim, todas as intervenções incluem factura com NIF para efeitos fiscais e de seguro." },
  ];
 
@@ -153,12 +153,12 @@ export default function FreixoEspadaCinta() {
  <div className="grid md:grid-cols-2 gap-6">
  <div className="bg-white p-6 rounded-xl shadow-lg">
  <h3 className="text-xl font-bold text-gray-900 mb-3 flex items-center gap-3">🔧 Desentupimentos</h3>
- <p className="text-gray-600">WC, lavatórios, esgotos, fossas sépticas. Equipamento Ridgid K9-102 para desentupimentos profundos.</p>
+ <p className="text-gray-600">WC, lavatórios e esgotos. Equipamento Ridgid K9-102 para desentupimentos profundos.</p>
  <p className="text-blue-600 font-bold mt-3">sob orçamento</p>
  </div>
  <div className="bg-white p-6 rounded-xl shadow-lg">
  <h3 className="text-xl font-bold text-gray-900 mb-3 flex items-center gap-3">💧 Arranjo de Fugas</h3>
- <p className="text-gray-600">Deteção com câmara termográfica FLIR. Reparação sem demolição. Fatura com NIF para seguro.</p>
+ <p className="text-gray-600">Deteção com câmara termográfica. Reparação sem demolição. Fatura com NIF para seguro.</p>
  <p className="text-blue-600 font-bold mt-3">sob orçamento</p>
  </div>
  <div className="bg-white p-6 rounded-xl shadow-lg">
@@ -190,7 +190,7 @@ export default function FreixoEspadaCinta() {
  </div>
  <div className="bg-white p-6 rounded-xl shadow-lg">
  <h3 className="text-xl font-bold text-gray-900 mb-3 flex items-center gap-3">🔍 Equipamento Profissional</h3>
- <p className="text-gray-600">Ridgid K9-102, câmara termográfica FLIR.</p>
+ <p className="text-gray-600">Ridgid K9-102, câmara termográfica.</p>
  </div>
  <div className="bg-white p-6 rounded-xl shadow-lg">
  <h3 className="text-xl font-bold text-gray-900 mb-3 flex items-center gap-3">🛡️ Garantia do fabricante nos equipamentos e peças</h3>

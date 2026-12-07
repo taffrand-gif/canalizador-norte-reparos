@@ -288,7 +288,7 @@ export default function QuantoTempoDemoraArranjarFugaAgua() {
  <div className="max-w-4xl mx-auto space-y-4">
  {[
  { step: '1', title: 'Atendimento 24h/7d', desc: 'Atendemos a chamada ou WhatsApp. Esclarecemos o que fazer enquanto o técnico não chega (cortar água no contador, etc.).' },
- { step: '2', title: 'Diagnóstico no local', desc: 'Identificamos a fuga com equipamento profissional: câmara termográfica FLIR, câmara de inspeção 30 m. Sem partir o que não é preciso.' },
+ { step: '2', title: 'Diagnóstico no local', desc: 'Identificamos a fuga com equipamento profissional: câmara termográfica, câmara de inspeção 70 m. Sem partir o que não é preciso.' },
  { step: '3', title: 'Orçamento por escrito', desc: 'Explicamos o problema, indicamos a solução, dizemos quanto vai custar e quanto tempo vai demorar. Por escrito. Só começamos depois do seu OK.' },
  { step: '4', title: 'Reparação profissional', desc: 'Trabalhamos com peças de qualidade. Cortamos a água apenas no circuito afetado — não deixa a casa toda sem água.' },
  { step: '5', title: 'Teste e verificação', desc: 'Teste de pressão. Verificação de fugas residuais. Limpeza da zona de trabalho. Só saímos quando tudo está a funcionar.' }
@@ -328,7 +328,7 @@ export default function QuantoTempoDemoraArranjarFugaAgua() {
  </div>
  <div className="flex items-start gap-2">
  <CheckCircle className="w-5 h-5 text-[#2193b0] flex-shrink-0 mt-0.5" />
- <span>Equipamento profissional verificado (Ridgid K9-102, FLIR)</span>
+ <span>Equipamento profissional verificado (Ridgid K9-102,)</span>
  </div>
  <div className="flex items-start gap-2">
  <CheckCircle className="w-5 h-5 text-[#2193b0] flex-shrink-0 mt-0.5" />

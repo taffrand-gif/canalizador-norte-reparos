@@ -202,7 +202,7 @@ export default function GuiaPrevencaoEsgotos() {
             <li>Recorrência: o mesmo problema volta pouco depois de resolvido — sinal de raízes, assentamento ou defeito estrutural.</li>
           </ul>
           <p>
-            Nestes casos, o trabalho de um canalizador passa por: localizar a obstrução (inspeção por câmara 30 m), desentupir com máquina elétrica de molas DN110/DN125 ou hidrojato, e avaliar o estado da tubagem. Em raízes ou tubagem partida, a reparação é dirigida — em vez de renovar a rede inteira.
+            Nestes casos, o trabalho de um canalizador passa por: localizar a obstrução (inspeção por câmara 70 m), desentupir com máquina elétrica de molas DN110/DN125 ou hidrojato, e avaliar o estado da tubagem. Em raízes ou tubagem partida, a reparação é dirigida — em vez de renovar a rede inteira.
           </p>
 
           <h2 className="text-3xl font-bold text-gray-900 mt-12 mb-6">6. O que distingue a rede interior da rede exterior</h2>
@@ -217,7 +217,7 @@ export default function GuiaPrevencaoEsgotos() {
           <section className="my-10 bg-blue-50 border-l-4 border-blue-600 p-6 rounded-r-lg">
             <h2 className="text-2xl font-bold text-gray-900 mb-4">Factos verificáveis Norte Reparos</h2>
             <p className="text-gray-800 mb-3"><strong>Preços (IVA incluído):</strong> Dias úteis (9h–18h): mão de obra 70 €/hora e deslocação 30 €. Noite (18h–9h), fins de semana e feriados: 100 €/hora e deslocação 50 €.</p>
-            <p className="text-gray-800 mb-3"><strong>Equipamento real:</strong> Ridgid K9-102 (máquina elétrica de desentupimento, molas DN110 e DN125), câmara de inspeção 30 m, Fluke T6-1000 e FLIR E96.</p>
+            <p className="text-gray-800 mb-3"><strong>Equipamento real:</strong> Ridgid K9-102 (máquina elétrica de desentupimento, molas DN110 e DN125), câmara de inspeção 70 m, Fluke T6-1000 e FLIR E96.</p>
           </section>
 
           <h2 id="faq" className="text-3xl font-bold text-gray-900 mt-12 mb-6">7. Perguntas frequentes</h2>

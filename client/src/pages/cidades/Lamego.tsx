@@ -78,7 +78,7 @@ export default function Lamego() {
 
  const cidadesProximas = getCidadesProximas('lamego');
 
- const faqs = [{'question': 'Qual o preço de canalizador em Lamego?', 'answer': 'Desde 100€ (150 € noite/fim de semana) em Lamego. Desentupimentos, arranjo de fugas, instalação sanitários. Orçamento sem compromisso.'}, {'question': 'Fazem urgências em Lamego?', 'answer': 'Sim, atendimento 24h, 7 dias por semana, em Lamego. Ligue +351 928 484 451.'}, {'question': 'Atendem a zona do Douro Superior?', 'answer': 'Sim, servimos toda a região incluindo quintas vinícolas e propriedades rurais.'}, {'question': 'Que equipamento usam?', 'answer': 'Ridgid K9-102 para desentupimentos, câmara termográfica FLIR para deteção de fugas.'}, {'question': 'Fornecem factura com NIF?', 'answer': 'Sim, todas as intervenções incluem factura com NIF para efeitos fiscais e de seguro.'}];
+ const faqs = [{'question': 'Qual o preço de canalizador em Lamego?', 'answer': 'Desde 100€ (150 € noite/fim de semana) em Lamego. Desentupimentos, arranjo de fugas, instalação sanitários. Orçamento sem compromisso.'}, {'question': 'Fazem urgências em Lamego?', 'answer': 'Sim, atendimento 24h, 7 dias por semana, em Lamego. Ligue +351 928 484 451.'}, {'question': 'Atendem a zona do Douro Superior?', 'answer': 'Sim, servimos toda a região incluindo quintas vinícolas e propriedades rurais.'}, {'question': 'Que equipamento usam?', 'answer': 'Ridgid K9-102 para desentupimentos, câmara termográfica para deteção de fugas.'}, {'question': 'Fornecem factura com NIF?', 'answer': 'Sim, todas as intervenções incluem factura com NIF para efeitos fiscais e de seguro.'}];
 
  return (
  <>
@@ -150,7 +150,7 @@ export default function Lamego() {
  🔧 Desentupimentos
  </h3>
  <p className="text-gray-600">
- WC, lavatórios, esgotos, fossas sépticas. Equipamento Ridgid K9-102 para
+ WC, lavatórios e esgotos. Equipamento Ridgid K9-102 para
  desentupimentos profundos. Resolução garantida.
  </p>
  <p className="text-blue-600 font-bold mt-3">sob orçamento</p>
@@ -160,7 +160,7 @@ export default function Lamego() {
  💧 Arranjo de Fugas
  </h3>
  <p className="text-gray-600">
- Deteção com câmara termográfica FLIR. Reparação sem demolição.
+ Deteção com câmara termográfica. Reparação sem demolição.
  Fatura com NIF para seguro.
  </p>
  <p className="text-blue-600 font-bold mt-3">sob orçamento</p>
@@ -218,7 +218,7 @@ export default function Lamego() {
  🔍 Equipamento Profissional
  </h3>
  <p className="text-gray-600">
- Ridgid K9-102 para desentupimentos, câmara termográfica FLIR para
+ Ridgid K9-102 para desentupimentos, câmara termográfica para
  deteção de fugas.
  </p>
  </div>

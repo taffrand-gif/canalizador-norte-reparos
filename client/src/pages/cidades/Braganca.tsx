@@ -108,7 +108,7 @@ document.title = "💧 Canalizador Bragança — estimativa sem custo | Orçamen
  const faqs = [
  {
  question: "Qual o custo de deslocação a Bragança?",
- answer: "A deslocação a Bragança é de 30€. Chegamos em aproximadamente A confirmar. Inclui todo o concelho."
+ answer: "A deslocação a Bragança é de 30€. A janela de chegada é confirmada por telefone. Inclui todo o concelho."
  },
  {
  question: "Fazem urgências Atendimento 24h/7d em Bragança?",

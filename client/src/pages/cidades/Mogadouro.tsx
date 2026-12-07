@@ -78,7 +78,7 @@ export default function Mogadouro() {
 
  const cidadesProximas = getCidadesProximas('mogadouro');
 
- const faqs = [{'question': 'Qual o preço de canalizador em Mogadouro?', 'answer': 'Desde 100€ em Mogadouro. Desentupimentos, arranjo de fugas, instalação sanitários. Orçamento sem compromisso.'}, {'question': 'Fazem urgências em Mogadouro?', 'answer': 'Sim, atendimento 24h, 7 dias por semana, em Mogadouro. Ligue +351 928 484 451.'}, {'question': 'Atendem propriedades rurais em Mogadouro?', 'answer': 'Sim, servimos todo o conselho incluindo propriedades rurais e aldeias isoladas.'}, {'question': 'Têm câmara termográfica para deteção de fugas?', 'answer': 'Sim, utilizamos câmara termográfica FLIR para localização precisa de fugas sem demolição.'}, {'question': 'Fornecem factura com NIF?', 'answer': 'Sim, todas as intervenções incluem factura com NIF para efeitos fiscais e de seguro.'}];
+ const faqs = [{'question': 'Qual o preço de canalizador em Mogadouro?', 'answer': 'Desde 100€ em Mogadouro. Desentupimentos, arranjo de fugas, instalação sanitários. Orçamento sem compromisso.'}, {'question': 'Fazem urgências em Mogadouro?', 'answer': 'Sim, atendimento 24h, 7 dias por semana, em Mogadouro. Ligue +351 928 484 451.'}, {'question': 'Atendem propriedades rurais em Mogadouro?', 'answer': 'Sim, servimos todo o conselho incluindo propriedades rurais e aldeias isoladas.'}, {'question': 'Têm câmara termográfica para deteção de fugas?', 'answer': 'Sim, utilizamos câmara termográfica para localização precisa de fugas sem demolição.'}, {'question': 'Fornecem factura com NIF?', 'answer': 'Sim, todas as intervenções incluem factura com NIF para efeitos fiscais e de seguro.'}];
 
  return (
  <>
@@ -150,7 +150,7 @@ export default function Mogadouro() {
  🔧 Desentupimentos
  </h3>
  <p className="text-gray-600">
- WC, lavatórios, esgotos, fossas sépticas. Equipamento Ridgid K9-102 para
+ WC, lavatórios e esgotos. Equipamento Ridgid K9-102 para
  desentupimentos profundos. Resolução garantida.
  </p>
  <p className="text-blue-600 font-bold mt-3">sob orçamento</p>
@@ -160,7 +160,7 @@ export default function Mogadouro() {
  💧 Arranjo de Fugas
  </h3>
  <p className="text-gray-600">
- Deteção com câmara termográfica FLIR. Reparação sem demolição.
+ Deteção com câmara termográfica. Reparação sem demolição.
  Fatura com NIF para seguro.
  </p>
  <p className="text-blue-600 font-bold mt-3">sob orçamento</p>
@@ -218,7 +218,7 @@ export default function Mogadouro() {
  🔍 Equipamento Profissional
  </h3>
  <p className="text-gray-600">
- Ridgid K9-102 para desentupimentos, câmara termográfica FLIR para
+ Ridgid K9-102 para desentupimentos, câmara termográfica para
  deteção de fugas.
  </p>
  </div>

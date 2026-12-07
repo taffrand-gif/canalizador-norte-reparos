@@ -15,13 +15,13 @@ function EquipamentoProfissional({ className = '' }: EquipamentoProfissionalProp
  icon: '🔧'
  },
  {
- name: 'Câmara Endoscópica 30m',
+ name: 'câmara de inspeção 70 m',
  price: '€2.000',
  description: 'Inspeção interna de canos sem abrir paredes',
  icon: '📹'
  },
  {
- name: 'Câmara Termográfica FLIR',
+ name: 'Câmara Termográfica ',
  price: '€12.000',
  description: 'Deteção de fugas ocultas através de paredes',
  icon: '🌡️'

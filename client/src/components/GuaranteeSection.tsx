@@ -27,7 +27,7 @@ function GuaranteeSection() {
  {
  icon: '🔧',
  title: 'Equipamento Profissional',
- description: 'Ridgid K-9102 + Câmara 30m + FLIR — Resolve na primeira vez',
+ description: 'Ridgid K-9102 + câmara de inspeção 70 m + — Resolve na primeira vez',
  badge: 'Pro'
  },
  {
@@ -53,7 +53,7 @@ function GuaranteeSection() {
  {
  icon: '🔧',
  title: 'Equipamento Profissional',
- description: 'Fluke + FLIR + Analisador redes — Resolve na primeira vez',
+ description: 'Fluke + + Analisador redes — Resolve na primeira vez',
  badge: 'Pro'
  },
  {
