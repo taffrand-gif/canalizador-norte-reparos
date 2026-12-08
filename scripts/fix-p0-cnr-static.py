@@ -7,7 +7,7 @@ the source. This script rewrites only exact strings, or exact templates with one
 variable slot (place name, distance). It is idempotent: a second run changes 0 file.
 
 Rules (Filipe, 2026-12-08; _governance/20-BUSINESS-FACTS.json):
-- no operating base (nossa base, base operacional), no road distance, no 130 km radius, no internal source note;
+- no operating base (nossa base, base operacional), no coordinates, no radius (JSON-LD geo), no road distance, no 130 km radius, no internal source note;
 - coverage wording = coverage.public_wording_pt_pt;
 - addressLocality = the page's own town; generic pages: addressRegion only;
 - insurance: keep the confirmed technical report, never promise coverage;
@@ -16,6 +16,8 @@ Rules (Filipe, 2026-12-08; _governance/20-BUSINESS-FACTS.json):
 Usage:
   python3 scripts/fix-p0-cnr-static.py          # rewrite, print changed files count
   python3 scripts/fix-p0-cnr-static.py --check  # exit 1 and list leaks if any remain
+  python3 scripts/fix-p0-cnr-static.py --check --root dist/public  # same check on a build output (JS included)
+  python3 scripts/fix-p0-cnr-static.py --selftest  # positive and negative witnesses
 """
 import re
 import subprocess
@@ -30,7 +32,8 @@ LEAK = re.compile(
     r"km por estrada|20-BUSINESS-FACT|\bOSRM\b|sedead[ao]|sede operacional|130\s?km"
     r'|"addressLocality"\s*:\s*"Macedo'
     r"|v[áa]lid[oa] para (?:o |a )?(?:companhias de )?segur|licenciamento|seguradora para reembolso"
-    r"|nossa base|base operacional|base de trabalho|base em Macedo|quil[óo]metros da nossa",
+    r"|nossa base|base operacional|base de trabalho|base em Macedo|quil[óo]metros da nossa"
+    r'|geoRadius|GeoCircle|GeoCoordinates|"latitude"|"longitude"|41\.538|-6\.961|130000',
     re.I,
 )
 
@@ -141,6 +144,14 @@ EXACT = [
     ("zonas de intervenção e taxas de deslocação desde a nossa base.", "zonas de intervenção e a taxa de deslocação única."),
 ]
 
+# JSON-LD geo: no coordinates, no radius (Filipe 2026-12-08). areaServed becomes named areas.
+AREA_SERVED = ('"areaServed":[{"@type":"AdministrativeArea","name":"Trás-os-Montes"},'
+               '{"@type":"AdministrativeArea","name":"Beira Interior Norte"}]')
+GEO_CIRCLE_RX = re.compile(r'"areaServed"\s*:\s*\{\s*"@type"\s*:\s*"GeoCircle"\s*,\s*"geoMidpoint"\s*:\s*\{[^{}]*\}'
+                           r'\s*,\s*"geoRadius"\s*:\s*"?\d+"?\s*\}')
+GEO_AFTER_RX = re.compile(r',\s*"geo"\s*:\s*\{\s*"@type"\s*:\s*"GeoCoordinates"[^{}]*\}')
+GEO_FIRST_RX = re.compile(r'"geo"\s*:\s*\{\s*"@type"\s*:\s*"GeoCoordinates"[^{}]*\}\s*,\s*')
+
 # Generic pages whose JSON-LD named the base as locality: region only.
 GENERIC_LOCALITY = {
     "client/public/zonas-e-precos.html",
@@ -155,11 +166,47 @@ def files():
             if f.endswith((".html", ".txt", ".xml", ".json")) and not f.startswith("client/public/admin/")]
 
 
+def built_files(root):
+    """Every served text file under a build output such as dist/public (JS bundles included)."""
+    root = Path(root).resolve()
+    out = []
+    for p in sorted(root.rglob("*")):
+        rel = p.relative_to(root).as_posix()
+        if p.is_file() and p.suffix in (".html", ".txt", ".xml", ".json", ".js") and not rel.startswith("admin/"):
+            out.append((rel, p))
+    return out
+
+
+WITNESS_LEAK = [
+    ("index.html", '{"areaServed":{"@type":"GeoCircle","geoMidpoint":{"@type":"GeoCoordinates","latitude":41.538,"longitude":-6.961},"geoRadius":"130000"}}'),
+    ("x.html", '"geo":{"@type":"GeoCoordinates","latitude":"41.5","longitude":"-7.1"}'),
+    ("x.html", "<p>A nossa base na região permite-nos deslocar-nos rapidamente a Chaves.</p>"),
+    ("x.html", '"addressLocality":"Macedo de Cavaleiros"'),
+]
+WITNESS_CLEAN = [
+    ("x.html", AREA_SERVED),
+    ("macedo-de-cavaleiros.html", '"addressLocality":"Macedo de Cavaleiros"'),
+    ("x.html", "Relatório técnico para seguro, sem promessa de cobertura."),
+]
+
+
+def selftest():
+    bad = [w for w in WITNESS_LEAK if not leaks(*w)] + [w for w in WITNESS_CLEAN if leaks(*w)]
+    fixed = fix("x.html", '{"name":"N","geo":{"@type":"GeoCoordinates","latitude":"41.5","longitude":"-7.1"},' + WITNESS_LEAK[0][1][1:])
+    if leaks("x.html", fixed):
+        bad.append(("fix", fixed))
+    print("P0_CNR_SELFTEST_OK" if not bad else f"P0_CNR_SELFTEST_FAIL {bad}")
+    sys.exit(0 if not bad else 1)
+
+
 def fix(rel, text):
     for rx, repl in TEMPLATES:
         text = rx.sub(repl, text)
     for old, new in EXACT:
         text = text.replace(old, new)
+    text = GEO_CIRCLE_RX.sub(lambda m: AREA_SERVED, text)
+    text = GEO_AFTER_RX.sub("", text)
+    text = GEO_FIRST_RX.sub("", text)
     if rel in GENERIC_LOCALITY:
         text = LOCALITY_RX.sub("", text)
     return text
@@ -179,6 +226,16 @@ def leaks(rel, text):
 
 
 def main():
+    if "--selftest" in sys.argv:
+        selftest()
+    if "--root" in sys.argv:  # check a build output, e.g. --check --root dist/public
+        remaining = 0
+        for rel, p in built_files(sys.argv[sys.argv.index("--root") + 1]):
+            for ctx in leaks(rel, p.read_text(encoding="utf-8", errors="replace")):
+                remaining += 1
+                print(f"LEAK {rel}: …{ctx}…")
+        print("P0_CNR_OK 0 fuite" if not remaining else f"P0_CNR_FAIL {remaining} fuites")
+        sys.exit(0 if not remaining else 1)
     check = "--check" in sys.argv
     changed, remaining = 0, 0
     for rel in files():

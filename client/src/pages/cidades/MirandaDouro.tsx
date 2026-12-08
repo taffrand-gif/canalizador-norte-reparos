@@ -50,7 +50,6 @@ export default function MirandaDouro() {
  "addressCountry": cityAddress.addressCountry,
  "postalCode": cityAddress.postalCode
  },
- "geo": { "@type": "GeoCoordinates", "latitude": "41.5000", "longitude": "-6.2667" },
  "telephone": businessInfo.phone,
  "openingHours": "Mo-Su 00:00-23:59"
  });

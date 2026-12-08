@@ -168,41 +168,6 @@ export default function SEOHeadEnhanced({
  `https://wa.me/${config.whatsapp}?text=${encodeURIComponent(config.whatsappMessage)}`
  ]
  };
- // Adicionar as coordenadas geográficas se for uma página de cidade
- if (pageType === 'city' && citySEO) {
- // Coordenadas aproximadas para cada cidade
- const cityCoordinates: Record<string, { lat: number, lng: number }> = {
- 'macedo-de-cavaleiros': { lat: 41.5386, lng: -6.9611 },
- 'braganca': { lat: 41.8061, lng: -6.7572 },
- 'mirandela': { lat: 41.4875, lng: -7.1869 },
- 'chaves': { lat: 41.7403, lng: -7.4686 },
- 'valpacos': { lat: 41.6078, lng: -7.3108 },
- 'vinhais': { lat: 41.8353, lng: -7.0036 },
- 'miranda-do-douro': { lat: 41.4939, lng: -6.2733 },
- 'mogadouro': { lat: 41.3403, lng: -6.7119 },
- 'torre-de-moncorvo': { lat: 41.1742, lng: -7.0533 },
- 'freixo-de-espada-a-cinta': { lat: 41.0911, lng: -6.8069 }
- };
- const coords = cityCoordinates[citySlug || ''];
- if (coords) {
- Object.assign(schemaData, {
- "geo": {
- "@type": "GeoCoordinates",
- "latitude": coords.lat,
- "longitude": coords.lng
- },
- "serviceArea": {
- "@type": "GeoCircle",
- "geoMidpoint": {
- "@type": "GeoCoordinates",
- "latitude": coords.lat,
- "longitude": coords.lng
- },
- "geoRadius": "20000" // raio de 20km
- }
- });
- }
- }
  schemaScript.text = JSON.stringify(schemaData);
  // Remover o script schema antigo se existir
  const oldSchema = document.querySelector('script[type="application/ld+json"]');

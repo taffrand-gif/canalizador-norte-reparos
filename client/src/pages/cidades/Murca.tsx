@@ -50,7 +50,6 @@ export default function Murça() {
  "addressCountry": cityAddress.addressCountry,
  "postalCode": cityAddress.postalCode
  },
- "geo": { "@type": "GeoCoordinates", "latitude": "41.4167", "longitude": "-7.4500" },
  "telephone": businessInfo.phone,
  "openingHours": "Mo-Su 00:00-23:59"
  });

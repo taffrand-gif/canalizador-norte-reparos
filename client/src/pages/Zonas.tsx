@@ -7,52 +7,51 @@ import { useEffect } from 'react';
 import { MapPin, Clock, Phone } from 'lucide-react';
 interface City {
  name: string;
- distance: string;
  slug: string;
 }
 const districts = {
  braganca: {
  name: 'Distrito de Bragança',
  cities: [
- { name: 'Bragança', distance: '45 km', slug: 'braganca' },
- { name: 'Trás-os-Montes', distance: '0 km', slug: 'macedo-de-cavaleiros' },
- { name: 'Mirandela', distance: '35 km', slug: 'mirandela' },
- { name: 'Miranda do Douro', distance: '60 km', slug: 'miranda-douro' },
- { name: 'Mogadouro', distance: '60 km', slug: 'mogadouro' },
- { name: 'Vinhais', distance: '55 km', slug: 'vinhais' },
- { name: 'Torre de Moncorvo', distance: '50 km', slug: 'torre-moncorvo' },
- { name: 'Freixo de Espada à Cinta', distance: '65 km', slug: 'freixo-espada-cinta' },
- { name: 'Alfândega da Fé', distance: '30 km', slug: 'alfandega-da-fe' },
- { name: 'Vila Flor', distance: '25 km', slug: 'vila-flor' },
- { name: 'Carrazeda de Ansiães', distance: '45 km', slug: 'carrazeda-de-ansiaes' },
- { name: 'Vimioso', distance: '55 km', slug: 'vimioso' },
+ { name: 'Bragança', slug: 'braganca' },
+ { name: 'Trás-os-Montes', slug: 'macedo-de-cavaleiros' },
+ { name: 'Mirandela', slug: 'mirandela' },
+ { name: 'Miranda do Douro', slug: 'miranda-douro' },
+ { name: 'Mogadouro', slug: 'mogadouro' },
+ { name: 'Vinhais', slug: 'vinhais' },
+ { name: 'Torre de Moncorvo', slug: 'torre-moncorvo' },
+ { name: 'Freixo de Espada à Cinta', slug: 'freixo-espada-cinta' },
+ { name: 'Alfândega da Fé', slug: 'alfandega-da-fe' },
+ { name: 'Vila Flor', slug: 'vila-flor' },
+ { name: 'Carrazeda de Ansiães', slug: 'carrazeda-de-ansiaes' },
+ { name: 'Vimioso', slug: 'vimioso' },
  ] as City[]},
  vilaReal: {
  name: 'Distrito de Vila Real',
  cities: [
- { name: 'Vila Real', distance: '85 km', slug: 'vila-real' },
- { name: 'Chaves', distance: '95 km', slug: 'chaves' },
- { name: 'Valpaços', distance: '70 km', slug: 'valpacos' },
- { name: 'Murça', distance: '55 km', slug: 'murca' },
- { name: 'Alijó', distance: '60 km', slug: 'alijo' },
- { name: 'Sabrosa', distance: '70 km', slug: 'sabrosa' },
- { name: 'Vila Pouca de Aguiar', distance: '80 km', slug: 'vila-pouca-de-aguiar' },
- { name: 'Ribeira de Pena', distance: '95 km', slug: 'ribeira-de-pena' },
- { name: 'Mondim de Basto', distance: '100 km', slug: 'mondim-de-basto' },
- { name: 'Peso da Régua', distance: '85 km', slug: 'peso-da-regua' },
- { name: 'Santa Marta de Penaguião', distance: '80 km', slug: 'santa-marta-de-penaguiao' },
- { name: 'Mesão Frio', distance: '90 km', slug: 'mesao-frio' },
+ { name: 'Vila Real', slug: 'vila-real' },
+ { name: 'Chaves', slug: 'chaves' },
+ { name: 'Valpaços', slug: 'valpacos' },
+ { name: 'Murça', slug: 'murca' },
+ { name: 'Alijó', slug: 'alijo' },
+ { name: 'Sabrosa', slug: 'sabrosa' },
+ { name: 'Vila Pouca de Aguiar', slug: 'vila-pouca-de-aguiar' },
+ { name: 'Ribeira de Pena', slug: 'ribeira-de-pena' },
+ { name: 'Mondim de Basto', slug: 'mondim-de-basto' },
+ { name: 'Peso da Régua', slug: 'peso-da-regua' },
+ { name: 'Santa Marta de Penaguião', slug: 'santa-marta-de-penaguiao' },
+ { name: 'Mesão Frio', slug: 'mesao-frio' },
  ] as City[]},
  viseuGuarda: {
  name: 'Distrito de Viseu / Guarda',
  cities: [
-	 { name: 'Lamego', distance: '90 km', slug: 'lamego' },
-	 { name: 'São João da Pesqueira', distance: '55 km', slug: 'sao-joao-da-pesqueira' },
- { name: 'Tabuaço', distance: '65 km', slug: 'tabuaco' },
- { name: 'Armamar', distance: '75 km', slug: 'armamar' },
- { name: 'Sernancelhe', distance: '80 km', slug: 'sernancelhe' },
- { name: 'Penedono', distance: '75 km', slug: 'penedono' },
- { name: 'Vila Nova de Foz Côa', distance: '55 km', slug: 'vila-nova-foz-coa' },
+	 { name: 'Lamego', slug: 'lamego' },
+	 { name: 'São João da Pesqueira', slug: 'sao-joao-da-pesqueira' },
+ { name: 'Tabuaço', slug: 'tabuaco' },
+ { name: 'Armamar', slug: 'armamar' },
+ { name: 'Sernancelhe', slug: 'sernancelhe' },
+ { name: 'Penedono', slug: 'penedono' },
+ { name: 'Vila Nova de Foz Côa', slug: 'vila-nova-foz-coa' },
  ] as City[]}};
 export default function Zonas() {
  const { config } = useSite();
@@ -126,7 +125,7 @@ export default function Zonas() {
  <h3 className="font-semibold text-gray-900 mb-1">{city.name}</h3>
  <div className="flex items-center text-sm text-gray-600">
  <MapPin className="w-4 h-4 mr-1" />
- <span>{city.distance} de Macedo</span>
+ <span>Trás-os-Montes</span>
  </div>
  </div>
  <div className="text-[#0e7490] text-sm font-medium">Ver página →</div>

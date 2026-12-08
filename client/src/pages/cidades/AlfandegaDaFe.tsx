@@ -50,7 +50,6 @@ export default function AlfândegaFé() {
  "addressCountry": cityAddress.addressCountry,
  "postalCode": cityAddress.postalCode
  },
- "geo": { "@type": "GeoCoordinates", "latitude": "41.5333", "longitude": "-6.9667" },
  "telephone": businessInfo.phone,
  "openingHours": "Mo-Su 00:00-23:59"
  });

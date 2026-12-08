@@ -58,8 +58,12 @@ export default function StructuredData() {
  },
  "areaServed": [
  {
- "@type": "GeoCircle",
- "geoRadius": "130000"
+ "@type": "AdministrativeArea",
+ "name": "Trás-os-Montes"
+ },
+ {
+ "@type": "AdministrativeArea",
+ "name": "Beira Interior Norte"
  },
  {
  "@type": "City",
@@ -91,11 +95,7 @@ export default function StructuredData() {
  "currenciesAccepted": "EUR",
  "paymentAccepted": ["Cash", "Credit Card", "Bank Transfer", "MB WAY"],
  "hasMap": `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(businessInfo.baseAddress.addressRegion + ', Portugal')}`,
- "serviceArea": {
- "@type": "GeoCircle",
- "geoRadius": "130000"
- },
- "makesOffer": config.services.map(service => ({
+  "makesOffer": config.services.map(service => ({
  "@type": "Offer",
  "itemOffered": {
  "@type": "Service",
