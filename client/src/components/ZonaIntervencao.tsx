@@ -1,4 +1,4 @@
-// Secção "Zona de Intervenção" - Cidades cobertas até 130 km por estrada em Trás-os-Montes
+// Secção "Zona de Intervenção" - Cidades cobertas em Trás-os-Montes
 import { useSite } from '@/contexts/SiteContext';
 import { MapPin } from 'lucide-react';
 const cidades = [

@@ -30,7 +30,7 @@ export default function StructuredData() {
  "Freixo de Espada à Cinta", "Miranda do Douro",
  // Proximidade 60-90km
  "Chaves", "Vila Real", "Montalegre", "Boticas", "Alijó", "Sabrosa", "Ribeira de Pena", "Vila Pouca de Aguiar",
- // Proximidade 90-130km
+ // Proximidade
 	 "Lamego", "Peso da Régua", "Mesão Frio", "Tabuaço", "Armamar",
  "Vila Nova de Foz Côa", "Sernancelhe", "Penedono", "São João da Pesqueira", "Mondim de Basto"
  ];

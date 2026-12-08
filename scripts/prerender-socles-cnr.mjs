@@ -5,7 +5,7 @@
  * Source éditoriale unique : ce fichier. Il rend du HTML statique dans
  * client/public, avec JSON-LD sérialisé côté build. Aucune page supprimée.
  *
- * Doctrine : NORTE-GOVERNANCE.md §9 ; faits : 20-BUSINESS-FACTS.json.
+ * Doctrine : NORTE-GOVERNANCE.md §9 ; faits : _governance (business facts JSON).
  */
 import fs from 'node:fs';
 import path from 'node:path';
