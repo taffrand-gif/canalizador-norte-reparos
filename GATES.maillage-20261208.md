@@ -1,7 +1,7 @@
 # GATES — CNR maillage + mots-clés (2026-12-08)
 
 BASE: 5f7958e95e
-HEAD: (rempli à la clôture)
+HEAD: 0107a53f57 (commit de code du lot ; ce commit GATES suit)
 BRANCH: feat/maillage-cnr-20261208
 Brief : `_audit/2026-12-08-concurrents-methode/BRIEF-CLAUDE-MOTS-CLES-MAILLAGE-2026-12-08.md`
 Mesures : `_audit/2026-12-08-maillage-mots-cles/` (crawl.py = DOM rendu Playwright + routage vercel.json émulé ; analyze.py)
