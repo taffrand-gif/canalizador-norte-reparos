@@ -33,7 +33,8 @@ LEAK = re.compile(
     r'|"addressLocality"\s*:\s*"Macedo'
     r"|v[áa]lid[oa] para (?:o |a )?(?:companhias de )?segur|licenciamento|seguradora para reembolso"
     r"|nossa base|base operacional|base de trabalho|base em Macedo|quil[óo]metros da nossa"
-    r'|geoRadius|GeoCircle|GeoCoordinates|"latitude"|"longitude"|41\.538|-6\.961|130000',
+    r'|geoRadius|GeoCircle|GeoCoordinates|"latitude"|"longitude"|41\.538|-6\.961|130000'
+    r"|708 freguesias",
     re.I,
 )
 
@@ -142,6 +143,9 @@ EXACT = [
     (" A base de trabalho e a cobertura são confirmadas no contacto.", " A cobertura é confirmada no contacto."),
     (" publicada neste site. A base de trabalho é o ponto de partida das deslocações.", " publicada neste site."),
     ("zonas de intervenção e taxas de deslocação desde a nossa base.", "zonas de intervenção e a taxa de deslocação única."),
+    # "708 freguesias em 44 concelhos": not a business fact (geoapi/CAOP count in _audit), never published
+    ("Provavelmente sim — cobrimos 708 freguesias em 44 concelhos em Trás-os-Montes.", "Trabalhamos em Trás-os-Montes. " + AVAIL),
+    (" 708 freguesias em 44 concelhos em Trás-os-Montes.", " Trabalhamos em Trás-os-Montes."),
 ]
 
 # JSON-LD geo: no coordinates, no radius (Filipe 2026-12-08). areaServed becomes named areas.
