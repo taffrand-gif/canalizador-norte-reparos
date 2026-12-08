@@ -165,14 +165,9 @@ export function generateLocalBusinessSchema(ville?: string) {
  "priceRange": "€€",
  "address": {
  "@type": "PostalAddress",
- "addressLocality": ville || "Trás-os-Montes",
- "addressRegion": "Bragança",
+ ...(ville ? { "addressLocality": ville } : {}),
+ "addressRegion": "Trás-os-Montes",
  "addressCountry": "PT"
- },
- "geo": {
- "@type": "GeoCoordinates",
- "latitude": ville ? getCityCoordinates(ville).lat : 41.5382,
- "longitude": ville ? getCityCoordinates(ville).lng : -6.9667
  },
  "url": `https://${config.domain}${ville ? `/servicos/${getCitySlug(ville)}` : ''}`,
  "openingHoursSpecification": {
@@ -318,24 +313,6 @@ export function generateBreadcrumbSchema(breadcrumbs: Array<{ name: string; url:
  "item": `https://${config.domain}${crumb.url}`
  }))
  };
-}
-// Fonction helper pour obtenir les coordonnées d'une ville (approximatives)
-function getCityCoordinates(ville: string): { lat: number; lng: number } {
- const coordinates: Record<string, { lat: number; lng: number }> = {
- "Alfândega da Fé": { lat: 41.3444, lng: -6.9667 },
- "Bragança": { lat: 41.8058, lng: -6.7567 },
- "Carrazeda de Ansiães": { lat: 41.2422, lng: -7.3056 },
- "Freixo de Espada à Cinta": { lat: 41.0892, lng: -6.8061 },
- "Trás-os-Montes": { lat: 41.5382, lng: -6.9667 },
- "Miranda do Douro": { lat: 41.4972, lng: -6.2739 },
- "Mirandela": { lat: 41.4867, lng: -7.1858 },
- "Mogadouro": { lat: 41.3403, lng: -6.7128 },
- "Torre de Moncorvo": { lat: 41.1786, lng: -7.0536 },
- "Vila Flor": { lat: 41.3072, lng: -7.1514 },
- "Vimioso": { lat: 41.5836, lng: -6.5264 },
- "Vinhais": { lat: 41.8372, lng: -7.0014 }};
- 
- return coordinates[ville] || { lat: 41.5382, lng: -6.9667 };
 }
 // Fonction helper pour obtenir le slug d'une ville
 function getCitySlug(ville: string): string {

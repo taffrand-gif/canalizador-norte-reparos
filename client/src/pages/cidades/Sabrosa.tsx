@@ -50,7 +50,6 @@ export default function Sabrosa() {
  "addressCountry": cityAddress.addressCountry,
  "postalCode": cityAddress.postalCode
  },
- "geo": { "@type": "GeoCoordinates", "latitude": "41.2833", "longitude": "-7.5333" },
  "telephone": businessInfo.phone,
  "openingHours": "Mo-Su 00:00-23:59"
  });

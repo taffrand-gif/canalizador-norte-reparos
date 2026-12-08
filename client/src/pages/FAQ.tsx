@@ -54,7 +54,7 @@ export default function FAQPage() {
  },
  {
  question: "Qual é o raio de ação máximo?",
- answer: "Atendemos num raio de 130km a partir de Trás-os-Montes. Para localidades mais distantes, aplicamos uma taxa de deslocação adicional (consultar). Cobrimos praticamente todo o Nordeste Transmontano."
+ answer: "Trabalhamos em Trás-os-Montes. A disponibilidade é confirmada conforme a localização e a situação operacional. A deslocação custa o mesmo em todas as localidades servidas."
  },
  {
  question: "Quanto tempo demora um desentupimento normal?",

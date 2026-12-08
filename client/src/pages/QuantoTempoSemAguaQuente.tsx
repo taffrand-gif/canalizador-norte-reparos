@@ -421,7 +421,7 @@ export default function QuantoTempoSemAguaQuente() {
  📍 Zonas de intervenção
  </h2>
  <p className="text-center text-gray-600 mb-10 max-w-2xl mx-auto">
- Base em Macedo de Cavaleiros. Deslocação a preço único: 30 € em dias úteis (9h–18h), 50 € à noite, fins de semana e feriados.
+ Deslocação a preço único: 30 € em dias úteis (9h–18h), 50 € à noite, fins de semana e feriados.
  </p>
  <div className="max-w-4xl mx-auto grid md:grid-cols-2 gap-4">
  {zonas.map((z, i) => (

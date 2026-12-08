@@ -30,7 +30,7 @@ export default function StructuredData() {
  "Freixo de Espada à Cinta", "Miranda do Douro",
  // Proximidade 60-90km
  "Chaves", "Vila Real", "Montalegre", "Boticas", "Alijó", "Sabrosa", "Ribeira de Pena", "Vila Pouca de Aguiar",
- // Proximidade 90-130km
+ // Proximidade
 	 "Lamego", "Peso da Régua", "Mesão Frio", "Tabuaço", "Armamar",
  "Vila Nova de Foz Côa", "Sernancelhe", "Penedono", "São João da Pesqueira", "Mondim de Basto"
  ];
@@ -58,8 +58,12 @@ export default function StructuredData() {
  },
  "areaServed": [
  {
- "@type": "GeoCircle",
- "geoRadius": "130000"
+ "@type": "AdministrativeArea",
+ "name": "Trás-os-Montes"
+ },
+ {
+ "@type": "AdministrativeArea",
+ "name": "Beira Interior Norte"
  },
  {
  "@type": "City",
@@ -90,12 +94,8 @@ export default function StructuredData() {
  "knowsLanguage": ["pt-PT"],
  "currenciesAccepted": "EUR",
  "paymentAccepted": ["Cash", "Credit Card", "Bank Transfer", "MB WAY"],
- "hasMap": `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(businessInfo.baseAddress.addressLocality + ', Portugal')}`,
- "serviceArea": {
- "@type": "GeoCircle",
- "geoRadius": "130000"
- },
- "makesOffer": config.services.map(service => ({
+ "hasMap": `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(businessInfo.baseAddress.addressRegion + ', Portugal')}`,
+  "makesOffer": config.services.map(service => ({
  "@type": "Offer",
  "itemOffered": {
  "@type": "Service",
@@ -320,7 +320,7 @@ export default function StructuredData() {
  "name": "Qual é a zona de cobertura?",
  "acceptedAnswer": {
  "@type": "Answer",
- "text": "Trabalhamos até 130 km por estrada em Trás-os-Montes, incluindo Bragança, Mirandela, Miranda do Douro, Vinhais, Chaves, Vila Real, Mogadouro, Torre de Moncorvo, Freixo de Espada à Cinta, Valpaços e Alfândega da Fé. A disponibilidade é confirmada conforme a localização e a situação operacional."
+ "text": "Trabalhamos em Trás-os-Montes, incluindo Bragança, Mirandela, Miranda do Douro, Vinhais, Chaves, Vila Real, Mogadouro, Torre de Moncorvo, Freixo de Espada à Cinta, Valpaços e Alfândega da Fé. A disponibilidade é confirmada conforme a localização e a situação operacional."
  }
  },
  {

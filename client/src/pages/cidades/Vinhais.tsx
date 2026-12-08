@@ -42,7 +42,6 @@ export default function Vinhais() {
  "@type": "LocalBusiness",
  "name": "Canalizador Profissional — Vinhais",
  "address": { "@type": "PostalAddress", "streetAddress": cityAddress.streetAddress, "addressLocality": cityAddress.addressLocality, "addressRegion": cityAddress.addressRegion, "addressCountry": cityAddress.addressCountry, "postalCode": cityAddress.postalCode },
- "geo": { "@type": "GeoCoordinates", "latitude": "41.8333", "longitude": "-7.1333" },
  "telephone": businessInfo.phone,
  "openingHours": "Mo-Su 00:00-23:59"
  });

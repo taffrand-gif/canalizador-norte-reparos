@@ -50,7 +50,6 @@ export default function Lamego() {
  "addressCountry": cityAddress.addressCountry,
  "postalCode": cityAddress.postalCode
  },
- "geo": { "@type": "GeoCoordinates", "latitude": "41.0833", "longitude": "-7.8000" },
  "telephone": businessInfo.phone,
  "openingHours": "Mo-Su 00:00-23:59"
  });

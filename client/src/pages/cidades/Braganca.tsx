@@ -62,26 +62,12 @@ document.title = "💧 Canalizador Bragança — estimativa sem custo | Orçamen
  "addressCountry": cityAddress.addressCountry,
  "postalCode": cityAddress.postalCode
  },
- "geo": {
- "@type": "GeoCoordinates",
- "latitude": "41.8062",
- "longitude": "-6.7569"
- },
  "telephone": businessInfo.phone,
  "openingHours": "Mo-Su 00:00-23:59",
  "priceRange": "€€",
  "areaServed": {
  "@type": "City",
  "name": "Bragança"
- },
- "serviceArea": {
- "@type": "GeoCircle",
- "geoMidpoint": {
- "@type": "GeoCoordinates",
- "latitude": "41.8062",
- "longitude": "-6.7569"
- },
- "geoRadius": "20000"
  },
  "sameAs": [
  `https://wa.me/${businessInfo.whatsapp}?text=${encodeURIComponent("Olá, preciso de um canalizador em Trás-os-Montes. Podem dar-me um orçamento?")}`

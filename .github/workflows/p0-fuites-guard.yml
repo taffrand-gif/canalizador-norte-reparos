@@ -1,0 +1,23 @@
+name: p0-fuites-guard
+on:
+  pull_request:
+    branches: [main]
+jobs:
+  fuites:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # 0 operating base, road distance, coverage radius, internal source note,
+      # JSON-LD coordinates or radius, insurance promise or licensing claim in the
+      # committed served pages.
+      - name: Witnesses (a known leak must fail, a named areaServed must pass)
+        run: python3 -I scripts/fix-p0-cnr-static.py --selftest
+      - name: Served pages (client/public)
+        run: python3 -I scripts/fix-p0-cnr-static.py --check
+      - name: Idempotence (second pass changes nothing)
+        run: |
+          python3 -I scripts/fix-p0-cnr-static.py
+          git diff --exit-code -- client/public

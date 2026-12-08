@@ -53,7 +53,7 @@ export default function QuantoCustaCanalizadorHoraPortugal() {
                 "name": "Trabalha fora de Trás-os-Montes?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Não. A Norte Reparos cobre ~34 concelhos num raio de cerca de 130 km em Trás-os-Montes — Trás-os-Montes e concelhos limítrofes de Douro/Beira. Fora desta área não operamos."
+                  "text": "Não. A Norte Reparos trabalha em cerca de 34 concelhos de Trás-os-Montes e concelhos limítrofes do Douro e da Beira. A disponibilidade é confirmada conforme a localização e a situação operacional."
                 }
               },
               {
@@ -150,7 +150,7 @@ export default function QuantoCustaCanalizadorHoraPortugal() {
 
           <h2 className="text-3xl font-bold text-gray-900 mt-12 mb-6">2. Deslocação a Trás-os-Montes</h2>
           <p>
-            A deslocação é calculada com base na sua zona, definida pelas distâncias reais OSRM por estrada em Trás-os-Montes (sede operacional). Para saber a sua zona, indique-nos o nome da sua localidade ao pedir orçamento.
+            A deslocação custa o mesmo em todas as localidades servidas; o valor depende apenas do horário. Indique-nos o nome da sua localidade ao pedir orçamento.
           </p>
           <div className="overflow-x-auto my-6">
             <table className="w-full border-collapse">
@@ -198,7 +198,7 @@ export default function QuantoCustaCanalizadorHoraPortugal() {
             </div>
             <div>
               <h3 className="font-bold text-gray-900 mb-2 text-xl">Cobertura em Trás-os-Montes?</h3>
-              <p className="text-gray-700">~34 concelhos num raio de cerca de 130 km em Trás-os-Montes. Confirme-nos a sua localidade para saber a zona.</p>
+              <p className="text-gray-700">Cerca de 34 concelhos em Trás-os-Montes. A disponibilidade é confirmada conforme a localização e a situação operacional.</p>
             </div>
             <div>
               <h3 className="font-bold text-gray-900 mb-2 text-xl">Trabalha ao sábado/domingo/feriado?</h3>

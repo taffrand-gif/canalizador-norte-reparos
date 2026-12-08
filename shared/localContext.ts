@@ -54,8 +54,7 @@ export const LOCAL_CONTEXTS: Record<string, LocalContext> = {
       "O acesso faz-se pela N15 (eixo Mirandela–Bragança) e pela IP4 (ligação a Zamora/Espanha). " +
       "Predomina habitação do centro histórico com redes de água anteriores a 1990 — " +
       "motivo frequente de fugas em paredes de granito e juntas oxidadas, " +
-      "bem como prédios de rendimento com colunas sanitárias em ferro galvanizado. " +
-      "Distância indicativa em Trás-os-Montes: ~55 km pela N15.",
+      "bem como prédios de rendimento com colunas sanitárias em ferro galvanizado. ",
     answerFirst:
       "A nossa equipa atende Bragança e as suas freguesias em redor (Gimonde, Grijó, Rebordãos, Izeda, Coelhoso, Parada, Castro de Avelãs) " +
       "com atendimento telefónico humano disponível 24/7; a disponibilidade da intervenção e a janela de deslocação são confirmadas por telefone.",
@@ -76,7 +75,7 @@ export const LOCAL_CONTEXTS: Record<string, LocalContext> = {
       "Parada",
       "Castro de Avelãs",
     ],
-    distanceFromBase: "~55 km (N15)",
+    distanceFromBase: "",
   },
 
   mirandela: {
@@ -90,13 +89,12 @@ export const LOCAL_CONTEXTS: Record<string, LocalContext> = {
       "Múrias, Passos, Vale de Gouvinhas, Vale de Salgueiro e Vale de Telhas. " +
       "O acesso faz-se pela N15 (Bragança) e pela N213 (Vila Real). " +
       "Habitação mista — prédios recentes no centro e construções rurais nas freguesias envolventes — " +
-      "com presença de fossas séticas em zonas não servidas por rede pública. " +
-      "Distância indicativa em Trás-os-Montes: ~30 km pela N15.",
+      "com presença de fossas séticas em zonas não servidas por rede pública. ",
     answerFirst:
       "Em Mirandela e nas 30 freguesias do concelho (Torre de Dona Chama, Aguieiras, Alvites, Carvalhais, Mascarenhas, etc.) " +
       "garantimos atenção — ligue 928 484 451",
     heroSubtitle:
-      "Cobertura completa do concelho de Mirandela (30 freguesias) a partir da base operacional em Trás-os-Montes. " +
+      "Cobertura completa do concelho de Mirandela (30 freguesias) em Trás-os-Montes. " +
       "Atendimento em prédios recentes do centro e construções rurais com fossas séticas. Atendimento telefónico humano disponível 24/7; disponibilidade da intervenção confirmada por telefone.",
     pricingHook:
       "Tarifa base para Mirandela e 30 freguesias (Torre de Dona Chama, Aguieiras, Alvites, Carvalhais, Mascarenhas). " +
@@ -112,7 +110,7 @@ export const LOCAL_CONTEXTS: Record<string, LocalContext> = {
       "Vale de Gouvinhas",
       "Vale de Salgueiro",
     ],
-    distanceFromBase: "~30 km (N15)",
+    distanceFromBase: "",
   },
 
   "macedo-de-cavaleiros": {
@@ -120,22 +118,20 @@ export const LOCAL_CONTEXTS: Record<string, LocalContext> = {
     name: "Macedo de Cavaleiros",
     district: "Bragança",
     localParagraph:
-      "Macedo de Cavaleiros é a base operacional da Norte Reparos e sede de concelho. " +
-      "O município abrange 38 freguesias e funciona como ponto central de deslocação " +
-      "para todas as restantes zonas do distrito de Bragança. " +
+      "Macedo de Cavaleiros é sede de concelho no distrito de Bragança. " +
+      "O município abrange 38 freguesias. " +
       "Acesso rodoviário por N15 (Mirandela/Bragança), N102 (Bragança/Vinhais) e IC5 (sul do distrito). " +
       "Habitação predominantemente rural com algumas bolsas urbanas na sede; " +
-      "redes mistas (canalização moderna na zona central e tubagem antiga em ferro galvanizado nas freguesias). " +
-      "Distância desde a base: 0 km (sede operacional).",
+      "redes mistas (canalização moderna na zona central e tubagem antiga em ferro galvanizado nas freguesias). ",
     answerFirst:
-      "A nossa base está em Macedo de Cavaleiros — por isso a disponibilidade da intervenção e a janela de deslocação à sede do concelho são confirmadas por telefone, " +
+      "Em Macedo de Cavaleiros, a disponibilidade da intervenção e a janela de deslocação à sede do concelho são confirmadas por telefone, " +
       "e cobrimos as 38 freguesias municipais via N15, N102 e IC5; a disponibilidade e a janela de deslocação são confirmadas por telefone, sem prazo de chegada anunciado.",
     heroSubtitle:
-      "Sede operacional da Norte Reparos — a disponibilidade da intervenção e a janela de deslocação a Macedo de Cavaleiros e às suas 38 freguesias são confirmadas por telefone. " +
+      "Canalizador em Macedo de Cavaleiros — a disponibilidade da intervenção e a janela de deslocação a Macedo de Cavaleiros e às suas 38 freguesias são confirmadas por telefone. " +
       "Cobertura dos eixos N15, N102 e IC5. Equipamento preparado para sistemas de bombagem rural.",
     pricingHook:
       "Tarifa base aplicável a Macedo de Cavaleiros e 38 freguesias (Morais, Lagoa, Talhinhas, Salsas, etc.). " +
-      "Base operacional na sede do concelho — disponibilidade e janela de deslocação confirmadas por telefone. Orçamento sem compromisso.",
+      "Disponibilidade e janela de deslocação confirmadas por telefone. Orçamento sem compromisso.",
     freguesias: [
       "Macedo de Cavaleiros",
       "Morais",
@@ -145,7 +141,7 @@ export const LOCAL_CONTEXTS: Record<string, LocalContext> = {
       "Macedo do Mato",
       "Grijó de Parada",
     ],
-    distanceFromBase: "0 km (sede)",
+    distanceFromBase: "",
   },
 
   "vila-real": {
@@ -158,8 +154,7 @@ export const LOCAL_CONTEXTS: Record<string, LocalContext> = {
       "Constantim, Mateus, Parada de Cunhos, Folhadela, Nossa Senhora da Conceição e São Pedro. " +
       "Acesso rodoviário por A4 (Porto), N2 (sul) e N15 (norte via Mirandela). " +
       "Predominam prédios de rendimento e habitação coletiva no perímetro urbano — " +
-      "com redes de coluna sanitária frequentemente em ferro galvanizado, sujeitas a corrosão e perdas de pressão em andares superiores. " +
-      "Distância indicativa em Trás-os-Montes: ~80 km pela N15.",
+      "com redes de coluna sanitária frequentemente em ferro galvanizado, sujeitas a corrosão e perdas de pressão em andares superiores. ",
     answerFirst:
       "Em Vila Real e nas 30 freguesias do concelho (Constantim, Mateus, Parada de Cunhos, Folhadela, etc.) " +
       "atendemos Vila Real pela A4/N15/N2, incluindo prédios altos com coluna sanitária em ferro galvanizado; a disponibilidade da intervenção e a janela de deslocação são confirmadas por telefone.",
@@ -179,7 +174,7 @@ export const LOCAL_CONTEXTS: Record<string, LocalContext> = {
       "Nossa Senhora da Conceição",
       "São Pedro",
     ],
-    distanceFromBase: "~80 km (N15)",
+    distanceFromBase: "",
   },
 
   chaves: {
@@ -193,8 +188,7 @@ export const LOCAL_CONTEXTS: Record<string, LocalContext> = {
       "Acesso por A24 (Vila Real) e N2 (sul). " +
       "Conhecida pela rede de aquecimento central e esquentadores em abundância (hotelaria termal e habitação secundária) — " +
       "frequentemente o pedido local prende-se com substituição/arranjo de esquentadores, manutenção de sistemas de " +
-      "aquecimento e fugas em tubagem envelhecida. " +
-      "Distância indicativa em Trás-os-Montes: ~95 km (A24+N2).",
+      "aquecimento e fugas em tubagem envelhecida. ",
     answerFirst:
       "Atendemos Chaves e as 39 freguesias do concelho (Vidago, Pedras Salgadas, Vila Verde da Raia, Oura, Vilar de Nantes) " +
       "com atendimento telefónico humano disponível 24/7 e disponibilidade da intervenção confirmada por telefone — incluindo o parque hoteleiro termal com sistemas de aquecimento central.",
@@ -214,7 +208,7 @@ export const LOCAL_CONTEXTS: Record<string, LocalContext> = {
       "Vilar de Nantes",
       "Curalha",
     ],
-    distanceFromBase: "~95 km (A24+N2)",
+    distanceFromBase: "",
   },
 
   "miranda-do-douro": {
@@ -228,8 +222,7 @@ export const LOCAL_CONTEXTS: Record<string, LocalContext> = {
       "Duas Igrejas, Genísio e Constantim mirandês. " +
       "Acesso por N221 (Mogadouro) — via sinuosa e com troços sujeitos a nevoeiro. " +
       "Habitação predominantemente antiga em xisto e granito, com redes de água frequentemente mistas " +
-      "(troços recentes junto à sede e tubagem muito envelhecida nas aldeias do planalto). " +
-      "Distância indicativa em Trás-os-Montes: ~75 km (N221).",
+      "(troços recentes junto à sede e tubagem muito envelhecida nas aldeias do planalto). ",
     answerFirst:
       "Cobrimos Miranda do Douro e as 17 freguesias do planalto mirandês (Sendim, Palaçoulo, Duas Igrejas, Genísio) " +
       "via N221 — habitação em xisto e granito com redes frequentemente muito envelhecidas.",
@@ -248,7 +241,7 @@ export const LOCAL_CONTEXTS: Record<string, LocalContext> = {
       "Genísio",
       "Constantim",
     ],
-    distanceFromBase: "~75 km (N221)",
+    distanceFromBase: "",
   },
 
   vinhais: {
@@ -262,8 +255,7 @@ export const LOCAL_CONTEXTS: Record<string, LocalContext> = {
       "Acesso por N102 (Macedo de Cavaleiros) e estradas municipais a partir da sede. " +
       "Predomina habitação rural isolada e quintas com sistemas de bombagem próprios — " +
       "frequentemente os pedidos locais prendem-se com fugas em redes exteriores, fossas séticas e " +
-      "substituição de bombas de água. " +
-      "Distância indicativa em Trás-os-Montes: ~30 km pela N102.",
+      "substituição de bombas de água. ",
     answerFirst:
       "Em Vinhais e nas 26 freguesias do concelho (Ervedosa, Moimenta, Agrochão, Santalha, Candedo) " +
       "atendemos habitação rural isolada e quintas com sistemas de bombagem próprios, via N102.",
@@ -284,7 +276,7 @@ export const LOCAL_CONTEXTS: Record<string, LocalContext> = {
       "Candedo",
       "Tuizelo",
     ],
-    distanceFromBase: "~30 km (N102)",
+    distanceFromBase: "",
   },
 
   mogadouro: {
@@ -298,8 +290,7 @@ export const LOCAL_CONTEXTS: Record<string, LocalContext> = {
       "Vale de Porco e Variz. " +
       "Acesso por N221 (Miranda do Douro) e IC5 (sul do distrito). " +
       "Habitação mista — sede com blocos recentes, freguesias com habitação rural e quintas agrícolas " +
-      "com sistemas de bombagem e fossas séticas próprias. " +
-      "Distância indicativa em Trás-os-Montes: ~55 km (IC5).",
+      "com sistemas de bombagem e fossas séticas próprias. ",
     answerFirst:
       "Em Mogadouro e nas 21 freguesias do concelho (Castelo Branco, Azinhoso, Bemposta, Bruçó, Penas Roias) " +
       "atendemos quintas e habitação rural com fossas séticas e sistemas de bombagem próprios, via IC5 e N221.",
@@ -321,7 +312,7 @@ export const LOCAL_CONTEXTS: Record<string, LocalContext> = {
       "Saldanha",
       "Variz",
     ],
-    distanceFromBase: "~55 km (IC5)",
+    distanceFromBase: "",
   },
 
   "torre-de-moncorvo": {
@@ -335,8 +326,7 @@ export const LOCAL_CONTEXTS: Record<string, LocalContext> = {
       "Acesso por IC5 (sul) e N220 (Foz Côa). " +
       "Habitação antiga em xisto e granito nas aldeias do planalto, com redes frequentemente em ferro " +
       "galvanizado muito envelhecidas; algumas zonas com forte procura de substituição de esquentadores " +
-      "(clima mais ameno permite modelos atmosféricos em zonas rurais). " +
-      "Distância indicativa em Trás-os-Montes: ~70 km (IC5).",
+      "(clima mais ameno permite modelos atmosféricos em zonas rurais). ",
     answerFirst:
       "Atendemos Torre de Moncorvo e as 13 freguesias do concelho (Adeganha, Cabeça Boa, Cardanha, Larinho, Mós) " +
       "com deslocação via IC5, em zona de transição para o Douro Superior.",
@@ -356,7 +346,7 @@ export const LOCAL_CONTEXTS: Record<string, LocalContext> = {
       "Mós",
       "Peredo dos Castelhanos",
     ],
-    distanceFromBase: "~70 km (IC5)",
+    distanceFromBase: "",
   },
 
   "freixo-de-espada-a-cinta": {
@@ -370,8 +360,7 @@ export const LOCAL_CONTEXTS: Record<string, LocalContext> = {
       "e Fornos. " +
       "Acesso por N220 (Foz Côa) e estrada municipal a partir do IC5. " +
       "Zona de baixa densidade com habitat disperso e aldeias históricas em xisto — " +
-      "predominam redes de água antigas (anteriores a 1980) e fossas séticas. " +
-      "Distância indicativa em Trás-os-Montes: ~95 km (IC5+N220).",
+      "predominam redes de água antigas (anteriores a 1980) e fossas séticas. ",
     answerFirst:
       "Cobrimos Freixo de Espada à Cinta e as 6 freguesias do concelho (Lagoaça, Ligares, Mazouco, Poiares, Fornos) " +
       "via IC5 e N220 — zona do Douro Internacional com rede de água frequentemente anterior a 1980.",
@@ -390,7 +379,7 @@ export const LOCAL_CONTEXTS: Record<string, LocalContext> = {
       "Poiares",
       "Fornos",
     ],
-    distanceFromBase: "~95 km (IC5+N220)",
+    distanceFromBase: "",
   },
 };
 

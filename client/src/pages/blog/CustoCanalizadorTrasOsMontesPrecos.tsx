@@ -72,7 +72,7 @@ const CustoCanalizadorTrasOsMontesPrecos: React.FC = () => {
  </p>
  <p className="text-lg text-gray-700 mb-6">
  O <strong>custo de um canalizador em Trás-os-Montes</strong> varia principalmente em função
- da distância à nossa sede operacional em Macedo de Cavaleiros e da complexidade do serviço
+ do horário e da complexidade do serviço
  (desentupimento simples, fuga acessível, instalação completa). Apresentamos abaixo a grelha
  Dias úteis (9h–18h): mão de obra 70 €/hora e deslocação 30 €. Noite (18h–9h), fins de semana e feriados: 100 €/hora e deslocação 50 €.
  </p>
