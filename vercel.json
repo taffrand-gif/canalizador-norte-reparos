@@ -6767,6 +6767,16 @@
       "statusCode": 410
     },
     {
+      "source": "/canalizador-macedo-cavaleiros",
+      "destination": "/canalizador-macedo-de-cavaleiros",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizador-macedo-cavaleiros.html",
+      "destination": "/canalizador-macedo-de-cavaleiros",
+      "statusCode": 301
+    },
+    {
       "source": "/assist%C3%AAncia-canalizacao-macedo-de-cavaleiros",
       "destination": "/canalizador-macedo-de-cavaleiros",
       "statusCode": 301
