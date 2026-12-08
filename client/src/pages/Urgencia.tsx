@@ -44,7 +44,7 @@ function CanalizadorUrgente() {
     "name": "Atendem urgências em toda a região de Trás-os-Montes?",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "Sim. Base operacional em Macedo de Cavaleiros, cobertura ~130 km raio cobrindo os distritos de Bragança, Vila Real, parte de Viseu e Guarda. Validação caso a caso mediante chamada prévia — confirmamos a deslocação para a sua localidade antes de sair."
+     "text": "Sim. Trabalhamos em Trás-os-Montes. A disponibilidade é confirmada conforme a localização e a situação operacional. Confirmamos a deslocação para a sua localidade antes de sair."
     }
    },
    {
@@ -316,7 +316,7 @@ function CanalizadorUrgente() {
  Onde atendemos <strong>urgências</strong>
  </h2>
  <p className="text-center text-gray-600 mb-12 text-lg">
- Base operacional em Macedo de Cavaleiros · raio ~130 km · Trás-os-Montes
+ Trás-os-Montes · disponibilidade confirmada por telefone
  </p>
  <div className="grid md:grid-cols-4 gap-6 text-center">
  <div className="bg-white rounded-xl p-6 shadow">
@@ -394,7 +394,7 @@ function CanalizadorUrgente() {
  <div className="bg-gray-50 rounded-xl p-6">
  <h3 className="font-bold text-lg mb-2">Atendem toda a região?</h3>
  <p className="text-gray-700">
- Sim. Base em Macedo de Cavaleiros, cobertura dos distritos de Bragança, Vila Real, parte de Viseu e Guarda (~130 km raio). Validação caso a caso mediante chamada prévia.
+ Sim. Trabalhamos em Trás-os-Montes. A disponibilidade é confirmada conforme a localização e a situação operacional.
  </p>
  </div>
  <div className="bg-gray-50 rounded-xl p-6">

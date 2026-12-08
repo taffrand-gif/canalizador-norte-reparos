@@ -128,7 +128,7 @@ export default function TorreDonaChama() {
                 <span className="text-blue-300">Torre de Dona Chama</span>
               </h1>
               <p className="text-xl mb-4 text-gray-200">
-                a menos de 20 minutos da nossa base em Macedo de Cavaleiros.
+                no concelho de Mirandela, em Trás-os-Montes.
                 Urgências 24h, desentupimentos e fugas de água. Deslocação 30€.
               </p>
               <p className="text-base mb-8 text-gray-300">
@@ -226,8 +226,7 @@ export default function TorreDonaChama() {
                   e fossas sépticas que requerem manutenção periódica nos invernos frios do interior.
                 </p>
                 <p className="text-gray-600">
-                  A nossa base em Macedo de Cavaleiros fica a menos de 20km — a zona mais próxima
-                  de todo o nosso território de serviço. Deslocação 30€.
+                  Torre de Dona Chama faz parte da nossa área de trabalho em Trás-os-Montes. Deslocação 30€.
                 </p>
               </div>
               <div className="bg-white rounded-2xl p-8 shadow-xl border border-blue-100">

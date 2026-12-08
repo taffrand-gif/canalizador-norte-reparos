@@ -54,7 +54,7 @@ const ZONES = [
 
 const zonesSection = (intro) => section('Que zonas cobre?', `
   <p>${intro}</p>
-  <p>A área de trabalho é Trás-os-Montes. A referência de cobertura é um máximo de 130 km por estrada em Portugal. A disponibilidade é confirmada conforme a localização e a situação operacional.</p>
+  <p>A área de trabalho é Trás-os-Montes. A disponibilidade é confirmada conforme a localização e a situação operacional.</p>
   <p>Localidades de referência para pedidos:</p>
   ${ul(ZONES)}
   <p>A lista é de referência e não constitui uma promessa de cobertura imediata. Indique sempre a freguesia e o código postal.</p>
@@ -127,7 +127,7 @@ const pages = [
     faqs: [
       { q: 'Quanto custa uma intervenção?', a: 'Em dias úteis, entre as 09:00 e as 18:00, a mão de obra é de 70 €/hora e a deslocação de 30 €. À noite, aos fins de semana e feriados, a mão de obra é de 100 €/hora e a deslocação de 50 €. Os valores são TTC, com IVA incluído. A hora começada é devida.' },
       { q: 'Como peço um orçamento?', a: 'Ligue para 928 484 451 ou envie uma mensagem por WhatsApp. Indique a localidade, o tipo de trabalho e envie fotografias, medidas ou plantas quando existirem. O orçamento é confirmado por escrito antes da intervenção.' },
-      { q: 'Que zonas cobre?', a: 'A área de trabalho é Trás-os-Montes. A referência de cobertura é um máximo de 130 km por estrada em Portugal. A disponibilidade é confirmada conforme a localização e a situação operacional.' },
+      { q: 'Que zonas cobre?', a: 'A área de trabalho é Trás-os-Montes. A disponibilidade é confirmada conforme a localização e a situação operacional.' },
       { q: 'Fazem intervenções em esquentadores a gás?', a: 'Sim. A nossa equipa realiza intervenções em esquentadores elétricos e a gás, com a habilitação necessária. A avaliação prévia do local e da evacuação de gases faz parte do processo.' },
       { q: 'Os valores incluem IVA?', a: 'Sim. Todos os valores indicados são TTC, com IVA incluído. O orçamento por escrito apresenta o âmbito e os valores aplicáveis antes de qualquer intervenção.' }
     ],
@@ -433,14 +433,14 @@ const pages = [
     file: 'zona-intervencao.html',
     path: '/zona-intervencao',
     title: 'Zona de intervenção em Trás-os-Montes | Norte Reparos',
-    description: 'Zona de intervenção da Norte Reparos: base em Macedo de Cavaleiros, máximo de 130 km por estrada em Portugal. Disponibilidade confirmada conforme a localização.',
+    description: 'Zona de intervenção da Norte Reparos: Trás-os-Montes. Disponibilidade confirmada conforme a localização e a situação operacional.',
     h1: 'Zona de intervenção em Trás-os-Montes',
-    answer: 'A Norte Reparos trabalha em Trás-os-Montes e cobre pedidos de canalização num máximo de 130 km por estrada em Portugal. A disponibilidade de cada localidade é confirmada conforme a localização e a situação operacional. Indique a freguesia e o código postal quando pedir um orçamento.',
+    answer: 'A Norte Reparos trabalha em Trás-os-Montes. A disponibilidade de cada localidade é confirmada conforme a localização e a situação operacional. Indique a freguesia e o código postal quando pedir um orçamento.',
     serviceName: 'Canalização em Trás-os-Montes',
     serviceType: 'Canalização',
     sections: [
       section('Como é definida a zona?', `
-        <p>A área de trabalho é Trás-os-Montes. A referência de cobertura é um máximo de 130 km por estrada em Portugal, medida a partir dessa base. Não usamos distâncias em linha reta nem prometemos cobertura fora deste limite.</p>
+        <p>A área de trabalho é Trás-os-Montes. Não prometemos uma intervenção sem confirmar primeiro a localização.</p>
         <p>As localidades entre 125 km e 135 km são verificadas manualmente antes de confirmar a disponibilidade. Viseu e Tavira ficam fora da zona. Não assumimos pedidos fora de Portugal.</p>
         <p>A zona é uma referência operacional, não uma promessa de cobertura imediata. A confirmação depende da localização, do tipo de trabalho e da situação operacional.</p>
         <p>Quando a localidade está próxima do limite, pedimos o código postal e confirmamos a estrada utilizada. Não prometemos uma hora de chegada antes de validar a localização e a situação operacional.</p>
@@ -463,15 +463,15 @@ const pages = [
       priceSection('Quanto custa a deslocação?'),
       section('A zona é uma promessa de cobertura?', `
         <p>Não. A lista de localidades é uma referência de trabalho, não um contrato de cobertura imediata. A disponibilidade é confirmada conforme a localização e a situação operacional.</p>
-        <p>Quando a localidade está próxima do limite de 130 km, a confirmação é feita com mais cuidado. Se não for possível garantir a deslocação, dizemo-lo antes de marcar a intervenção.</p>
+        <p>Quando a localidade fica mais afastada, a confirmação é feita com mais cuidado. Se não for possível garantir a deslocação, dizemo-lo antes de marcar a intervenção.</p>
       `)
     ],
     faqs: [
-      { q: 'Qual é a base de trabalho?', a: 'A área de trabalho é Trás-os-Montes. A referência de cobertura é um máximo de 130 km por estrada em Portugal. A disponibilidade é confirmada conforme a localização e a situação operacional.' },
-      { q: 'Cobrem Viseu ou Tavira?', a: 'Não. Viseu e Tavira ficam fora da zona de referência. A disponibilidade é confirmada apenas dentro do limite de 130 km por estrada em Trás-os-Montes.' },
+      { q: 'Qual é a área de trabalho?', a: 'A área de trabalho é Trás-os-Montes. A disponibilidade é confirmada conforme a localização e a situação operacional.' },
+      { q: 'Cobrem Viseu ou Tavira?', a: 'Não. Viseu e Tavira ficam fora da área de trabalho, que é Trás-os-Montes. A disponibilidade é confirmada conforme a localização e a situação operacional.' },
       { q: 'Como sei se a minha localidade está coberta?', a: 'Indique a freguesia e o código postal por telefone ou WhatsApp. Confirmamos a localização e a disponibilidade antes de marcar qualquer intervenção.' },
       { q: 'A deslocação tem um preço fixo?', a: 'Em dias úteis, entre as 09:00 e as 18:00, a deslocação é de 30 €. À noite, aos fins de semana e feriados, é de 50 €. Os valores são TTC, com IVA incluído. Não há preço ao quilómetro.' },
-      { q: 'Fazem intervenções fora de Portugal?', a: 'Não assumimos pedidos fora de Portugal. A cobertura é definida em Portugal, num máximo de 130 km por estrada em Trás-os-Montes.' }
+      { q: 'Fazem intervenções fora de Portugal?', a: 'Não assumimos pedidos fora de Portugal. A área de trabalho é Trás-os-Montes.' }
     ],
     related: [
       ['/contactos', 'Contactos e pedido de orçamento'],
@@ -528,13 +528,13 @@ const pages = [
         <p>Estes compromissos são a base da relação de trabalho. Não anunciamos prazos de chegada antes de confirmar a situação operacional.</p>
       `),
       section('Onde estamos?', `
-        <p>A área de trabalho é Trás-os-Montes, no norte de Portugal. A cobertura de referência é um máximo de 130 km por estrada em Portugal.</p>
+        <p>A área de trabalho é Trás-os-Montes, no norte de Portugal.</p>
         <p>Os pedidos são organizados por telefone e WhatsApp. Indique a freguesia e o código postal para confirmarmos a localização.</p>
         <p>Não temos uma morada de atendimento ao público publicada neste site. A base de trabalho é o ponto de partida das deslocações.</p>
       `)
     ],
     faqs: [
-      { q: 'Onde fica a Norte Reparos?', a: 'A área de trabalho é Trás-os-Montes, no norte de Portugal. A cobertura de referência é um máximo de 130 km por estrada em Portugal. A disponibilidade é confirmada conforme a localização e a situação operacional.' },
+      { q: 'Onde fica a Norte Reparos?', a: 'A área de trabalho é Trás-os-Montes, no norte de Portugal. A disponibilidade é confirmada conforme a localização e a situação operacional.' },
       { q: 'Que serviços prestam?', a: 'Instalação de esquentadores, instalação e substituição de caldeiras, remodelação de casas de banho, instalação sanitária e manutenção de canalização. O âmbito de cada trabalho é confirmado por escrito.' },
       { q: 'Trabalham com eletricidade?', a: 'A nossa intervenção concentra-se na canalização e nos esgotos. A parte elétrica deve ser executada por um profissional habilitado para essa especialidade.' },
       { q: 'Têm seguro?', a: 'Sim. Temos seguro de responsabilidade civil profissional até 50.000 €. O detalhe do âmbito do seguro não é apresentado como cobertura automática de todas as situações.' },
@@ -581,7 +581,7 @@ const pages = [
       { q: 'Quanto tempo demora a chegar?', a: 'Não é anunciado um prazo de chegada. A janela de chegada é confirmada por telefone e depende da situação operacional.' },
       { q: 'Trabalham ao fim de semana?', a: 'A tabela inclui o período de noite, fins de semana e feriados. A disponibilidade real é confirmada por telefone, conforme a localização e a situação operacional.' },
       { q: 'Fazem intervenções em esquentadores a gás?', a: 'Sim. A nossa equipa realiza intervenções em esquentadores elétricos e a gás, com a habilitação necessária. A avaliação prévia do local e da evacuação de gases faz parte do processo.' },
-      { q: 'Que zonas cobrem?', a: 'A área de trabalho é Trás-os-Montes. A referência de cobertura é um máximo de 130 km por estrada em Portugal. A disponibilidade é confirmada conforme a localização e a situação operacional.' },
+      { q: 'Que zonas cobrem?', a: 'A área de trabalho é Trás-os-Montes. A disponibilidade é confirmada conforme a localização e a situação operacional.' },
       { q: 'Os equipamentos têm garantia?', a: 'Nos equipamentos, aplica-se a garantia do fabricante. O orçamento identifica o equipamento e o âmbito da intervenção. Não anunciamos uma garantia comercial própria.' },
       { q: 'Como peço um orçamento?', a: 'Ligue para 928 484 451 ou envie WhatsApp. Indique a localidade, o tipo de trabalho e envie fotografias ou medidas quando existirem. O orçamento é confirmado por escrito antes da intervenção.' }
     ],
@@ -633,15 +633,15 @@ const pages = [
       zonesSection('A área de trabalho é Trás-os-Montes. Recebemos pedidos de Trás-os-Montes dentro da cobertura definida.'),
       section('Onde fica a base de trabalho?', `
         <p>A área de trabalho é Trás-os-Montes, no norte de Portugal. Os pedidos são organizados por telefone e WhatsApp, com confirmação da localização antes da deslocação.</p>
-        <p>Não publicamos uma morada de atendimento ao público. A cobertura de referência é um máximo de 130 km por estrada em Portugal.</p>
+        <p>Não publicamos uma morada de atendimento ao público. A área de trabalho é Trás-os-Montes.</p>
       `)
     ],
     faqs: [
       { q: 'Qual é o número de telefone?', a: 'O número é 928 484 451. O mesmo número está disponível por WhatsApp. Indique a localidade e o tipo de trabalho para prepararmos o pedido.' },
       { q: 'Posso pedir orçamento por WhatsApp?', a: 'Sim. Envie a localidade, a descrição do trabalho e fotografias ou medidas quando existirem. Confirmamos o âmbito e apresentamos o orçamento por escrito.' },
       { q: 'Quanto custa a deslocação?', a: 'Em dias úteis, entre as 09:00 e as 18:00, a deslocação é de 30 €. À noite, aos fins de semana e feriados, é de 50 €. Os valores são TTC, com IVA incluído.' },
-      { q: 'Qual é a zona de intervenção?', a: 'A base é Macedo de Cavaleiros. A referência é um máximo de 130 km por estrada em Portugal. A disponibilidade é confirmada conforme a localização e a situação operacional.' },
-      { q: 'Atendem fora de Portugal?', a: 'Não assumimos pedidos fora de Portugal. A cobertura é definida em Portugal, num máximo de 130 km por estrada em Trás-os-Montes.' }
+      { q: 'Qual é a zona de intervenção?', a: 'A área de trabalho é Trás-os-Montes. A disponibilidade é confirmada conforme a localização e a situação operacional.' },
+      { q: 'Atendem fora de Portugal?', a: 'Não assumimos pedidos fora de Portugal. A área de trabalho é Trás-os-Montes.' }
     ],
     related: [
       ['/zona-intervencao', 'Zona de intervenção'],
@@ -684,7 +684,7 @@ const pages = [
         <p>Se o trabalho exigir uma alteração ao âmbito, explicamos a razão e o impacto antes de avançar. Não acrescentamos valores que não estejam explicados.</p>
         <p>A hora começada é devida. A deslocação é devida quando é realizada. Estas condições são explicadas antes da intervenção.</p>
       `),
-      zonesSection('A tabela aplica-se dentro da cobertura definida, em Trás-os-Montes e um máximo de 130 km por estrada em Portugal.'),
+      zonesSection('A tabela aplica-se em toda a área de trabalho, em Trás-os-Montes.'),
       section('O que pode alterar o valor final?', `
         <p>O valor final pode variar com o âmbito, o estado da instalação e os materiais ou equipamentos necessários. Essas variáveis são identificadas no orçamento.</p>
         ${ul([
@@ -747,8 +747,7 @@ function jsonLd(page) {
         priceRange: '70–100 €/hora; deslocação 30–50 €; TTC',
         address: {
           '@type': 'PostalAddress',
-          addressLocality: 'Macedo de Cavaleiros',
-          addressRegion: 'Bragança',
+          addressRegion: 'Trás-os-Montes',
           addressCountry: 'PT'
         },
         areaServed: [
@@ -867,7 +866,6 @@ function render(page, tracking) {
         <div>
           <strong>Norte Reparos</strong>
           <p>Canalização de instalação, remodelação e manutenção em Trás-os-Montes.</p>
-          <p>Base de trabalho: Macedo de Cavaleiros.</p>
           <p>Valores TTC, IVA incluído.</p>
         </div>
         <div>

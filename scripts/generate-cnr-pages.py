@@ -151,7 +151,7 @@ PILLARS = [
             ("Quanto custa a deteção de fugas?", "A deslocação é de 30 € em dias úteis (9h–18h) e 50 € à noite, fins de semana e feriados. A mão de obra é de 70 €/h ou 100 €/h, TTC. O orçamento é escrito antes da intervenção."),
             ("É preciso quebrar paredes?", "Por defeito, não. Começamos pelos métodos não destrutivos. Se for necessário um acesso de inspeção, explicamos porquê e pedimos autorização antes de abrir."),
             ("Fazem relatório para a seguradora?", "Sim. Documentamos a ocorrência, a localização, a causa provável e as recomendações. Não garantimos a aceitação pela seguradora; isso depende da apólice e da análise da companhia."),
-            ("Cobrem toda a zona de Trás-os-Montes?", "Trabalhamos até 130 km por estrada em Trás-os-Montes. A disponibilidade é confirmada conforme a localização e a situação operacional."),
+            ("Cobrem toda a zona de Trás-os-Montes?", "Trabalhamos em Trás-os-Montes. A disponibilidade é confirmada conforme a localização e a situação operacional."),
         ],
     },
     {
@@ -170,7 +170,7 @@ PILLARS = [
             ("Quanto custa o relatório?", "O valor depende da deslocação e do trabalho de diagnóstico. A deslocação é de 30 € em dias úteis (9h–18h) e 50 € à noite, fins de semana e feriados. A mão de obra é de 70 €/h ou 100 €/h, TTC, com orçamento escrito."),
             ("O relatório serve para qualquer seguradora?", "É um documento técnico independente. Cada seguradora tem os seus requisitos; pode ser necessário juntar orçamentos, fotografias adicionais ou a participação do sinistro."),
             ("Podem reparar depois do relatório?", "Sim. Se a reparação for aceite, o orçamento é escrito antes da intervenção. O relatório e a reparação são serviços distintos."),
-            ("Fazem relatórios em toda a zona?", "Trabalhamos até 130 km por estrada em Trás-os-Montes. A disponibilidade é confirmada conforme a localização e a situação operacional."),
+            ("Fazem relatórios em toda a zona?", "Trabalhamos em Trás-os-Montes. A disponibilidade é confirmada conforme a localização e a situação operacional."),
         ],
     },
     {
@@ -188,7 +188,7 @@ PILLARS = [
         "faqs": [
             ("Quanto custa o desentupimento?", "A deslocação é de 30 € em dias úteis (9h–18h) e 50 € à noite, fins de semana e feriados. A mão de obra é de 70 €/h ou 100 €/h, TTC. O orçamento é escrito antes da intervenção."),
             ("Usam produtos químicos?", "Não como método principal. Preferimos meios mecânicos e alta pressão, conforme o diagnóstico, para reduzir riscos para a tubagem e para o ambiente."),
-            ("Cobrem a minha zona?", "Trabalhamos até 130 km por estrada em Trás-os-Montes. A disponibilidade é confirmada conforme a localização e a situação operacional."),
+            ("Cobrem a minha zona?", "Trabalhamos em Trás-os-Montes. A disponibilidade é confirmada conforme a localização e a situação operacional."),
         ],
     },
     {
@@ -207,7 +207,7 @@ PILLARS = [
             ("Quanto custa substituir um esquentador?", "O valor depende do aparelho, da potência, das ligações e das condições do local. A deslocação é de 30 € em dias úteis (9h–18h) e 50 € à noite, fins de semana e feriados. A mão de obra é de 70 €/h ou 100 €/h, TTC, com orçamento escrito."),
             ("Trabalham com esquentadores a gás?", "Sim, com as verificações de ventilação e segurança exigidas. A instalação é feita conforme as condições do local e a legislação aplicável."),
             ("Podem instalar termoacumulador elétrico?", "Sim, depois de verificar a potência disponível, a proteção elétrica e o espaço de instalação."),
-            ("Cobrem a minha zona?", "Trabalhamos até 130 km por estrada em Trás-os-Montes. A disponibilidade é confirmada conforme a localização e a situação operacional."),
+            ("Cobrem a minha zona?", "Trabalhamos em Trás-os-Montes. A disponibilidade é confirmada conforme a localização e a situação operacional."),
         ],
     },
     {
@@ -225,7 +225,7 @@ PILLARS = [
         "faqs": [
             ("A Norte Reparos é uma seguradora?", "Não. Somos um prestador de serviços de canalização. A cobertura é decidida pela seguradora e pela rede de assistência."),
             ("Posso pedir assistência diretamente?", "Pode contactar-nos para um serviço particular. Para acionar o seguro, o pedido deve ser aberto na seguradora ou na rede."),
-            ("Que zona cobrem?", "Trabalhamos até 130 km por estrada em Trás-os-Montes. A disponibilidade é confirmada conforme a localização e a situação operacional."),
+            ("Que zona cobrem?", "Trabalhamos em Trás-os-Montes. A disponibilidade é confirmada conforme a localização e a situação operacional."),
             ("Emitem fatura?", "Sim. A fatura é emitida com NIF e os valores são os acordados no orçamento ou no âmbito da rede."),
         ],
     },
@@ -497,13 +497,13 @@ def cta_block(name: str) -> str:
 
 
 def concelho_answer(c) -> str:
-    return (f"A Norte Reparos presta serviço de canalizador em {c['name']}, a {str(c['route_km']).replace('.', ',')} km por estrada em Trás-os-Montes. "
+    return (f"A Norte Reparos presta serviço de canalizador em {c['name']}, em Trás-os-Montes. "
             f"A deslocação é de {TRAVEL_DAY} em dias úteis (9h–18h) e {TRAVEL_NIGHT} à noite, fins de semana e feriados. "
             f"A mão de obra é de {PRICE_DAY} ou {PRICE_NIGHT}, TTC, com orçamento por escrito antes de qualquer intervenção. {AVAILABILITY}")
 
 
 def freguesia_answer(f) -> str:
-    return (f"A Norte Reparos presta serviço de canalizador em {f['name']}, no concelho de {f['concelho_name']}, a {str(f['route_km']).replace('.', ',')} km por estrada em Trás-os-Montes. "
+    return (f"A Norte Reparos presta serviço de canalizador em {f['name']}, no concelho de {f['concelho_name']}, em Trás-os-Montes. "
             f"A deslocação é de {TRAVEL_DAY} em dias úteis (9h–18h) e {TRAVEL_NIGHT} à noite, fins de semana e feriados. "
             f"A mão de obra é de {PRICE_DAY} ou {PRICE_NIGHT}, TTC, com orçamento por escrito. {AVAILABILITY}")
 
@@ -632,7 +632,6 @@ def concelho_page(c, official, localities, existing_slugs) -> str:
 {loc_html}
 {faq_block(faqs)}
 {cta_block(c['name'])}
-<p class="src">Distância de referência: {str(c['route_km']).replace('.', ',')} km por estrada em Trás-os-Montes (chef-lieu do concelho, OSRM). Preços: 20-BUSINESS-FACTS.json. Freguesias: geoapi.pt/CAOP, 2026-12-01.</p>
 {footer()}"""
     jsonld = [
         jsonld_plumber(c["name"], c["name"], True),
@@ -666,7 +665,7 @@ def freguesia_page(f, c, official, existing_slugs) -> str:
 <div class="card"><h2>Outras freguesias de {esc(f['concelho_name'])}</h2><p>Servimos todo o concelho. Algumas freguesias próximas:</p><ul class="links">{sib_rows}</ul><p style="margin-top:.6rem"><a href="/canalizador-{f['concelho_slug']}">Ver a página do concelho de {esc(f['concelho_name'])}</a></p></div>
 {faq_block(faqs)}
 {cta_block(f['name'])}
-<p class="src">Concelho: {esc(f['concelho_name'])} · {str(f['route_km']).replace('.', ',')} km por estrada em Trás-os-Montes (chef-lieu do concelho). Preços: 20-BUSINESS-FACTS.json. Freguesias: geoapi.pt/CAOP, 2026-12-01.</p>
+<p class="src">Concelho: {esc(f['concelho_name'])}.</p>
 {footer()}"""
     jsonld = [
         jsonld_plumber(f["name"], f["concelho_name"], False),

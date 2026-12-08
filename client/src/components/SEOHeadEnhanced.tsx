@@ -154,8 +154,7 @@ export default function SEOHeadEnhanced({
  "description": seoConfig.description,
  "address": {
  "@type": "PostalAddress",
- "addressLocality": "Trás-os-Montes",
- "addressRegion": "Bragança",
+ "addressRegion": "Trás-os-Montes",
  "addressCountry": "PT"
  },
  "telephone": config.phone,

@@ -90,7 +90,7 @@ export default function StructuredData() {
  "knowsLanguage": ["pt-PT"],
  "currenciesAccepted": "EUR",
  "paymentAccepted": ["Cash", "Credit Card", "Bank Transfer", "MB WAY"],
- "hasMap": `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(businessInfo.baseAddress.addressLocality + ', Portugal')}`,
+ "hasMap": `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(businessInfo.baseAddress.addressRegion + ', Portugal')}`,
  "serviceArea": {
  "@type": "GeoCircle",
  "geoRadius": "130000"
@@ -320,7 +320,7 @@ export default function StructuredData() {
  "name": "Qual é a zona de cobertura?",
  "acceptedAnswer": {
  "@type": "Answer",
- "text": "Trabalhamos até 130 km por estrada em Trás-os-Montes, incluindo Bragança, Mirandela, Miranda do Douro, Vinhais, Chaves, Vila Real, Mogadouro, Torre de Moncorvo, Freixo de Espada à Cinta, Valpaços e Alfândega da Fé. A disponibilidade é confirmada conforme a localização e a situação operacional."
+ "text": "Trabalhamos em Trás-os-Montes, incluindo Bragança, Mirandela, Miranda do Douro, Vinhais, Chaves, Vila Real, Mogadouro, Torre de Moncorvo, Freixo de Espada à Cinta, Valpaços e Alfândega da Fé. A disponibilidade é confirmada conforme a localização e a situação operacional."
  }
  },
  {

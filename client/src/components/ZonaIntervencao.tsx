@@ -27,14 +27,13 @@ export default function ZonaIntervencao() {
  <div className="text-center mb-16">
  <div className="inline-flex items-center gap-2 bg-blue-100 text-blue-800 font-bold px-6 py-3 rounded-full mb-6">
  <MapPin className="w-5 h-5" />
- <span>Até 130 km por estrada</span>
+ <span>Trás-os-Montes</span>
  </div>
  <h2 className="text-4xl md:text-5xl font-black mb-4">
  Zona de Intervenção
  </h2>
  <p className="text-lg text-gray-600 max-w-3xl mx-auto">
- Prestamos serviços de canalização em Trás-os-Montes, até 130 km por estrada
- em Trás-os-Montes. A disponibilidade é confirmada conforme a
+ Prestamos serviços de canalização em Trás-os-Montes. A disponibilidade é confirmada conforme a
  localização e a situação operacional.
  </p>
  </div>

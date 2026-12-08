@@ -144,9 +144,6 @@ export default function CityServicePage() {
  </span>
  ))}
  </div>
- <p className="text-xs text-gray-500 mt-4">
- Deslocação em Trás-os-Montes (base operacional): <strong>{localContext.distanceFromBase}</strong>.
- </p>
  </div>
  </div>
  </section>

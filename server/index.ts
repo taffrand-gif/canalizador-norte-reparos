@@ -76,7 +76,7 @@ async function startServer() {
  },
  "/areas-atuacao": {
  title: "Áreas de Atuação | Norte Reparos - Canalizador Trás-os-Montes",
- description: "Zonas de intervenção do canalizador Norte Reparos. Raio 130km em Trás-os-Montes, cobrindo Bragança, Vila Real, Viseu, Guarda.",
+ description: "Zonas de intervenção do canalizador Norte Reparos. Trás-os-Montes: Bragança, Vila Real e concelhos limítrofes.",
  canonical: "https://canalizador-norte-reparos.pt/areas-atuacao"
  },
  "/transparencia-precos": {

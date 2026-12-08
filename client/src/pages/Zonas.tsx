@@ -66,7 +66,7 @@ export default function Zonas() {
  }
  metaDescription.setAttribute(
  'content',
- 'Canalizador profissional em 34 cidades de Trás-os-Montes. Raio de 130 km desde a nossa base. Orçamento por escrito em 48h. Bragança, Vila Real, Chaves, Mirandela e toda a região.'
+ 'Canalizador profissional em 34 cidades de Trás-os-Montes. Orçamento por escrito em 48h. Bragança, Vila Real, Chaves, Mirandela e toda a região.'
  );
  let canonical = document.querySelector('link[rel="canonical"]');
  if (!canonical) {
@@ -108,7 +108,7 @@ export default function Zonas() {
  ],
  serviceType: 'Canalizador',
  description:
- 'Serviços de canalização profissional em 34 cidades de Trás-os-Montes, num raio de 130km desde a nossa base.'});
+ 'Serviços de canalização profissional em 34 cidades de Trás-os-Montes.'});
  document.head.appendChild(schemaScript);
  return () => {
  if (schemaScript.parentNode) {
@@ -145,7 +145,7 @@ export default function Zonas() {
  Zona de Intervenção — Canalizador em Trás-os-Montes
  </h1>
  <p className="text-xl text-blue-100 mb-8">
- Servimos 34 cidades num raio de 130km desde a nossa base.
+ Servimos 34 cidades em Trás-os-Montes. A disponibilidade é confirmada conforme a localização e a situação operacional.
  </p>
  <div className="flex flex-wrap justify-center gap-6 text-lg">
  <div className="flex items-center">
@@ -154,7 +154,7 @@ export default function Zonas() {
  </div>
  <div className="flex items-center">
  <MapPin className="w-6 h-6 mr-2" />
- <span>130 km de raio</span>
+ <span>Trás-os-Montes</span>
  </div>
  <div className="flex items-center">
  <Phone className="w-6 h-6 mr-2" />

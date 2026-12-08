@@ -165,8 +165,8 @@ export function generateLocalBusinessSchema(ville?: string) {
  "priceRange": "€€",
  "address": {
  "@type": "PostalAddress",
- "addressLocality": ville || "Trás-os-Montes",
- "addressRegion": "Bragança",
+ ...(ville ? { "addressLocality": ville } : {}),
+ "addressRegion": "Trás-os-Montes",
  "addressCountry": "PT"
  },
  "geo": {
