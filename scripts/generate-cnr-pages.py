@@ -4,7 +4,7 @@
 Source of truth:
 - data/concelhos.json (44 concelhos, CONCELHOS-ZONE-2026-12-01.md)
 - data/freguesias.json (708 official freguesias, geoapi.pt/CAOP 2026-12-01)
-- ~/work/Sites/_governance/20-BUSINESS-FACTS.json (prices, zone, equipment)
+- _governance business facts JSON (prices, zone, equipment)
 - _audit/2026-12-01-cnr-zones/GATES-zones-20261201.md
 
 Run:
@@ -802,7 +802,7 @@ def update_vercel(concelhos, pages, localities):
         src = r.get("source", "")
         dst = r.get("destination", "")
         # A stale 410 must not block a page that is now generated (e.g. Queiriz,
-        # a Fornos de Algodres freguesia that re-entered the 130 km zone).
+        # a Fornos de Algodres freguesia that re-entered the coverage zone).
         if r.get("statusCode") == 410 and src.removesuffix(".html") in expected_paths:
             continue
         if src in gone_paths:
