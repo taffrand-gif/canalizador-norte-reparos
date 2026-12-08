@@ -68,6 +68,13 @@ const stepsSection = (steps, after = '') => section('Como funciona?', `
 
 const faqSection = (faqs) => `<section class="card faq"><h2>Perguntas frequentes</h2>${faqs.map((f) => `<h3>${f.q}</h3>${p(f.a)}`).join('')}</section>`;
 
+// Carte de maillage générée depuis le sitemap (~/agents/maillage/gen_hub.py -> data/hub-maillage.json).
+const HUB = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'hub-maillage.json'), 'utf8'));
+const hubLinks = (links) => `<ul class="links">${links.map((l) => `<li><a href="${esc(l.href)}">${esc(l.text)}</a></li>`).join('')}</ul>`;
+const hubSections = () => [
+  section('Concelhos e serviços por distrito', HUB.districts.map((d) => `<h3>Distrito de ${esc(d.name)}</h3>${d.concelhos.map((c) => `<h4>${esc(c.name)}</h4>${hubLinks(c.links)}`).join('')}`).join('')),
+  ...HUB.groups.map((g) => section(esc(g.title), hubLinks(g.links)))
+];
 const relatedSection = (links) => section('Onde continuar?', `<ul class="links">${links.map(([href, label]) => `<li><a href="${href}">${label}</a></li>`).join('')}</ul>`);
 
 const commonRelated = [
@@ -460,6 +467,7 @@ const pages = [
         ])}
         <p>A confirmação é feita caso a caso. O facto de uma localidade estar na lista não significa que exista uma vaga imediata.</p>
       `),
+      ...hubSections(),
       priceSection('Quanto custa a deslocação?'),
       section('A zona é uma promessa de cobertura?', `
         <p>Não. A lista de localidades é uma referência de trabalho, não um contrato de cobertura imediata. A disponibilidade é confirmada conforme a localização e a situação operacional.</p>
