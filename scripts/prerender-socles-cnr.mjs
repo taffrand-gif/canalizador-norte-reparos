@@ -493,7 +493,7 @@ const pages = [
       section('Quem somos?', `
         <p>Somos uma equipa de canalização dedicada a trabalhos planeados: instalação, remodelação e manutenção. A área de trabalho é Trás-os-Montes e os pedidos são organizados por telefone e WhatsApp.</p>
         <p>O nosso foco são as habitações e os pequenos espaços de Trás-os-Montes. Cada pedido é avaliado antes de ser marcado, para que o âmbito e as condições fiquem claros.</p>
-        <p>Não publicamos uma morada de atendimento ao público. A base de trabalho e a cobertura são confirmadas no contacto.</p>
+        <p>Não publicamos uma morada de atendimento ao público. A cobertura é confirmada no contacto.</p>
       `),
       section('O que fazemos?', `
         <p>O trabalho organiza-se em cinco áreas de canalização. Cada uma tem um processo próprio, mas todas seguem a mesma lógica: avaliar, definir o âmbito e confirmar por escrito.</p>
@@ -530,7 +530,7 @@ const pages = [
       section('Onde estamos?', `
         <p>A área de trabalho é Trás-os-Montes, no norte de Portugal.</p>
         <p>Os pedidos são organizados por telefone e WhatsApp. Indique a freguesia e o código postal para confirmarmos a localização.</p>
-        <p>Não temos uma morada de atendimento ao público publicada neste site. A base de trabalho é o ponto de partida das deslocações.</p>
+        <p>Não temos uma morada de atendimento ao público publicada neste site.</p>
       `)
     ],
     faqs: [
@@ -631,7 +631,7 @@ const pages = [
       `),
       priceSection(),
       zonesSection('A área de trabalho é Trás-os-Montes. Recebemos pedidos de Trás-os-Montes dentro da cobertura definida.'),
-      section('Onde fica a base de trabalho?', `
+      section('Onde trabalhamos?', `
         <p>A área de trabalho é Trás-os-Montes, no norte de Portugal. Os pedidos são organizados por telefone e WhatsApp, com confirmação da localização antes da deslocação.</p>
         <p>Não publicamos uma morada de atendimento ao público. A área de trabalho é Trás-os-Montes.</p>
       `)
