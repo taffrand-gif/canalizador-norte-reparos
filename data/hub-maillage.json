@@ -1,0 +1,717 @@
+{
+ "districts": [
+  {
+   "name": "Bragança",
+   "concelhos": [
+    {
+     "name": "Alfândega da Fé",
+     "slug": "alfandega-da-fe",
+     "links": [
+      {
+       "href": "/concelhos/alfandega-da-fe",
+       "text": "Canalizador no Concelho de Alfândega da Fé"
+      }
+     ]
+    },
+    {
+     "name": "Bragança",
+     "slug": "braganca",
+     "links": [
+      {
+       "href": "/canalizador-braganca",
+       "text": "Canalizador em Bragança"
+      },
+      {
+       "href": "/concelhos/braganca",
+       "text": "Canalizador no Concelho de Bragança"
+      },
+      {
+       "href": "/distritos/braganca",
+       "text": "Canalizador no Distrito de Bragança"
+      },
+      {
+       "href": "/canalizador-distrito-de-braganca",
+       "text": "Canalização planeada no Distrito de Bragança"
+      }
+     ]
+    },
+    {
+     "name": "Carrazeda de Ansiães",
+     "slug": "carrazeda-de-ansiaes",
+     "links": [
+      {
+       "href": "/concelhos/carrazeda-de-ansiaes",
+       "text": "Canalizador no Concelho de Carrazeda de Ansiães"
+      }
+     ]
+    },
+    {
+     "name": "Freixo de Espada à Cinta",
+     "slug": "freixo-de-espada-a-cinta",
+     "links": [
+      {
+       "href": "/concelhos/freixo-de-espada-a-cinta",
+       "text": "Canalizador no Concelho de Freixo de Espada à Cinta"
+      }
+     ]
+    },
+    {
+     "name": "Macedo de Cavaleiros",
+     "slug": "macedo-de-cavaleiros",
+     "links": [
+      {
+       "href": "/canalizador-macedo-de-cavaleiros",
+       "text": "Canalizador em Macedo de Cavaleiros"
+      },
+      {
+       "href": "/concelhos/macedo-de-cavaleiros",
+       "text": "Canalizador no Concelho de Macedo de Cavaleiros"
+      },
+      {
+       "href": "/canalizador-canalizacao-nova-macedo-de-cavaleiros",
+       "text": "Canalização nova em Macedo de Cavaleiros"
+      }
+     ]
+    },
+    {
+     "name": "Miranda do Douro",
+     "slug": "miranda-do-douro",
+     "links": [
+      {
+       "href": "/concelhos/miranda-do-douro",
+       "text": "Canalizador no Concelho de Miranda do Douro"
+      }
+     ]
+    },
+    {
+     "name": "Mirandela",
+     "slug": "mirandela",
+     "links": [
+      {
+       "href": "/canalizador-mirandela",
+       "text": "Canalizador em Mirandela"
+      },
+      {
+       "href": "/concelhos/mirandela",
+       "text": "Canalizador no Concelho de Mirandela"
+      },
+      {
+       "href": "/canalizacao-mirandela",
+       "text": "Canalização planeada em Mirandela"
+      }
+     ]
+    },
+    {
+     "name": "Mogadouro",
+     "slug": "mogadouro",
+     "links": [
+      {
+       "href": "/canalizador-mogadouro",
+       "text": "Canalizador em Mogadouro"
+      },
+      {
+       "href": "/concelhos/mogadouro",
+       "text": "Canalizador no Concelho de Mogadouro"
+      }
+     ]
+    },
+    {
+     "name": "Torre de Moncorvo",
+     "slug": "torre-de-moncorvo",
+     "links": [
+      {
+       "href": "/concelhos/torre-de-moncorvo",
+       "text": "Canalizador no Concelho de Torre de Moncorvo"
+      },
+      {
+       "href": "/canalizador-torre-moncorvo",
+       "text": "Canalizador em Torre de Moncorvo"
+      }
+     ]
+    },
+    {
+     "name": "Vila Flor",
+     "slug": "vila-flor",
+     "links": [
+      {
+       "href": "/canalizador-vila-flor",
+       "text": "Canalizador em Vila Flor"
+      },
+      {
+       "href": "/concelhos/vila-flor",
+       "text": "Canalizador no Concelho de Vila Flor"
+      }
+     ]
+    },
+    {
+     "name": "Vimioso",
+     "slug": "vimioso",
+     "links": [
+      {
+       "href": "/concelhos/vimioso",
+       "text": "Canalizador no Concelho de Vimioso"
+      }
+     ]
+    },
+    {
+     "name": "Vinhais",
+     "slug": "vinhais",
+     "links": [
+      {
+       "href": "/canalizador-vinhais",
+       "text": "Canalizador em Vinhais"
+      },
+      {
+       "href": "/concelhos/vinhais",
+       "text": "Canalizador no Concelho de Vinhais"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Vila Real",
+   "concelhos": [
+    {
+     "name": "Alijó",
+     "slug": "alijo",
+     "links": [
+      {
+       "href": "/concelhos/alijo",
+       "text": "Canalizador no Concelho de Alijó"
+      }
+     ]
+    },
+    {
+     "name": "Boticas",
+     "slug": "boticas",
+     "links": [
+      {
+       "href": "/concelhos/boticas",
+       "text": "Canalizador no Concelho de Boticas"
+      }
+     ]
+    },
+    {
+     "name": "Chaves",
+     "slug": "chaves",
+     "links": [
+      {
+       "href": "/canalizador-chaves",
+       "text": "Canalizador em Chaves"
+      },
+      {
+       "href": "/concelhos/chaves",
+       "text": "Canalizador no Concelho de Chaves"
+      }
+     ]
+    },
+    {
+     "name": "Mesão Frio",
+     "slug": "mesao-frio",
+     "links": [
+      {
+       "href": "/concelhos/mesao-frio",
+       "text": "Canalizador no Concelho de Mesão Frio"
+      }
+     ]
+    },
+    {
+     "name": "Mondim de Basto",
+     "slug": "mondim-de-basto",
+     "links": [
+      {
+       "href": "/concelhos/mondim-de-basto",
+       "text": "Canalizador no Concelho de Mondim de Basto"
+      }
+     ]
+    },
+    {
+     "name": "Montalegre",
+     "slug": "montalegre",
+     "links": [
+      {
+       "href": "/concelhos/montalegre",
+       "text": "Canalizador no Concelho de Montalegre"
+      }
+     ]
+    },
+    {
+     "name": "Murça",
+     "slug": "murca",
+     "links": [
+      {
+       "href": "/concelhos/murca",
+       "text": "Canalizador no Concelho de Murça"
+      }
+     ]
+    },
+    {
+     "name": "Peso da Régua",
+     "slug": "peso-da-regua",
+     "links": [
+      {
+       "href": "/concelhos/peso-da-regua",
+       "text": "Canalizador no Concelho de Peso da Régua"
+      }
+     ]
+    },
+    {
+     "name": "Ribeira de Pena",
+     "slug": "ribeira-de-pena",
+     "links": [
+      {
+       "href": "/concelhos/ribeira-de-pena",
+       "text": "Canalizador no Concelho de Ribeira de Pena"
+      }
+     ]
+    },
+    {
+     "name": "Sabrosa",
+     "slug": "sabrosa",
+     "links": [
+      {
+       "href": "/concelhos/sabrosa",
+       "text": "Canalizador no Concelho de Sabrosa"
+      }
+     ]
+    },
+    {
+     "name": "Santa Marta de Penaguião",
+     "slug": "santa-marta-de-penaguiao",
+     "links": [
+      {
+       "href": "/concelhos/santa-marta-de-penaguiao",
+       "text": "Canalizador no Concelho de Santa Marta de Penaguião"
+      }
+     ]
+    },
+    {
+     "name": "Valpaços",
+     "slug": "valpacos",
+     "links": [
+      {
+       "href": "/concelhos/valpacos",
+       "text": "Canalizador no Concelho de Valpaços"
+      }
+     ]
+    },
+    {
+     "name": "Vila Pouca de Aguiar",
+     "slug": "vila-pouca-de-aguiar",
+     "links": [
+      {
+       "href": "/concelhos/vila-pouca-de-aguiar",
+       "text": "Canalizador no Concelho de Vila Pouca de Aguiar"
+      }
+     ]
+    },
+    {
+     "name": "Vila Real",
+     "slug": "vila-real",
+     "links": [
+      {
+       "href": "/canalizador-vila-real",
+       "text": "Canalizador em Vila Real"
+      },
+      {
+       "href": "/concelhos/vila-real",
+       "text": "Canalizador no Concelho de Vila Real"
+      },
+      {
+       "href": "/distritos/vila-real",
+       "text": "Canalizador no Distrito de Vila Real"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Viseu",
+   "concelhos": [
+    {
+     "name": "Lamego",
+     "slug": "lamego",
+     "links": [
+      {
+       "href": "/canalizador-lamego",
+       "text": "Canalizador em Lamego"
+      },
+      {
+       "href": "/concelhos/lamego",
+       "text": "Canalizador no Concelho de Lamego"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "title": "Urgências e avarias",
+   "links": [
+    {
+     "href": "/arranjo-esquentadores",
+     "text": "Arranjo de Esquentadores e Caldeiras"
+    },
+    {
+     "href": "/arranjo-fugas-agua",
+     "text": "Arranjo de Fugas de Água em Trás-os-Montes"
+    },
+    {
+     "href": "/autoclismo-perder-agua",
+     "text": "Autoclismo a Perder Água: Como Resolver"
+    },
+    {
+     "href": "/aumento-pressao-agua-casa",
+     "text": "Baixa Pressão de Água em Casa: Causas e Soluções"
+    },
+    {
+     "href": "/urgencias/canalizacao-entupida-resolver",
+     "text": "Canalização Entupida? Resolvemos Disponível"
+    },
+    {
+     "href": "/cano-rebentado-o-que-fazer",
+     "text": "Cano Rebentado: O Que Fazer Imediatamente"
+    },
+    {
+     "href": "/cano-rebentado",
+     "text": "Cano Rebentado? Paramos a Inundação AGORA"
+    },
+    {
+     "href": "/cheiro-mau-canalizacao",
+     "text": "Cheiro Mau Insuportável? Eliminamos a Origem"
+    },
+    {
+     "href": "/cheiro-esgoto-em-casa",
+     "text": "Cheiro a Esgoto em Casa: Causas e Soluções"
+    },
+    {
+     "href": "/blog/chuveiro-pressao-fraca-solucoes",
+     "text": "Chuveiro Pressão Fraca Solucoes"
+    },
+    {
+     "href": "/tuto/como-reparar-fuga-agua",
+     "text": "Como Arranjar uma Fuga de Água"
+    },
+    {
+     "href": "/como-aumentar-pressao-agua",
+     "text": "Como Aumentar Pressão de Água"
+    },
+    {
+     "href": "/blog/como-detectar-fuga-contador",
+     "text": "Como Detectar Fuga Contador"
+    },
+    {
+     "href": "/tuto/como-verificar-pressao-agua",
+     "text": "Como Verificar Pressão Água"
+    },
+    {
+     "href": "/conta-agua-subiu-muito",
+     "text": "Conta de Água Subiu Muito? Pode Ser Fuga Oculta"
+    },
+    {
+     "href": "/detecao-fugas-agua",
+     "text": "Deteção de fugas de água em Trás-os-Montes"
+    },
+    {
+     "href": "/deteccao-fugas",
+     "text": "Deteção de fugas de água não destrutiva"
+    },
+    {
+     "href": "/emergencia-canalizacao",
+     "text": "Emergência Canalização: O Que Fazer"
+    },
+    {
+     "href": "/urgencias/esquentador-avariado-reparar",
+     "text": "Esquentador Avariado? Confirme a intervenção por telefone"
+    },
+    {
+     "href": "/fuga-agua-entre-vizinhos",
+     "text": "Fuga de Água Entre Vizinhos: Quem é Responsável?"
+    },
+    {
+     "href": "/urgencias/fuga-agua-oculta-detetar",
+     "text": "Fuga de Água Oculta? Confirme a intervenção por telefone"
+    },
+    {
+     "href": "/fuga-agua-urgente",
+     "text": "Fuga de Água? Paramos a Fuga Agora"
+    },
+    {
+     "href": "/detecao-fugas-sem-obras",
+     "text": "Fuga encastrada: pesquisa antes de abrir paredes ou pavimentos"
+    },
+    {
+     "href": "/urgencias/picheleiro-braganca-urgente",
+     "text": "Picheleiro Bragança? Confirme a intervenção por telefone"
+    },
+    {
+     "href": "/blog/pressao-agua-baixa-causas",
+     "text": "Pressão de Água Baixa: 7 Causas e Soluções"
+    },
+    {
+     "href": "/blog/sanita-entupida-solucao-urgente",
+     "text": "Sanita Entupida: Solução Urgente Passo a Passo"
+    },
+    {
+     "href": "/esquentador-avariado",
+     "text": "Sem Água Quente? Chame-nos Agora"
+    },
+    {
+     "href": "/urgencias/torneira-pinga-reparar",
+     "text": "Torneira a Pingar? Confirme a intervenção por telefone"
+    },
+    {
+     "href": "/urgencias/wc-entupido-desentupir",
+     "text": "WC Entupido? Confirme a intervenção por telefone"
+    }
+   ]
+  },
+  {
+   "title": "Guias práticos",
+   "links": [
+    {
+     "href": "/calculadora-de-preco",
+     "text": "Calculadora de Preço — Canalizador"
+    },
+    {
+     "href": "/tuto/como-reparar-autoclismo",
+     "text": "Como Arranjar um Autoclismo"
+    },
+    {
+     "href": "/tuto/como-desentupir-ralo-duche",
+     "text": "Como Desentupir Ralo Duche"
+    },
+    {
+     "href": "/tuto/como-desentupir-sanita",
+     "text": "Como Desentupir a Sanita"
+    },
+    {
+     "href": "/tuto/como-desentupir-lava-loica",
+     "text": "Como Desentupir o Lava-Loiça"
+    },
+    {
+     "href": "/tuto/como-evitar-canos-congelados",
+     "text": "Como Evitar Canos Congelados"
+    },
+    {
+     "href": "/tuto/como-manter-esquentador",
+     "text": "Como Fazer Manutenção do Esquentador"
+    },
+    {
+     "href": "/tuto/como-instalar-maquina-lavar",
+     "text": "Como Instalar Maquina Lavar"
+    },
+    {
+     "href": "/tuto/como-instalar-filtro-agua",
+     "text": "Como Instalar um Filtro de Água"
+    },
+    {
+     "href": "/tuto/como-purgar-radiadores",
+     "text": "Como Purgar os Radiadores"
+    },
+    {
+     "href": "/tuto/como-trocar-sifao",
+     "text": "Como Trocar Sifao"
+    },
+    {
+     "href": "/tuto/como-trocar-chuveiro",
+     "text": "Como Trocar o Chuveiro"
+    },
+    {
+     "href": "/tuto/como-trocar-torneira",
+     "text": "Como Trocar uma Torneira"
+    },
+    {
+     "href": "/comparacao",
+     "text": "Comparação Honesta: Norte Reparos vs Concorrentes"
+    },
+    {
+     "href": "/equipamento-recomendado",
+     "text": "Equipamento Profissional"
+    },
+    {
+     "href": "/glossario-canalizacao",
+     "text": "Glossário Canalização"
+    },
+    {
+     "href": "/guia-casa-de-banho",
+     "text": "Guia Casa de Banho: Autoclismos, Sanitas, Bases de Duche e Reparações"
+    },
+    {
+     "href": "/guia-canalizacao",
+     "text": "Guia Completo Canalização 2026"
+    },
+    {
+     "href": "/guia-completo-canalizacao-tras-os-montes",
+     "text": "Guia Completo Canalização Tras Os Montes"
+    },
+    {
+     "href": "/blog/quanto-custa-desentupimento",
+     "text": "Quanto Custa Desentupimento"
+    },
+    {
+     "href": "/precos",
+     "text": "Tabela de Preços 2026"
+    }
+   ]
+  },
+  {
+   "title": "Artigos do blog",
+   "links": [
+    {
+     "href": "/blog/",
+     "text": "Blog"
+    },
+    {
+     "href": "/blog/como-reparar-autoclismo",
+     "text": "Como Arranjar o Autoclismo"
+    },
+    {
+     "href": "/blog/como-desentupir-banheira",
+     "text": "Como Desentupir a Banheira"
+    },
+    {
+     "href": "/blog/como-fechar-agua-casa",
+     "text": "Como Fechar Água Casa"
+    },
+    {
+     "href": "/blog/como-instalar-aquecimento-central",
+     "text": "Como Instalar Aquecimento Central"
+    },
+    {
+     "href": "/blog/como-instalar-base-duche",
+     "text": "Como Instalar Base de Duche"
+    },
+    {
+     "href": "/blog/como-instalar-bide",
+     "text": "Como Instalar Bidé"
+    },
+    {
+     "href": "/blog/como-instalar-termoacumulador",
+     "text": "Como Instalar Termoacumulador"
+    },
+    {
+     "href": "/blog/contador-agua-move-sem-usar",
+     "text": "Contador de Água Anda Sozinho: O Que Fazer"
+    },
+    {
+     "href": "/blog/canalizacao-piscina-guia",
+     "text": "Esquema de Tubagem da Piscina: Circuito e Componentes"
+    },
+    {
+     "href": "/blog/instalacao-esquentador-passo-passo",
+     "text": "Instalação de Esquentador Passo a Passo: Guia Completo 2026"
+    },
+    {
+     "href": "/blog/reaproveitamento-agua-chuva-casa",
+     "text": "Reaproveitamento Água Chuva Casa"
+    },
+    {
+     "href": "/blog/sistema-rega-automatica-jardim",
+     "text": "Sistema Rega Automatica Jardim"
+    },
+    {
+     "href": "/blog/agua-amarela-torneira-causa",
+     "text": "Água Amarela na Torneira: Causas e Como Resolver"
+    },
+    {
+     "href": "/blog/agua-calcario-solucoes",
+     "text": "Água Calcario Solucoes"
+    }
+   ]
+  },
+  {
+   "title": "Outras páginas",
+   "links": [
+    {
+     "href": "/equipa",
+     "text": "A Nossa Equipa"
+    },
+    {
+     "href": "/assistencia-redes",
+     "text": "Assistência técnica a redes e seguradoras"
+    },
+    {
+     "href": "/avaliacoes-clientes",
+     "text": "Avaliações de Clientes"
+    },
+    {
+     "href": "/distritos/douro",
+     "text": "Canalizador no Distrito de Douro"
+    },
+    {
+     "href": "/distritos/tras-os-montes",
+     "text": "Canalizador no Distrito de Trás-os-Montes"
+    },
+    {
+     "href": "/contactos",
+     "text": "Contactos da Norte Reparos"
+    },
+    {
+     "href": "/camera-inspecao-canalizacao",
+     "text": "Câmara de Inspeção de Canalização CCTV"
+    },
+    {
+     "href": "/desentupimento",
+     "text": "Desentupimento com FlexShaft K9-102"
+    },
+    {
+     "href": "/empresa-canalizacao",
+     "text": "Empresa de Canalização Trás-os-Montes"
+    },
+    {
+     "href": "/faq",
+     "text": "Faq"
+    },
+    {
+     "href": "/galeria",
+     "text": "Galeria de Trabalhos"
+    },
+    {
+     "href": "/garantia",
+     "text": "Garantia, Seguros e Certificações"
+    },
+    {
+     "href": "/instalacao-esquentadores",
+     "text": "Instalação de esquentadores em Trás-os-Montes"
+    },
+    {
+     "href": "/instalacao-caldeiras",
+     "text": "Instalação e substituição de caldeiras"
+    },
+    {
+     "href": "/instalacao-sanitaria",
+     "text": "Instalação sanitária e redes de água e esgoto"
+    },
+    {
+     "href": "/manutencao-canalizacao",
+     "text": "Manutenção de canalização"
+    },
+    {
+     "href": "/perguntas-frequentes",
+     "text": "Perguntas frequentes sobre canalização"
+    },
+    {
+     "href": "/remodelacao-casa-de-banho",
+     "text": "Remodelação de casas de banho"
+    },
+    {
+     "href": "/sobre",
+     "text": "Sobre a Norte Reparos"
+    },
+    {
+     "href": "/transparence-prix",
+     "text": "Transparência de preços"
+    },
+    {
+     "href": "/areas-atuacao",
+     "text": "Áreas de Atuação"
+    }
+   ]
+  }
+ ],
+ "count": 128,
+ "sans_ancre": []
+}
