@@ -114,7 +114,7 @@ export default function QuantoTempoDemoraDesentupirSanita() {
  icon: AlertTriangle
  },
  {
- metodo: "Câmara de inspeção 30 m",
+ metodo: "Câmara de inspeção 70 m",
  uso: "Localização exacta do bloqueio sem abrir parede ou chão",
  icon: Search
  }
@@ -335,7 +335,7 @@ export default function QuantoTempoDemoraDesentupirSanita() {
  <div className="max-w-4xl mx-auto space-y-4">
  {[
  { step: '1', title: 'Atendimento 24h/7d', desc: 'Atendemos a chamada ou WhatsApp. Esclarecemos o que NÃO fazer (não usar produtos químicos agressivos antes da nossa chegada — podem danificar os canos).' },
- { step: '2', title: 'Diagnóstico no local', desc: 'Identificamos o bloqueio. Se necessário, utilizamos câmara de inspeção 30 m para localizar a obstrução sem partir parede ou chão.' },
+ { step: '2', title: 'Diagnóstico no local', desc: 'Identificamos o bloqueio. Se necessário, utilizamos câmara de inspeção 70 m para localizar a obstrução sem partir parede ou chão.' },
  { step: '3', title: 'Orçamento por escrito', desc: 'Explicamos o problema, indicamos o método, dizemos quanto vai custar e quanto tempo vai demorar. Por escrito. Só começamos depois do seu OK.' },
  { step: '4', title: 'Desentupimento progressivo', desc: 'Começamos pelo método mais simples. Só avançamos para o seguinte se o anterior não resultar — assim não pagamos por trabalho desnecessário.' },
  { step: '5', title: 'Teste e verificação', desc: 'Descarga completa, papel higiénico, verificação de escoamento. Se necessário, câmara de inspeção final para confirmar tubagem limpa.' }
@@ -375,7 +375,7 @@ export default function QuantoTempoDemoraDesentupirSanita() {
  </div>
  <div className="flex items-start gap-2">
  <CheckCircle className="w-5 h-5 text-[#2193b0] flex-shrink-0 mt-0.5" />
- <span>Equipamento profissional verificado (câmara 30 m, máquina profissional)</span>
+ <span>Equipamento profissional verificado (câmara 70 m, máquina profissional)</span>
  </div>
  <div className="flex items-start gap-2">
  <CheckCircle className="w-5 h-5 text-[#2193b0] flex-shrink-0 mt-0.5" />

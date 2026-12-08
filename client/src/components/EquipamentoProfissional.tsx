@@ -15,7 +15,7 @@ function EquipamentoProfissional({ className = '' }: EquipamentoProfissionalProp
  icon: '🔧'
  },
  {
- name: 'Câmara Endoscópica 30m',
+ name: 'Câmara Endoscópica 70m',
  price: '€2.000',
  description: 'Inspeção interna de canos sem abrir paredes',
  icon: '📹'
