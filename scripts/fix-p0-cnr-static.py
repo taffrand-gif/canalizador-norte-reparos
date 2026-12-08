@@ -87,11 +87,9 @@ EXACT = [
     ("Até 130 km (todas as zonas abaixo)", "Todas as zonas abaixo"),
     (" | 📍 <strong>Raio:</strong> Até 130 km\n", "\n"),
     ("Documento detalhado com fotos, vídeo e diagnóstico. Válido para companhias de seguro.", "Documento detalhado com fotos, vídeo e diagnóstico, para seguro, sem promessa de cobertura."),
-    (">130km · 40€<", "><"),
     ("~34 concelhos num raio de cerca de 130 km em Trás-os-Montes — Trás-os-Montes e concelhos limítrofes de Douro/Beira.",
      "cerca de 34 concelhos de Trás-os-Montes e concelhos limítrofes do Douro e da Beira."),
     ("~34 concelhos num raio de cerca de 130 km em Trás-os-Montes.", "Cerca de 34 concelhos em Trás-os-Montes."),
-    ("Versão 1: Vista Geral (raio 130km)", "Versão 1: Vista Geral"),
     ("130 km (cobertura ampla)", "Trás-os-Montes (cobertura ampla)"),
     ("Norte e raio 130 km", "Norte"),
     ("Sim, raio 130 km:", "Sim:"),
@@ -116,7 +114,9 @@ LOCALITY_RX = re.compile(r'"addressLocality"\s*:\s*"Macedo de Cavaleiros"\s*,\s*
 
 def files():
     out = subprocess.run(["git", "ls-files", "-z", "client/public"], cwd=ROOT, capture_output=True, text=True, check=True).stdout
-    return [f for f in out.split("\0") if f.endswith((".html", ".txt", ".xml", ".json"))]  # -z: accented names
+    # -z: accented names. client/public/admin/ is excluded by .vercelignore (not served).
+    return [f for f in out.split("\0")
+            if f.endswith((".html", ".txt", ".xml", ".json")) and not f.startswith("client/public/admin/")]
 
 
 def fix(rel, text):
