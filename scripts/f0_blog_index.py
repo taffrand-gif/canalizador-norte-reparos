@@ -3,7 +3,8 @@
 
 Article vivant = client/public/blog/<slug>.html (hors index.html), non redirigé ni servi en 410 par vercel.json.
 Les articles déjà liés hors des marqueurs ne sont pas répétés. Les autres sont listés, triés par titre,
-dans un bloc « Mais artigos » entre <!-- f0-blog:start --> et <!-- f0-blog:end -->, juste avant </main>.
+dans un bloc « Mais artigos » entre <!-- f0-blog:start --> et <!-- f0-blog:end -->, avant le bloc
+<!-- maillage:start --> s'il existe, sinon juste avant </main>.
 Ancre = H1 existant de l'article (ou <title> sans suffixe de marque si le H1 est vide). Aucun texte rédigé.
 
 usage: python3 scripts/f0_blog_index.py [--check]   (--check : sortie 1 si l'index changerait). Idempotent.
@@ -58,8 +59,11 @@ def main():
     if missing:
         lis = "".join(f'<li><a href="{html.escape(u)}">{html.escape(t)}</a></li>' for t, u in missing)
         block = f'{START}<section aria-label="Mais artigos"><h2>Mais artigos</h2><ul>{lis}</ul></section>{END}'
-    assert base.count("</main>") == 1, "index sans </main> unique"
-    new = base.replace("</main>", block + "</main>", 1)
+    # Avant le bloc maillage s'il existe (inject_hub_static.py le replace juste avant </main>) : les deux
+    # générateurs restent idempotents quel que soit l'ordre d'exécution.
+    anchor = "<!-- maillage:start -->" if "<!-- maillage:start -->" in base else "</main>"
+    assert base.count(anchor) == 1, f"index sans {anchor} unique"
+    new = base.replace(anchor, block + anchor, 1)
     linked = len(present & set(live)) + len(missing)
     print(f"articles_vivants={len(live)} deja_lies={len(present & set(live))} ajoutes={len(missing)} couverts={linked}/{len(live)}")
     if "--check" in sys.argv:
