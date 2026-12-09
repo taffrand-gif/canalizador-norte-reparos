@@ -25,6 +25,11 @@ BASE = Path(__file__).resolve().parents[1]
 PUBLIC = BASE / "client/public"
 DATA = BASE / "data"
 SITEMAP = BASE / "public/sitemap.xml"
+# Editorial core: only these URLs stay indexable and listed in the sitemap;
+# curate-core-noindex.mjs noindexes every other page at build time.
+CORE_URLS = BASE / "scripts/sitemap-core-urls.txt"
+# Public availability wording from _governance (availability.wording_pt_pt): allowed.
+AVAILABILITY_OK = "atendimento telefónico 24h/24"
 VERCEL = BASE / "vercel.json"
 INDEXNOW = PUBLIC / "canalizador-norte-reparos-indexnow-urls.txt"
 
@@ -746,6 +751,11 @@ def expected_urls(concelhos, pages, localities):
     return urls
 
 
+def sitemap_urls(concelhos, pages, localities):
+    core = {line.strip().rstrip("/") for line in CORE_URLS.read_text(encoding="utf-8").splitlines() if line.strip()}
+    return [u for u in expected_urls(concelhos, pages, localities) if u.rstrip("/") in core]
+
+
 def update_sitemap(concelhos, pages, localities):
     text = SITEMAP.read_text(encoding="utf-8")
     gone_urls = {f"{SITE}/canalizador-{slug}" for slug in GONE} | {f"{SITE}/canalizador-{slug}.html" for slug in GONE}
@@ -761,7 +771,7 @@ def update_sitemap(concelhos, pages, localities):
     text = re.sub(r"<url>.*?</url>", repl, text, flags=re.S)
     existing = set(re.findall(r"<loc>(.*?)</loc>", text, re.S))
     additions = []
-    for url in expected_urls(concelhos, pages, localities):
+    for url in sitemap_urls(concelhos, pages, localities):
         if url in existing:
             continue
         priority = "0.7" if url.endswith(tuple(p["slug"] for p in PILLARS)) else ("0.6" if url.count("/") == 4 else "0.5")
@@ -852,8 +862,9 @@ def check(concelhos, freguesias):
             errors.append(f"no h1 {path.name}")
         if 'application/ld+json' not in text:
             errors.append(f"no jsonld {path.name}")
+        low = text.lower().replace(AVAILABILITY_OK, "")
         for bad in ["24h", "Canalizador urgente", "raio", "g\u00e1s tra\u00e7ador"]:
-            if bad.lower() in text.lower():
+            if bad.lower() in low:
                 errors.append(f"forbidden {bad!r} in {path.name}")
     for slug in GONE:
         path = PUBLIC / f"canalizador-{slug}.html"
@@ -863,7 +874,7 @@ def check(concelhos, freguesias):
     for slug in GONE:
         if f"/canalizador-{slug}<" in sitemap or f"/canalizador-{slug}.html" in sitemap:
             errors.append(f"GONE in sitemap {slug}")
-    for url in expected_urls(concelhos, pages, localities):
+    for url in sitemap_urls(concelhos, pages, localities):
         if url not in sitemap:
             errors.append(f"missing sitemap {url}")
     vercel = load_json(VERCEL)
@@ -880,7 +891,7 @@ def check(concelhos, freguesias):
             text = path.read_text(encoding="utf-8")
             if "raio" in text.lower():
                 errors.append(f"raio in {path.name}")
-            if "24h" in text.lower():
+            if "24h" in text.lower().replace(AVAILABILITY_OK, ""):
                 errors.append(f"24h in {path.name}")
     if errors:
         print("CHECK_FAILED")
