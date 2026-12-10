@@ -409,10 +409,6 @@ export default function PouparAguaCasa() {
  <div className="container max-w-3xl">
  <h2 className="text-2xl font-black mb-6">Artigos Relacionados</h2>
  <div className="grid md:grid-cols-2 gap-6">
- <a href="/blog/sinais-fugas-agua-escondidas" className="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
- <h3 className="font-bold text-lg mb-2 text-blue-600">Sinais de Fugas de Água</h3>
- <p className="text-gray-600 text-sm">Detetar fugas é a forma mais eficaz de poupar água.</p>
- </a>
  <a href="/blog/piscina-tanque-agua-canalizacao" className="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
  <h3 className="font-bold text-lg mb-2 text-blue-600">Canalização para Piscinas e Tanques</h3>
  <p className="text-gray-600 text-sm">Sistemas eficientes para uso exterior de água.</p>

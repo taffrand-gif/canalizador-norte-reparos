@@ -319,23 +319,7 @@ export default function AutomacaoResidencialGuia() {
  </section>
  {/* Artigos Relacionados */}
  <section className="py-12 bg-gray-50">
- <div className="container max-w-3xl">
- <h2 className="text-2xl font-black mb-6">Artigos Relacionados</h2>
- <div className="grid md:grid-cols-2 gap-4">
- <a href="/blog/iluminacao-exterior-jardim-guia" className="bg-white p-4 rounded-lg shadow hover:shadow-lg transition-shadow">
- <h3 className="font-bold text-orange-500 mb-1">Iluminação Exterior e de Jardim</h3>
- <p className="text-sm text-gray-600">Guia completo para iluminar o exterior da sua casa.</p>
- </a>
- <a href="/blog/poupar-energia-eletrica-dicas" className="bg-white p-4 rounded-lg shadow hover:shadow-lg transition-shadow">
- <h3 className="font-bold text-orange-500 mb-1">Como Poupar Energia Elétrica</h3>
- <p className="text-sm text-gray-600">10 dicas práticas para reduzir a conta de luz.</p>
- </a>
- <a href="/blog/protecao-sobrecargas-eletricas-casa" className="bg-white p-4 rounded-lg shadow hover:shadow-lg transition-shadow">
- <h3 className="font-bold text-orange-500 mb-1">Proteção Contra Sobrecargas</h3>
- <p className="text-sm text-gray-600">Como proteger a sua casa de sobrecargas elétricas.</p>
- </a>
- </div>
- </div>
+ 
  </section>
  </main>
  <Footer />

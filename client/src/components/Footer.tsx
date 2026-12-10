@@ -65,7 +65,7 @@ function Footer() {
  <ul className="space-y-2 text-sm">
  <li><a href="/blog/como-escolher-canalizador-profissional" className="text-gray-200 hover:text-white transition-colors">Como Escolher Canalizador</a></li>
  <li><a href="/blog/fuga-agua-como-detetar-reparar" className="text-gray-200 hover:text-white transition-colors">Fuga de Água</a></li>
- <li><a href="/blog/desentupir-sanita-metodos-eficazes" className="text-gray-200 hover:text-white transition-colors">Desentupir Sanita</a></li>
+ 
  <li><a href="/blog" className="text-gray-200 hover:text-white transition-colors font-semibold">Ver todos →</a></li>
  </ul>
  </div>
