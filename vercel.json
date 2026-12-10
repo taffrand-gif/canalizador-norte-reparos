@@ -1697,6 +1697,16 @@
   ],
   "redirects": [
     {
+      "source": "/detecao-fugas-agua",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/detecao-fugas-agua.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
       "source": "/home",
       "destination": "/",
       "statusCode": 301
