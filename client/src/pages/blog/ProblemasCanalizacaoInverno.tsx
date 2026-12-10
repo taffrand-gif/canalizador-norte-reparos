@@ -433,10 +433,6 @@ export default function ProblemasCanalizacaoInverno() {
  <h3 className="font-bold text-lg mb-2 text-blue-600">Renovação de Canalização em Casas Antigas</h3>
  <p className="text-gray-600 text-sm">Guia específico para casas antigas de Trás-os-Montes.</p>
  </a>
- <a href="/blog/sinais-fugas-agua-escondidas" className="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
- <h3 className="font-bold text-lg mb-2 text-blue-600">Sinais de Fugas de Água</h3>
- <p className="text-gray-600 text-sm">Detetar fugas antes que causem danos graves.</p>
- </a>
  </div>
  </div>
  </section>

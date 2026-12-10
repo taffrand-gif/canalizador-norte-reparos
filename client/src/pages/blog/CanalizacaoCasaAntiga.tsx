@@ -369,10 +369,6 @@ export default function CanalizacaoCasaAntiga() {
  <h3 className="font-bold text-lg mb-2 text-blue-600">Problemas de Canalização no Inverno</h3>
  <p className="text-gray-600 text-sm">Como proteger tubagens do frio extremo em Trás-os-Montes.</p>
  </a>
- <a href="/blog/sinais-fugas-agua-escondidas" className="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
- <h3 className="font-bold text-lg mb-2 text-blue-600">Sinais de Fugas de Água Escondidas</h3>
- <p className="text-gray-600 text-sm">Aprenda a detetar fugas antes que causem danos graves.</p>
- </a>
  </div>
  </div>
  </section>

@@ -361,22 +361,10 @@ export default function QuantoCustaDesentupimentoBraganca() {
  <section className="mb-12">
  <h2 className="text-3xl font-bold text-gray-900 mb-6">Artigos Relacionados</h2>
  <div className="grid md:grid-cols-3 gap-6">
- <Link href="/blog/desentupir-sanita-metodos-eficazes">
- <a className="block bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow">
- <h3 className="font-bold text-gray-900 mb-2">Como Desentupir Sanita</h3>
- <p className="text-sm text-gray-600">5 métodos eficazes testados</p>
- </a>
- </Link>
  <Link href="/servicos/desentupimentos">
  <a className="block bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow">
  <h3 className="font-bold text-gray-900 mb-2">Serviço de Desentupimentos</h3>
  <p className="text-sm text-gray-600">Profissional em Trás-os-Montes</p>
- </a>
- </Link>
- <Link href="/blog/fuga-agua-escondida-sinais">
- <a className="block bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow">
- <h3 className="font-bold text-gray-900 mb-2">Sinais de Fugas de Água</h3>
- <p className="text-sm text-gray-600">7 sinais de alerta</p>
  </a>
  </Link>
  </div>

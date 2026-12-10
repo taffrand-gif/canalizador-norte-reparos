@@ -303,22 +303,10 @@ export default function FugaAguaEscondidaSinais() {
  <section className="mb-12">
  <h2 className="text-3xl font-bold text-gray-900 mb-6">Artigos Relacionados</h2>
  <div className="grid md:grid-cols-3 gap-6">
- <Link href="/blog/evitar-fugas-agua-prevencao">
- <a className="block bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow">
- <h3 className="font-bold text-gray-900 mb-2">Prevenção de Fugas</h3>
- <p className="text-sm text-gray-600">Como evitar fugas de água em casa</p>
- </a>
- </Link>
  <Link href="/servicos/detecao-fugas">
  <a className="block bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow">
  <h3 className="font-bold text-gray-900 mb-2">Deteção de Fugas</h3>
  <p className="text-sm text-gray-600">Serviço profissional com câmara térmica</p>
- </a>
- </Link>
- <Link href="/blog/desentupir-sanita-metodos-eficazes">
- <a className="block bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow">
- <h3 className="font-bold text-gray-900 mb-2">Desentupir Sanita</h3>
- <p className="text-sm text-gray-600">5 métodos eficazes testados</p>
  </a>
  </Link>
  </div>

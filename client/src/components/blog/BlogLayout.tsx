@@ -46,9 +46,6 @@ const BlogLayout: React.FC<BlogLayoutProps> = ({ children, title, description })
  <a href="/blog" className="px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-lg">
  Emergências
  </a>
- <a href="/blog/manutencao" className="px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-lg">
- Manutenção
- </a>
  <a href="/blog" className="px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-lg">
  Instalações
  </a>
