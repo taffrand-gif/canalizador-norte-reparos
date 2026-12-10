@@ -62,7 +62,7 @@ for (const block of blocks) {
 // Ajoute les hubs absents du sitemap source, sans lastmod pour rester idempotent.
 const ensure = [
   [`${DOMAIN}/`, '1.0'],
-  [`${DOMAIN}/blog`, '0.8'],
+  [`${DOMAIN}/blog/`, '0.8'],
 ];
 for (const [url, priority] of ensure) {
   if (!seen.has(url)) {
