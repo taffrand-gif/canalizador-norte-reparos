@@ -361,7 +361,7 @@ export default function QuantoCustaDesentupimentoBraganca() {
  <section className="mb-12">
  <h2 className="text-3xl font-bold text-gray-900 mb-6">Artigos Relacionados</h2>
  <div className="grid md:grid-cols-3 gap-6">
- <Link href="/servicos/desentupimentos">
+ <Link href="/desentupimento">
  <a className="block bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow">
  <h3 className="font-bold text-gray-900 mb-2">Serviço de Desentupimentos</h3>
  <p className="text-sm text-gray-600">Profissional em Trás-os-Montes</p>
