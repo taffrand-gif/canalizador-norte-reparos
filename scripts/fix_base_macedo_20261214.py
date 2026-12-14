@@ -69,6 +69,10 @@ def fix_p0(text):
     return "\n".join(out)
 
 
+def fix_for(rel, text):
+    return fix_p0(text) if rel == OLD_P0 else fix(text)
+
+
 def main():
     check = "--check" in sys.argv
     changed = []
