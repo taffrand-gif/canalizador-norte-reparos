@@ -180,7 +180,7 @@ function BeforeAfter() {
  </a>
  </div>
  <p className="text-sm text-gray-500 mt-4">
- ✅ Diagnóstico grátis • ✅ Garantia do fabricante nos equipamentos e peças • ✅ Disponível 24h/7 dias
+ ✅ Garantia do fabricante nos equipamentos e peças • ✅ Disponível 24h/7 dias
  </p>
  </div>
  {/* Social Proof */}

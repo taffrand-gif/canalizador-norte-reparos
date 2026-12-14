@@ -13,7 +13,7 @@ export default function TrustBadges() {
  description: 'Nos equipamentos e peças aplica-se a garantia do fabricante.'},
  {
  icon: '📞',
- title: 'estimativa sem custo',
+ title: 'estimativa indicativa',
  description: 'A confirmar por telefone'},
  {
  icon: '✅',

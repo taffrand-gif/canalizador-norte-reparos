@@ -16,7 +16,7 @@ export default function Chaves() {
  const { config } = useSite();
 
  useEffect(() => {
- document.title = "💧 Canalizador Chaves — estimativa sem custo | Orçamento por Escrito";
+ document.title = "💧 Canalizador Chaves — estimativa indicativa | Orçamento por Escrito";
 
  let metaDescription = document.querySelector('meta[name="description"]');
  if (!metaDescription) {

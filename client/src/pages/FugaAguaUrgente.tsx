@@ -225,7 +225,7 @@ export default function FugaAguaUrgente() {
  </a>
  </div>
  <p className="text-lg opacity-90">
- ✓ estimativa sem custo • ✓ Garantia do fabricante nos equipamentos e peças
+ ✓ estimativa indicativa • ✓ Garantia do fabricante nos equipamentos e peças
  </p>
  </div>
  </section>

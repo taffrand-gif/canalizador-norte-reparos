@@ -141,14 +141,14 @@ export const videoData = [
  {
  id: 'process-quote',
  category: 'service-process',
- title: 'Como Funciona o Orçamento Gratuito',
+ title: 'Como Funciona o Orçamento por Escrito',
  description: 'Estimativa por escrito antes da intervenção e sem compromisso: visita ao local, diagnóstico completo, preço fixo, sem surpresas.',
  duration: 45,
  thumbnailUrl: '/images/ai-generated/technician/technician-010.jpg',
  youtubeId: 'dQw4w9WgXcQ',
  keywords: ['orçamento', 'sem custo', 'preço', 'transparência'],
  uploadDate: '2026-03-03',
- transcript: 'Estimativa sem custo. Técnico visita local, faz diagnóstico completo, explica problema e solução. Damos preço fixo antes de começar. Sem surpresas, sem custos ocultos. Garantia do fabricante nos equipamentos e peças.'
+ transcript: 'Estimativa indicativa. Técnico visita local, faz diagnóstico completo, explica problema e solução. Damos preço fixo antes de começar. Sem surpresas, sem custos ocultos. Garantia do fabricante nos equipamentos e peças.'
  },
  {
  id: 'process-guarantee',

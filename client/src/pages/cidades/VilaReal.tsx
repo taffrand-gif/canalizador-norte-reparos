@@ -16,7 +16,7 @@ export default function VilaReal() {
  const { config } = useSite();
 
  useEffect(() => {
- document.title = "💧 Canalizador Vila Real — estimativa sem custo | Orçamento por Escrito";
+ document.title = "💧 Canalizador Vila Real — estimativa indicativa | Orçamento por Escrito";
 
  let metaDescription = document.querySelector('meta[name="description"]');
  if (!metaDescription) {

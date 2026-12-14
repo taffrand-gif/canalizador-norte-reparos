@@ -22,7 +22,7 @@ export default function FAQPage() {
  },
  {
  question: "Como funciona o sem compromisso?",
- answer: "Basta contactar-nos por telefone, WhatsApp ou formulário online. Deslocamo-nos gratuitamente à sua casa para avaliar o problema, apresentamos um orçamento detalhado e só avançamos com o trabalho após sua aprovação. Sem custos ocultos."
+ answer: "Basta contactar-nos por telefone, WhatsApp ou formulário online. Com uma descrição e fotografias damos uma estimativa indicativa; no local (deslocação cobrada) apresentamos um orçamento detalhado e só avançamos com o trabalho após sua aprovação. Sem custos ocultos."
  },
  {
  question: "O telefone está disponível 24/7 para pedidos urgentes?",
