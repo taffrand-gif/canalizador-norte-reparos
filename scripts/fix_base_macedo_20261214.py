@@ -33,10 +33,16 @@ RULES = [
     # llms.txt
     (r" \(raio ~130 km autour de " + M + r"\)", ""),
     (r"Trás-os-Montes e Douro, raio ~130 km em torno de " + M + r"\.", "Trás-os-Montes e Douro."),
+    # public/.well-known/ai-plugin.json (racine hors Vite, non servie)
+    (r" Cobertura ~130 km em torno de " + M + r"\.", " Cobertura: Trás-os-Montes e Douro."),
+    # docs/archive/tools-p0.5/self-audit-zones.py (commentaires)
+    (r"\(~130 km autour de " + M + r"\)", "(~130 km, voir _governance)"),
+    (r"\(~130 km de Mac" + r"edo CV\)", "(~130 km, voir _governance)"),
 ]
 RULES = [(re.compile(p), r) for p, r in RULES]
 
-TARGETS = ["client/public/**/*.html", "client/src/pages/*.tsx", "client/src/pages/cidades/*.tsx", "llms.txt"]
+TARGETS = ["client/public/**/*.html", "client/src/pages/*.tsx", "client/src/pages/cidades/*.tsx", "llms.txt",
+           "public/.well-known/*.json", "docs/archive/tools-p0.5/self-audit-zones.py"]
 
 # scripts/fix-p0-cnr-static.py : coupe chaque littéral détecté en deux littéraux
 # adjacents ("a" "b" == "ab"). « ~ » est retiré au chargement (anti auto-détection).
