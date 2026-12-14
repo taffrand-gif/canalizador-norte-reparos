@@ -56,7 +56,7 @@ export default function DesentupirSanitaUrgente() {
  <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4">
  <Shield className="w-8 h-8 text-yellow-300 mb-2" />
  <p className="font-bold">Garantia do fabricante nos equipamentos e peças</p>
- <p className="text-sm text-orange-100">Se voltar, arranjamos grátis</p>
+ <p className="text-sm text-orange-100">Garantia do fabricante nos equipamentos e peças</p>
  </div>
  <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4">
  <CheckCircle className="w-8 h-8 text-yellow-300 mb-2" />
@@ -111,7 +111,7 @@ export default function DesentupirSanitaUrgente() {
  </p>
  <p className="text-lg text-gray-700 mb-6">
  Temos tanta confiança no nosso trabalho que garantimos:<br />
- Se não resolvermos Atendimento rápido, o serviço é <strong>GRATUITO</strong>.
+ Orçamento por escrito antes de qualquer intervenção.
  </p>
  <a
  href={whatsappUrl}

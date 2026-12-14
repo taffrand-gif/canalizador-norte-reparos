@@ -60,7 +60,7 @@ function WhyDifferent() {
  icon: '❓',
  title: 'Diagnóstico Errado',
  others: 'Adivinha problema, cobra extra depois',
- us: 'Diagnóstico completo grátis + Fotos',
+ us: 'Diagnóstico completo + Fotos',
  value: 'Economiza €80 (honestidade)'},
  {
  icon: '🔨',

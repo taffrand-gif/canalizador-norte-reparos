@@ -31,7 +31,7 @@ const serviceFeatures = {
  ],
  'Instalação Sanitários': [
  'Materiais de marcas premium (Grohe, Sanindusa)',
- 'Projeto hidráulico gratuito',
+ 'Projeto hidráulico com orçamento por escrito',
  'Instalação com certificação'
  ],
  'Aquecimento Central': [

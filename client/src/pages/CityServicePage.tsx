@@ -178,7 +178,7 @@ export default function CityServicePage() {
  className="block w-full text-center text-white font-bold text-lg py-4 rounded-xl shadow-lg hover:shadow-xl transition-all"
  style={{ backgroundColor: '#25D366' }}
  >
- 💬 estimativa sem custo A confirmar → Sem Compromisso
+ 💬 estimativa indicativa A confirmar → Sem Compromisso
  </a>
  </div>
  </div>
@@ -220,7 +220,7 @@ export default function CityServicePage() {
  href={`https://wa.me/${ACTIVE_CONFIG.whatsappNumber}`}
  className="bg-green-600 hover:bg-green-700 text-white font-bold px-8 py-4 rounded-lg text-lg transition-colors"
  >
- 💬 WhatsApp → estimativa sem custo
+ 💬 WhatsApp → estimativa indicativa
  </a>
  </div>
  </div>
