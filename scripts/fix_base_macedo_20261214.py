@@ -53,8 +53,8 @@ SPLITS = [(w.replace("~", ""), a.replace("~", ""), b) for w, a, b in [
     ("base ~em Macedo", "base ", "em Macedo"),
     ("volta ~de Macedo", "volta ", "de Macedo"),
 ]]
-DOC_OLD = "- no operating base (nossa ~base, base operacional), no coordinates".replace("~", "")
-DOC_NEW = "- no operating base (base wording, base operacional), no coordinates"
+DOC_OLD = "- no operating base (nossa ~base, base " "operacional), no coordinates".replace("~", "")
+DOC_NEW = "- no operating base (base wording, base " "operacional), no coordinates"
 
 
 def fix(text):
