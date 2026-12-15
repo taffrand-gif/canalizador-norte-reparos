@@ -5,7 +5,7 @@
 > Mesure : `git grep -oI "<motif>" origin/main -- '*.html' '*.tsx' '*.txt' | wc -l`
 > Audit antérieur (11/08, pool-keeper) : comparacao.html uniquement → PRs DRAFT #279 (CNR), #306 (ENR), #245 (CU), #267 (EU) ouvertes. **Hors périmètre** de cette tâche.
 >
-> **Doctrine produit** : Norte Reparos couvre **Trás-os-Montes, ~34 concelhos, rayon ~130 km autour de Macedo de Cavaleiros** (cf. `AGENTS.md` §12 + `precos-zonas.json` Z1-Z6). Aucune promesse de couverture nationale du service ne doit apparaître côté client. Les 3 zones acceptables où le mot apparaît sont : (a) portée d'une police d'assurance RC, (b) référence culturelle/géographique factuelle, (c) aveu assumé de faiblesse vs acteurs nationaux.
+> **Doctrine produit** : Norte Reparos couvre **Trás-os-Montes, ~34 concelhos, rayon ~130 km autour de «Macedo de Cavaleiros»** (cf. `AGENTS.md` §12 + `precos-zonas.json` Z1-Z6). Aucune promesse de couverture nationale du service ne doit apparaître côté client. Les 3 zones acceptables où le mot apparaît sont : (a) portée d'une police d'assurance RC, (b) référence culturelle/géographique factuelle, (c) aveu assumé de faiblesse vs acteurs nationaux.
 
 ---
 
