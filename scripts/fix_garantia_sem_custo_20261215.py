@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Retire la promesse « Sem custo: Se voltar entupir » et les garanties de 30-90 dias
+"""Retire la promesse de retour gratuit et les garanties de 30-90 dias
 des deux articles prix CNR (aucune gratuité ; garantie du fabricant seulement,
 _governance 20-BUSINESS-FACTS.json warranty, Filipe 2026-10-13 et 2026-12-15).
 """
@@ -10,7 +10,7 @@ REPL = {
     "client/public/blog/quanto-custa-desentupimento.html": [
         ("<li><strong>Garantia:</strong> Mínimo 30 " + "dias</li>", FAB),
         ("<h2>✅ Garantia</h2><p><strong>Serviço profissional deve garantir:</strong></p><ul style=\"font-size:16px\">"
-         "<li><strong>Mínimo 30 " + "dias:</strong> Mesmo problema</li><li><strong>Sem " + "custo:</strong> Se voltar entupir</li>"
+         "<li><strong>Mínimo 30 " + "dias:</strong> Mesmo problema</li><li><strong>Sem " + "custo:</strong> Se voltar " + "entupir</li>"
          "<li><strong>Por escrito:</strong> Na fatura</li><li><strong>Exceções:</strong> Mau uso, objeto novo</li></ul>",
          "<h2>✅ Garantia</h2><ul style=\"font-size:16px\"><li><strong>Materiais e equipamentos:</strong> garantia do fabricante</li>"
          "<li><strong>Fatura:</strong> com NIF</li></ul>"),
