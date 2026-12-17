@@ -22,6 +22,9 @@ TEL = "+351928484451"
 OR = "#0a4d68"
 # Mondim de Basto (129 km, manual-review band) is left out.
 SKIP = {"mondim-de-basto"}
+# Hubs whose legacy copy stated the RC insurance: keep it visible (never in JSON-LD, governance).
+RC_SLUGS = {"vinhais"}
+RC = "<p>Seguro de responsabilidade civil profissional até 50.000 €.</p>\n"
 
 PRECO = ("70 €/hora + 30 € de deslocação em dias úteis (9h–18h); "
          "100 €/hora + 50 € de deslocação à noite, aos fins de semana e feriados (valores com IVA)")
@@ -135,7 +138,7 @@ def body(c):
 <li>Antes de começar, recebe o orçamento por escrito.</li>
 <li>No fim, recebe a fatura com NIF.</li>
 </ol>
-</section>
+{RC if c["slug"] in RC_SLUGS else ""}</section>
 <section style="{SEC}">
 <h2 style="color:{OR}">Perguntas frequentes — canalizador em {n}</h2>
 {faqs}
