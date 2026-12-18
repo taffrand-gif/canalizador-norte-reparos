@@ -835,38 +835,46 @@ function jsonLd(page) {
 // Couleurs : DESIGN_SYSTEM.md (canalizador). Polices système : pas de requête Google avant consentement.
 const HOME_CSS = `
 <style>
-.home{--brand:#1E5F8C;--brand-dark:#144865;--ink:#16191D;--muted:#5B6470;--bg:#F4F5F7;--line:#E3E6EA;font-family:"Helvetica Neue",Arial,system-ui,sans-serif}
-.home h1,.home h2{font-family:"Arial Narrow","Roboto Condensed","Helvetica Neue",Arial,sans-serif;font-stretch:condensed;letter-spacing:-.01em}
+@font-face{font-family:Poppins;font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/poppins-400.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/poppins-600.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/poppins-700.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/poppins-900.woff2) format("woff2")}
+.home{--brand:#1E5F8C;--brand-dark:#144865;--tint:#EAF2F8;--ink:#16191D;--muted:#5B6470;--bg:#F4F5F7;--line:#E3E6EA;font-family:Poppins,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--ink)}
 .home .wrap{max-width:1200px;padding:0 1.25rem}
-.home .site-header{background:#fff;color:var(--ink);box-shadow:none;border-bottom:1px solid var(--line)}
-.home .brand,.home .site-header nav a{color:var(--ink)}
-.home .brand-mark{background:var(--brand);color:#fff}
-.home .header-phone{background:var(--brand);color:#fff;min-height:44px;display:inline-flex;align-items:center;padding:.6rem 1rem;border-radius:10px}
-.home .hero{background:var(--brand-dark);padding:4.5rem 0 4rem}
-.home .hero h1{font-size:clamp(2.4rem,6.5vw,4.6rem);line-height:1.02;font-weight:800;max-width:860px;margin:.6rem 0 1.4rem}
-.home .eyebrow{text-transform:none;letter-spacing:0;font-size:1rem;font-weight:600;opacity:.85}
-.home .answer{font-size:1.2rem;max-width:680px;color:#EAF2F8;margin-bottom:2rem}
-.home .cta-row{gap:1rem}
-.home .button{min-height:56px;display:inline-flex;align-items:center;padding:0 1.6rem;border-radius:12px;font-size:1.1rem;color:var(--brand-dark)}
-.home .button.whatsapp{background:transparent;color:#fff;border:2px solid #fff}
-.home .trust{margin-top:1.8rem;gap:.4rem 1.6rem;font-size:.98rem;color:#EAF2F8}
-.home .content{padding:2rem 1.25rem 3rem}
-.home .card{background:none;box-shadow:none;border-radius:0;border-top:2px solid var(--ink);padding:2.2rem 0 1.6rem;margin:0}
-.home .card h2{color:var(--ink);font-size:clamp(1.8rem,3.5vw,2.5rem);line-height:1.08;font-weight:800;margin:0 0 1.1rem}
-.home .card>p,.home .card>ul,.home .card>ol{max-width:720px;font-size:1.05rem}
-.home .card ol{padding-left:1.4rem}.home .card ol li{margin:.6rem 0;padding-left:.3rem}.home .card ol li::marker{color:var(--brand);font-weight:800}
-.home .service-grid{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin:1.4rem 0}
-.home .service-card{background:#fff;border:2px solid var(--line);border-radius:16px;padding:1.4rem;gap:.5rem}
-.home .service-card strong{font-size:1.2rem;color:var(--brand-dark)}
-.home .service-card span{font-size:.98rem}
-.home .service-card:hover{border-color:var(--brand)}
-.home table{max-width:760px;background:#fff}
-.home th{background:#EAF2F8}
-.home td:nth-child(2),.home td:nth-child(3){font-size:1.25rem;font-weight:800;color:var(--brand-dark);white-space:nowrap}
-.home .faq h3{color:var(--ink);font-size:1.1rem}
+.home .site-header{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.08);border-bottom:0}
+.home .brand,.home .site-header nav a{color:var(--ink);font-weight:600}
+.home .site-header nav a:hover{color:var(--brand)}
+.home .brand-mark{background:var(--brand);color:#fff;border-radius:10px}
+.home .header-phone{background:var(--brand);color:#fff;min-height:44px;display:inline-flex;align-items:center;padding:.6rem 1.2rem;border-radius:999px;font-weight:700;box-shadow:0 4px 14px rgba(30,95,140,.35)}
+.home .hero{position:relative;text-align:center;padding:6rem 0 5rem;background-color:var(--brand-dark);background-image:linear-gradient(180deg,rgba(0,0,0,.62),rgba(20,72,101,.78)),url(/images/home/hero-canalizador.jpg);background-image:linear-gradient(180deg,rgba(0,0,0,.62),rgba(20,72,101,.78)),image-set(url(/images/home/hero-canalizador.webp) type("image/webp"),url(/images/home/hero-canalizador.jpg) type("image/jpeg"));background-size:cover;background-position:center}
+.home .hero .wrap{display:flex;flex-direction:column;align-items:center}
+.home .eyebrow{display:inline-block;text-transform:none;letter-spacing:0;font-size:.95rem;font-weight:600;color:#fff;background:rgba(30,95,140,.85);border:1px solid rgba(255,255,255,.25);padding:.45rem 1.1rem;border-radius:999px;margin:0 0 1.4rem}
+.home .hero h1{font-size:clamp(2.3rem,6vw,4.4rem);line-height:1.05;font-weight:900;letter-spacing:-.02em;max-width:980px;margin:0 auto 1.4rem;color:#fff;background:linear-gradient(180deg,#fff 30%,#BFDDF2);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.home .answer{font-size:1.2rem;line-height:1.6;max-width:760px;margin:0 auto 2.2rem;color:#E6EEF4}
+.home .cta-row{gap:1rem;justify-content:center}
+.home .button{min-height:58px;display:inline-flex;align-items:center;justify-content:center;padding:0 2rem;border-radius:14px;font-size:1.1rem;font-weight:700;background:var(--brand);color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.25);transition:transform .15s}
+.home .button:hover{transform:translateY(-2px)}
+.home .button.whatsapp{background:rgba(255,255,255,.1);color:#fff;border:2px solid #fff;box-shadow:none}
+.home .trust{margin-top:2.6rem;gap:1rem;justify-content:center;font-size:.95rem;color:#fff}
+.home .trust li{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:.9rem 1.2rem;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.home .content{padding:3rem 1.25rem 4rem}
+.home .card{background:#fff;border:0;border-radius:20px;box-shadow:0 4px 20px rgba(0,0,0,.06);padding:2.4rem 2rem;margin:0 0 1.6rem}
+.home .card h2{color:var(--ink);text-align:center;font-size:clamp(1.7rem,3.4vw,2.4rem);line-height:1.15;font-weight:900;letter-spacing:-.01em;margin:0 0 1.4rem}
+.home .card>p,.home .card>ul,.home .card>ol,.home .card>h3{max-width:780px;margin-left:auto;margin-right:auto;font-size:1.05rem;line-height:1.7}
+.home .card ol li::marker{color:var(--brand);font-weight:700}
+.home .service-grid{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;margin:1.6rem 0}
+.home .service-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.6rem;gap:.5rem;box-shadow:0 2px 10px rgba(0,0,0,.04);transition:transform .15s,box-shadow .15s,border-color .15s}
+.home .service-card strong{font-size:1.15rem;font-weight:700;color:var(--brand-dark)}
+.home .service-card span{font-size:.95rem;color:var(--muted)}
+.home .service-card:hover{transform:translateY(-3px);border-color:var(--brand);box-shadow:0 10px 28px rgba(30,95,140,.15)}
+.home table{max-width:820px;margin-left:auto;margin-right:auto;background:#fff;border-radius:14px;overflow:hidden}
+.home th{background:var(--tint);color:var(--brand-dark)}
+.home td:nth-child(2),.home td:nth-child(3){font-size:1.2rem;font-weight:700;color:var(--brand-dark);white-space:nowrap}
+.home .faq h3{color:var(--ink);font-size:1.08rem;font-weight:700}
+.home .links a{color:var(--brand);font-weight:600}
 .home .site-footer{background:var(--ink)}
 .home .sticky-cta{background:var(--brand-dark)}
-@media(max-width:640px){.home .hero{padding:2.4rem 0 2.2rem}.home .button{width:100%;justify-content:center}.home .card{padding:1.6rem 0 1.2rem}}
+@media(max-width:640px){.home .hero{padding:3.2rem 0 2.8rem}.home .button{width:100%}.home .trust{flex-direction:column;align-items:stretch}.home .card{padding:1.6rem 1.1rem;border-radius:16px}}
 </style>`;
 
 function render(page, tracking) {
