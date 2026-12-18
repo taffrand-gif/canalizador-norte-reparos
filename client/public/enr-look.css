@@ -10,3 +10,6 @@ html body h1,html body h2{font-weight:900;letter-spacing:-.015em}
 html body h3{font-weight:700}
 html body .card{border-radius:20px;box-shadow:0 4px 20px rgba(0,0,0,.06)}
 html body a.cta,html body .cta a{border-radius:14px;font-weight:700}
+
+/* H1 sur en-tête sombre en style inline (dégradé) : texte blanc, lisible (fix contraste 2026-12-18). */
+[style*="linear-gradient"] h1{color:#fff}
