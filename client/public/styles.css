@@ -68,3 +68,5 @@ h3{color:#144865;font-weight:700}
 .faq-item{background:#fff;border:1px solid #E3E6EA;border-radius:16px;padding:.4rem 1.2rem;margin:.8rem 0;box-shadow:0 2px 10px rgba(0,0,0,.04)}
 .phone-float{background:#1E5F8C}
 @media(max-width:768px){.header{padding:2.6rem 1rem 2.2rem}.content{margin:1rem .6rem;padding:1.6rem 1.1rem;border-radius:16px}}
+/* H1 sur en-tête sombre en style inline (dégradé) : texte blanc, lisible (fix contraste 2026-12-18). */
+[style*="linear-gradient"] h1{color:#fff}
