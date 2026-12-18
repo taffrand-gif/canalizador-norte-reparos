@@ -38,3 +38,33 @@ blockquote{background:#e3f2fd;border-left:4px solid #1A7A94;padding:15px 20px;ma
 ul li{margin-bottom:8px}
 @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
 @media(max-width:768px){h1{font-size:28px}.content{padding:20px 15px}.cta-btn{font-size:18px;padding:15px 30px}.services-grid{grid-template-columns:1fr}}
+
+/* ===== Apparence alignée sur ENR (référence visuelle), lot B 2026-12-18 =====
+   Visuel uniquement : polices auto-hébergées, couleurs DESIGN_SYSTEM plomberie. */
+@font-face{font-family:Poppins;font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/poppins-400.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/poppins-600.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/poppins-700.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/poppins-900.woff2) format("woff2")}
+body{font-family:Poppins,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:#16191D;background:#F4F5F7;line-height:1.7}
+a{color:#1E5F8C}
+.header{background:linear-gradient(135deg,#144865 0%,#1E5F8C 100%);padding:4rem 1.25rem 3.5rem}
+.header h1{color:#fff;font-weight:900;letter-spacing:-.02em;line-height:1.1;font-size:clamp(2rem,4.6vw,3.2rem);max-width:980px;margin:0 auto;background:linear-gradient(180deg,#fff 35%,#BFDDF2);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+h1{font-weight:900;letter-spacing:-.02em}
+h2{color:#16191D;font-weight:900;letter-spacing:-.01em;line-height:1.2}
+h3{color:#144865;font-weight:700}
+.content{background:#fff;border-radius:20px;box-shadow:0 4px 20px rgba(0,0,0,.06);max-width:920px;margin:2rem auto;padding:2.6rem 2.4rem}
+.breadcrumb{max-width:920px;color:#5B6470}
+.breadcrumb a{color:#1E5F8C}
+.footer{background:#16191D}
+.cta-btn{background:#1E5F8C;border-radius:14px;box-shadow:0 8px 24px rgba(30,95,140,.25)}
+.cta-box{background:linear-gradient(135deg,#144865,#1E5F8C);border-radius:20px}
+.distance-box,.tip-box,blockquote{background:#EAF2F8;border-left-color:#1E5F8C;border-radius:14px}
+.alert-box{border-radius:14px}
+.urgence-box,.local-section,.price-section,.step-box{border-radius:18px}
+.advantages{background:#1E5F8C;border-radius:20px}
+.step-number{background:#1E5F8C}
+.service-card{border-radius:18px;border-top-color:#1E5F8C}
+.service-card h3{color:#144865}
+.faq-item{background:#fff;border:1px solid #E3E6EA;border-radius:16px;padding:.4rem 1.2rem;margin:.8rem 0;box-shadow:0 2px 10px rgba(0,0,0,.04)}
+.phone-float{background:#1E5F8C}
+@media(max-width:768px){.header{padding:2.6rem 1rem 2.2rem}.content{margin:1rem .6rem;padding:1.6rem 1.1rem;border-radius:16px}}
