@@ -103,6 +103,17 @@ window.trackWhatsAppClick = function(source) { gtag('event', 'click_whatsapp', {
     .hover\:text-blue-700:hover { color: #1d4ed8; }
     .hover\:underline:hover { text-decoration: underline; }
     .prose { max-width: 100%; }
+    /* Hero sur photo sombre (rendu statique sans Tailwind) : texte blanc, boutons lisibles (fix 2026-12-18). */
+    section[style*="linear-gradient"] .container { max-width: 64rem; margin: 0 auto; padding: 3rem 1rem; text-align: center; }
+    section[style*="linear-gradient"] .text-white, section[style*="linear-gradient"] .text-white :is(h1, p, span, div) { color: #fff; }
+    section[style*="linear-gradient"] .text-xl { font-size: 1.25rem; font-weight: 500; max-width: 48rem; margin: 0 auto 2rem; }
+    section[style*="linear-gradient"] .flex, section[style*="linear-gradient"] .inline-flex { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1rem; margin: 0 auto 1.5rem; }
+    section[style*="linear-gradient"] .inline-block { display: inline-block; margin-bottom: 1.5rem; }
+    section[style*="linear-gradient"] .rounded-full { display: inline-flex; gap: .5rem; margin: 0; padding: .4rem 1.25rem; border-radius: 999px; background: #1E5F8C; font-size: .875rem; font-weight: 700; }
+    section[style*="linear-gradient"] .bg-white\/10 { display: inline-flex; gap: .75rem; padding: .75rem 1.5rem; border-radius: .5rem; background: rgba(255, 255, 255, .1); border: 1px solid rgba(255, 255, 255, .2); }
+    section[style*="linear-gradient"] a.rounded-lg { display: inline-flex; gap: .5rem; margin: 0; min-height: 58px; padding: 0 2rem; border-radius: 14px; font-size: 1.15rem; font-weight: 900; text-decoration: none; background: #1E5F8C; color: #fff; box-shadow: 0 8px 24px rgba(0, 0, 0, .25); }
+    section[style*="linear-gradient"] a.bg-green-600 { background: #25d366; color: #062d16; }
+    section[style*="linear-gradient"] svg { width: 20px; height: 20px; flex: none; }
   </style>
 <script src="/call-tracking.js" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Cheiro Mau na Canalização? Eliminamos Atendimento rápido", "url": "https://canalizador-norte-reparos.pt/cheiro-mau-canalizacao", "description": "Cheiro mau na canalização? Eliminamos a origem Atendimento rápido. Solução definitiva, não temporária. Ligue +351 928 484 451.", "isPartOf": {"@type": "WebSite", "name": "Norte Reparos", "url": "https://canalizador-norte-reparos.pt/"}}</script><link rel="stylesheet" href="/enr-look.css"></head>
