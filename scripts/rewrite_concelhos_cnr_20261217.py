@@ -46,11 +46,42 @@ SERV = [
      "Instalação e manutenção de caldeiras e circuitos de aquecimento central."),
 ]
 
-CARD = "background:#fff;padding:18px;border-radius:8px;border:1px solid #e5e7eb"
-LINK = f"color:{OR};font-weight:bold;text-decoration:none"
-SEC = "max-width:920px;margin:30px auto;padding:0 20px"
-BTN = ("display:inline-block;padding:14px 26px;border-radius:50px;font-size:17px;"
-       "font-weight:bold;text-decoration:none;margin:8px;color:#fff;white-space:nowrap")
+# Apparence alignée sur ENR (2026-12-18) : classes cz-* + feuille ci-dessous, à la place des styles inline.
+CSS = """<style>
+@font-face{font-family:Poppins;font-weight:400;font-display:swap;src:url(/fonts/poppins-400.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:700;font-display:swap;src:url(/fonts/poppins-700.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:900;font-display:swap;src:url(/fonts/poppins-900.woff2) format("woff2")}
+body{font-family:Poppins,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;max-width:none;margin:0;padding:0;background:#F4F5F7;color:#16191D;line-height:1.7}
+.cz-top{background:#fff;color:#16191D;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.cz-top a{color:#16191D;font-weight:700;text-decoration:none}
+.cz-top .cz-tel{background:#1E5F8C;color:#fff;padding:.55rem 1.1rem;border-radius:999px}
+.cz-bc{max-width:920px;margin:12px auto 0;padding:0 20px;font-size:.85rem;color:#5B6470}
+.cz-bc a{color:#5B6470}
+.cz-hero{background:linear-gradient(135deg,#144865 0%,#1E5F8C 100%);color:#fff;text-align:center;padding:3.5rem 20px 3rem;margin-top:12px}
+.cz-hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.1;font-weight:900;letter-spacing:-.02em;margin:0 auto .8rem;max-width:920px;border:0;padding:0;color:#fff;background:linear-gradient(180deg,#fff 35%,#BFDDF2);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.cz-hero p{margin:0 auto;max-width:760px;font-size:1.1rem;color:#E6EEF4}
+.cz-card,.cz-sec{max-width:920px;margin:24px auto;background:#fff;border-radius:20px;box-shadow:0 4px 20px rgba(0,0,0,.06);padding:2rem}
+.cz-card p{font-size:17px;line-height:1.6;margin:0}
+.cz-sec h2,.cz-card h2{color:#16191D;font-weight:900;letter-spacing:-.01em;text-align:center;margin:0 0 1rem;font-size:clamp(1.5rem,3vw,2rem)}
+.cz-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.cz-item{background:#fff;padding:1.3rem;border-radius:18px;border:1px solid #E3E6EA;box-shadow:0 2px 10px rgba(0,0,0,.04)}
+.cz-item h3{margin:0 0 8px;font-size:1.05rem}
+.cz-item a,.cz-freg a{color:#1E5F8C;font-weight:700;text-decoration:none}
+.cz-item p{margin:0;line-height:1.55;color:#5B6470}
+.cz-freg{line-height:1.9}
+.cz-sec ol{line-height:1.8}
+.cz-faq{margin:10px 0;padding:15px 18px;border:1px solid #E3E6EA;border-radius:16px;background:#fff}
+.cz-faq summary{font-weight:700;cursor:pointer;color:#144865}
+.cz-faq p{margin-top:10px;line-height:1.6}
+.cz-cta{text-align:center;margin:15px 0 0}
+.cz-btn{display:inline-block;padding:14px 26px;border-radius:14px;font-size:17px;font-weight:700;text-decoration:none;margin:8px;color:#fff;white-space:nowrap;background:#1E5F8C;box-shadow:0 8px 24px rgba(30,95,140,.25)}
+.cz-btn.cz-wa{background:#25D366}
+.cz-final{text-align:center;background:linear-gradient(135deg,#144865,#1E5F8C);color:#fff}
+.cz-final h2{color:#fff}
+.cz-final .cz-btn{background:#fff;color:#144865}
+.cz-final .cz-btn.cz-wa{background:#25D366;color:#fff}
+@media(max-width:640px){.cz-card,.cz-sec{margin:16px 10px;padding:1.4rem 1.1rem;border-radius:16px}.cz-btn{display:block;white-space:normal}}
+</style>"""
 
 
 def load():
@@ -93,58 +124,59 @@ def faq(c):
 def body(c):
     n = c["name"]
     wa = "https://wa.me/351928484451?text=" + quote(f"Olá, preciso de um canalizador em {n}.", safe="")
-    btns = (f'<a href="tel:{TEL}" style="{BTN};background:{OR}">📞 Ligar 928 484 451</a>\n'
-            f'<a href="{wa}" style="{BTN};background:#25D366">💬 Enviar fotos por WhatsApp</a>')
+    btns = (f'<a href="tel:{TEL}" class="cz-btn">📞 Ligar 928 484 451</a>\n'
+            f'<a href="{wa}" class="cz-btn cz-wa">💬 Enviar fotos por WhatsApp</a>')
     cards = "\n".join(
-        f'<div style="{CARD}"><h3 style="margin:0 0 8px"><a href="{h}" style="{LINK}">{t}</a></h3>'
-        f'<p style="margin:0;line-height:1.55">{d}</p></div>' for h, t, d in SERV)
+        f'<div class="cz-item"><h3><a href="{h}">{t}</a></h3>'
+        f'<p>{d}</p></div>' for h, t, d in SERV)
     freg = " · ".join(
-        f'<a href="{h}" style="color:{OR};text-decoration:none">{x}</a>' if h else x for h, x in c["freg"])
+        f'<a href="{h}">{x}</a>' if h else x for h, x in c["freg"])
     faqs = "\n".join(
-        f'<details style="margin:10px 0;padding:15px;border:1px solid #ddd;border-radius:8px;background:#fafafa">'
-        f'<summary style="font-weight:bold;cursor:pointer;color:{OR}">{q}</summary>'
-        f'<p style="margin-top:10px;line-height:1.6">{a}</p></details>' for q, a in faq(c))
+        f'<details class="cz-faq">'
+        f'<summary>{q}</summary>'
+        f'<p>{a}</p></details>' for q, a in faq(c))
     return f"""{START}
-<div style="background:{OR};color:#fff;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
-<a href="/" style="color:#fff;font-weight:bold;text-decoration:none">💧 Norte Reparos — Canalizador</a>
-<a href="tel:{TEL}" style="color:#fff;font-weight:bold;text-decoration:none">📞 928 484 451</a>
+{CSS}
+<div class="cz-top">
+<a href="/">💧 Norte Reparos — Canalizador</a>
+<a href="tel:{TEL}" class="cz-tel">📞 928 484 451</a>
 </div>
-<nav aria-label="Breadcrumb" style="max-width:920px;margin:12px auto 0;padding:0 20px;font-size:.85rem;color:#666"><a href="/" style="color:#666">Início</a> › <a href="/zona-intervencao" style="color:#666">Zona de intervenção</a> › Canalizador em {n}</nav>
-<header style="max-width:920px;margin:0 auto;padding:10px 20px 0">
-<h1 style="margin:10px 0 6px">Canalizador em {n}</h1>
-<p style="margin:0;font-size:1.05rem">Fugas, entupimentos, esquentadores, instalações e remodelações no concelho de {n}.</p>
+<nav aria-label="Breadcrumb" class="cz-bc"><a href="/">Início</a> › <a href="/zona-intervencao">Zona de intervenção</a> › Canalizador em {n}</nav>
+<header class="cz-hero">
+<h1>Canalizador em {n}</h1>
+<p>Fugas, entupimentos, esquentadores, instalações e remodelações no concelho de {n}.</p>
 </header>
-<section style="background:#eef6f9;border:2px solid {OR};border-radius:12px;padding:25px;margin:30px auto;max-width:920px">
-<p style="font-size:17px;line-height:1.6;margin:0">A nossa equipa de canalizadores intervém em {n} e nas freguesias do concelho, em casas, apartamentos, lojas e explorações. Preços: {PRECO}. Fazemos sempre {ORC}. {DISP}</p>
-<p style="margin:15px 0 0;text-align:center">
+<section class="cz-card">
+<p>A nossa equipa de canalizadores intervém em {n} e nas freguesias do concelho, em casas, apartamentos, lojas e explorações. Preços: {PRECO}. Fazemos sempre {ORC}. {DISP}</p>
+<p class="cz-cta">
 {btns}
 </p>
 </section>
-<section style="{SEC}">
-<h2 style="color:{OR}">O que fazemos em {n}</h2>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px">
+<section class="cz-sec">
+<h2>O que fazemos em {n}</h2>
+<div class="cz-grid">
 {cards}
 </div>
 </section>
-<section style="{SEC}">
-<h2 style="color:{OR}">Freguesias do concelho de {n}</h2>
-<p style="line-height:1.9">{freg}</p>
+<section class="cz-sec">
+<h2>Freguesias do concelho de {n}</h2>
+<p class="cz-freg">{freg}</p>
 </section>
-<section style="{SEC}">
-<h2 style="color:{OR}">Como funciona</h2>
-<ol style="line-height:1.8">
+<section class="cz-sec">
+<h2>Como funciona</h2>
+<ol>
 <li>Ligue para o 928 484 451 ou envie fotos por WhatsApp.</li>
 <li>Quando as fotos o permitem, damos uma estimativa indicativa.</li>
 <li>Antes de começar, recebe o orçamento por escrito.</li>
 <li>No fim, recebe a fatura com NIF.</li>
 </ol>
 {RC if c["slug"] in RC_SLUGS else ""}</section>
-<section style="{SEC}">
-<h2 style="color:{OR}">Perguntas frequentes — canalizador em {n}</h2>
+<section class="cz-sec">
+<h2>Perguntas frequentes — canalizador em {n}</h2>
 {faqs}
 </section>
-<section style="background:#eef6f9;border:2px solid {OR};padding:30px;border-radius:12px;margin:30px auto;max-width:920px;text-align:center">
-<h2 style="color:{OR};margin-top:0">Precisa de um canalizador em {n}?</h2>
+<section class="cz-sec cz-final">
+<h2>Precisa de um canalizador em {n}?</h2>
 <p>Atendimento telefónico 24h/24, 7 dias por semana. {ORC[0].upper() + ORC[1:]}.</p>
 {btns}
 </section>
