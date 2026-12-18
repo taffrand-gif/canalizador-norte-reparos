@@ -103,7 +103,7 @@ if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded"
 })();
 </script>
 </head>
-<body>
+<body class="nr">
 
     <header class="site-header">
       <div class="wrap header-inner">
@@ -279,6 +279,51 @@ th{background:#eaf4f6}
 .sticky-cta{display:none}
 @media(max-width:820px){.footer-grid{grid-template-columns:1fr 1fr}.site-header nav{order:3;width:100%;margin-left:0;gap:.7rem}.header-phone{margin-left:auto}}
 @media(max-width:640px){.header-inner{padding:.6rem 0}.brand small{display:none}.hero{padding:1.8rem 0 1.5rem}.card{padding:1rem}.links{columns:1}.footer-grid{grid-template-columns:1fr}.sticky-cta{display:flex;position:fixed;left:0;right:0;bottom:0;background:var(--brand);padding:.55rem;gap:.5rem;z-index:100}.sticky-cta a{flex:1;text-align:center;background:#fff;color:var(--brand);padding:.7rem;border-radius:8px;text-decoration:none;font-weight:800}.sticky-cta a.wa{background:var(--wa);color:#062d16}body{padding-bottom:64px}th,td{font-size:.86rem;padding:.55rem}}
+</style>
+<style>
+@font-face{font-family:Poppins;font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/poppins-400.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/poppins-600.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/poppins-700.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/poppins-900.woff2) format("woff2")}
+.nr{--brand:#1E5F8C;--brand-dark:#144865;--tint:#EAF2F8;--ink:#16191D;--muted:#5B6470;--bg:#F4F5F7;--line:#E3E6EA;font-family:Poppins,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--ink)}
+.nr .wrap{max-width:1200px;padding:0 1.25rem}
+.nr .site-header{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.08);border-bottom:0}
+.nr .brand,.nr .site-header nav a{color:var(--ink);font-weight:600}
+.nr .site-header nav a:hover{color:var(--brand)}
+.nr .brand-mark{background:var(--brand);color:#fff;border-radius:10px}
+.nr .header-phone{background:var(--brand);color:#fff;min-height:44px;display:inline-flex;align-items:center;padding:.6rem 1.2rem;border-radius:999px;font-weight:700;box-shadow:0 4px 14px rgba(30,95,140,.35)}
+.nr .hero{position:relative;text-align:center;padding:4.5rem 0 4rem;background:linear-gradient(135deg,var(--brand-dark) 0%,var(--brand) 100%)}
+.home .hero{padding:6rem 0 5rem;background-color:var(--brand-dark);background-image:linear-gradient(180deg,rgba(0,0,0,.62),rgba(20,72,101,.78)),url(/images/home/hero-canalizador.jpg);background-image:linear-gradient(180deg,rgba(0,0,0,.62),rgba(20,72,101,.78)),image-set(url(/images/home/hero-canalizador.webp) type("image/webp"),url(/images/home/hero-canalizador.jpg) type("image/jpeg"));background-size:cover;background-position:center}
+.nr .hero .wrap{display:flex;flex-direction:column;align-items:center}
+.nr:not(.home) .hero h1{font-size:clamp(2rem,4.6vw,3.4rem)}
+.nr .breadcrumb{max-width:1200px;padding:0 1.25rem}
+.nr .eyebrow{display:inline-block;text-transform:none;letter-spacing:0;font-size:.95rem;font-weight:600;color:#fff;background:rgba(30,95,140,.85);border:1px solid rgba(255,255,255,.25);padding:.45rem 1.1rem;border-radius:999px;margin:0 0 1.4rem}
+.nr .hero h1{font-size:clamp(2.3rem,6vw,4.4rem);line-height:1.05;font-weight:900;letter-spacing:-.02em;max-width:980px;margin:0 auto 1.4rem;color:#fff;background:linear-gradient(180deg,#fff 30%,#BFDDF2);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.nr .answer{font-size:1.2rem;line-height:1.6;max-width:760px;margin:0 auto 2.2rem;color:#E6EEF4}
+.nr .cta-row{gap:1rem;justify-content:center}
+.nr .button{min-height:58px;display:inline-flex;align-items:center;justify-content:center;padding:0 2rem;border-radius:14px;font-size:1.1rem;font-weight:700;background:var(--brand);color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.25);transition:transform .15s}
+.nr .button:hover{transform:translateY(-2px)}
+.nr .button.whatsapp{background:rgba(255,255,255,.1);color:#fff;border:2px solid #fff;box-shadow:none}
+.nr .trust{margin-top:2.6rem;gap:1rem;justify-content:center;font-size:.95rem;color:#fff}
+.nr .trust li{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:.9rem 1.2rem;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.nr .content{padding:3rem 1.25rem 4rem}
+.nr .card{background:#fff;border:0;border-radius:20px;box-shadow:0 4px 20px rgba(0,0,0,.06);padding:2.4rem 2rem;margin:0 0 1.6rem}
+.nr .card h2{color:var(--ink);text-align:center;font-size:clamp(1.7rem,3.4vw,2.4rem);line-height:1.15;font-weight:900;letter-spacing:-.01em;margin:0 0 1.4rem}
+.nr .card>p,.nr .card>ul,.nr .card>ol,.nr .card>h3{max-width:780px;margin-left:auto;margin-right:auto;font-size:1.05rem;line-height:1.7}
+.nr .card ol li::marker{color:var(--brand);font-weight:700}
+.nr .service-grid{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;margin:1.6rem 0}
+.nr .service-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.6rem;gap:.5rem;box-shadow:0 2px 10px rgba(0,0,0,.04);transition:transform .15s,box-shadow .15s,border-color .15s}
+.nr .service-card strong{font-size:1.15rem;font-weight:700;color:var(--brand-dark)}
+.nr .service-card span{font-size:.95rem;color:var(--muted)}
+.nr .service-card:hover{transform:translateY(-3px);border-color:var(--brand);box-shadow:0 10px 28px rgba(30,95,140,.15)}
+.nr table{max-width:820px;margin-left:auto;margin-right:auto;background:#fff;border-radius:14px;overflow:hidden}
+.nr th{background:var(--tint);color:var(--brand-dark)}
+.nr td:nth-child(2),.nr td:nth-child(3){font-size:1.2rem;font-weight:700;color:var(--brand-dark);white-space:nowrap}
+.nr .faq h3{color:var(--ink);font-size:1.08rem;font-weight:700}
+.nr .links a{color:var(--brand);font-weight:600}
+.nr .site-footer{background:var(--ink)}
+.nr .sticky-cta{background:var(--brand-dark)}
+@media(max-width:640px){.nr .hero{padding:3.2rem 0 2.8rem}.nr .button{width:100%}.nr .trust{flex-direction:column;align-items:stretch}.nr .card{padding:1.6rem 1.1rem;border-radius:16px}}
 </style>
 </body>
 </html>
