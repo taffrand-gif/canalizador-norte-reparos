@@ -38,8 +38,8 @@ SERV = [
      "Fuga de água escondida, humidade ou contador que não para: localizamos antes de abrir."),
     ("/instalacao-esquentadores", "Esquentadores e termoacumuladores",
      "Substituição e instalação de aparelhos elétricos e a gás, com a habilitação necessária."),
-    ("/instalacao-caldeiras", "Caldeiras e aquecimento",
-     "Instalação e manutenção de caldeiras e circuitos de aquecimento central."),
+    ("/camera-inspecao-canalizacao", "Inspeção com câmara",
+     "Vemos o interior da canalização e dos esgotos para encontrar a causa de uma obstrução ou de um mau cheiro."),
 ]
 
 # Apparence alignée sur ENR (2026-12-18) : classes cz-* + feuille ci-dessous, à la place des styles inline.
