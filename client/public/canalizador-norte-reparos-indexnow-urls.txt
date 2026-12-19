@@ -1203,7 +1203,6 @@ https://canalizador-norte-reparos.pt/canalizador-canalizacao-nova-lamego
 https://canalizador-norte-reparos.pt/canalizador-canalizacao-nova-lazarim
 https://canalizador-norte-reparos.pt/canalizador-canalizacao-nova-lixa
 https://canalizador-norte-reparos.pt/canalizador-canalizacao-nova-lordelo
-https://canalizador-norte-reparos.pt/canalizador-canalizacao-nova-macedo-de-cavaleiros
 https://canalizador-norte-reparos.pt/canalizador-canalizacao-nova-marco-de-canaveses
 https://canalizador-norte-reparos.pt/canalizador-canalizacao-nova-marialva
 https://canalizador-norte-reparos.pt/canalizador-canalizacao-nova-mesao-frio
@@ -2817,7 +2816,6 @@ https://canalizador-norte-reparos.pt/distritos/braganca
 https://canalizador-norte-reparos.pt/distritos/douro
 https://canalizador-norte-reparos.pt/distritos/tras-os-montes
 https://canalizador-norte-reparos.pt/distritos/vila-real
-https://canalizador-norte-reparos.pt/emergencia-canalizacao
 https://canalizador-norte-reparos.pt/empresa-canalizacao
 https://canalizador-norte-reparos.pt/entupimento-voltou-resolver-de-vez
 https://canalizador-norte-reparos.pt/equipa-certificacoes
@@ -4227,11 +4225,6 @@ https://canalizador-norte-reparos.pt/urgencia-canalizador-vila-pouca-de-aguiar
 https://canalizador-norte-reparos.pt/urgencia-canalizador-vila-real
 https://canalizador-norte-reparos.pt/urgencia-canalizador-vimioso
 https://canalizador-norte-reparos.pt/urgencia-canalizador-vinhais
-https://canalizador-norte-reparos.pt/urgencias/canalizacao-entupida-resolver
-https://canalizador-norte-reparos.pt/urgencias/esquentador-avariado-reparar
-https://canalizador-norte-reparos.pt/urgencias/fuga-agua-oculta-detetar
-https://canalizador-norte-reparos.pt/urgencias/picheleiro-braganca-urgente
-https://canalizador-norte-reparos.pt/urgencias/torneira-pinga-reparar
 https://canalizador-norte-reparos.pt/urgencias/wc-entupido-desentupir
 https://canalizador-norte-reparos.pt/urgencias-24h
 https://canalizador-norte-reparos.pt/zona-intervencao
@@ -4421,7 +4414,6 @@ https://canalizador-norte-reparos.pt/canalizador-uniao-das-freguesias-de-tavora-
 https://canalizador-norte-reparos.pt/canalizador-castaide
 https://canalizador-norte-reparos.pt/deteccao-fugas
 https://canalizador-norte-reparos.pt/relatorio-seguradora
-https://canalizador-norte-reparos.pt/desentupimento
 https://canalizador-norte-reparos.pt/substituicao-esquentadores
 https://canalizador-norte-reparos.pt/assistencia-redes
 https://canalizador-norte-reparos.pt/canalizador-gouveia-sao-simao

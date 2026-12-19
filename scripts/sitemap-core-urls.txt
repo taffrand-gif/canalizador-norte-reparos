@@ -29,7 +29,6 @@ https://canalizador-norte-reparos.pt/calculadora-de-preco
 https://canalizador-norte-reparos.pt/camera-inspecao-canalizacao
 https://canalizador-norte-reparos.pt/canalizacao-mirandela
 https://canalizador-norte-reparos.pt/canalizador-braganca
-https://canalizador-norte-reparos.pt/canalizador-canalizacao-nova-macedo-de-cavaleiros
 https://canalizador-norte-reparos.pt/canalizador-chaves
 https://canalizador-norte-reparos.pt/canalizador-distrito-de-braganca
 https://canalizador-norte-reparos.pt/canalizador-lamego
@@ -40,7 +39,6 @@ https://canalizador-norte-reparos.pt/canalizador-torre-moncorvo
 https://canalizador-norte-reparos.pt/canalizador-vila-flor
 https://canalizador-norte-reparos.pt/canalizador-vila-real
 https://canalizador-norte-reparos.pt/canalizador-vinhais
-https://canalizador-norte-reparos.pt/cano-rebentado
 https://canalizador-norte-reparos.pt/cano-rebentado-o-que-fazer
 https://canalizador-norte-reparos.pt/cheiro-esgoto-em-casa
 https://canalizador-norte-reparos.pt/cheiro-mau-canalizacao
@@ -75,13 +73,11 @@ https://canalizador-norte-reparos.pt/concelhos/vimioso
 https://canalizador-norte-reparos.pt/concelhos/vinhais
 https://canalizador-norte-reparos.pt/conta-agua-subiu-muito
 https://canalizador-norte-reparos.pt/contactos
-https://canalizador-norte-reparos.pt/desentupimento
 https://canalizador-norte-reparos.pt/detecao-fugas-sem-obras
 https://canalizador-norte-reparos.pt/distritos/braganca
 https://canalizador-norte-reparos.pt/distritos/douro
 https://canalizador-norte-reparos.pt/distritos/tras-os-montes
 https://canalizador-norte-reparos.pt/distritos/vila-real
-https://canalizador-norte-reparos.pt/emergencia-canalizacao
 https://canalizador-norte-reparos.pt/empresa-canalizacao
 https://canalizador-norte-reparos.pt/equipa
 https://canalizador-norte-reparos.pt/equipamento-recomendado
@@ -93,7 +89,6 @@ https://canalizador-norte-reparos.pt/garantia
 https://canalizador-norte-reparos.pt/glossario-canalizacao
 https://canalizador-norte-reparos.pt/guia-canalizacao
 https://canalizador-norte-reparos.pt/guia-completo-canalizacao-tras-os-montes
-https://canalizador-norte-reparos.pt/instalacao-caldeiras
 https://canalizador-norte-reparos.pt/instalacao-esquentadores
 https://canalizador-norte-reparos.pt/manutencao-canalizacao
 https://canalizador-norte-reparos.pt/perguntas-frequentes
@@ -115,10 +110,5 @@ https://canalizador-norte-reparos.pt/tuto/como-trocar-chuveiro
 https://canalizador-norte-reparos.pt/tuto/como-trocar-sifao
 https://canalizador-norte-reparos.pt/tuto/como-trocar-torneira
 https://canalizador-norte-reparos.pt/tuto/como-verificar-pressao-agua
-https://canalizador-norte-reparos.pt/urgencias/canalizacao-entupida-resolver
-https://canalizador-norte-reparos.pt/urgencias/esquentador-avariado-reparar
-https://canalizador-norte-reparos.pt/urgencias/fuga-agua-oculta-detetar
-https://canalizador-norte-reparos.pt/urgencias/picheleiro-braganca-urgente
-https://canalizador-norte-reparos.pt/urgencias/torneira-pinga-reparar
 https://canalizador-norte-reparos.pt/zona-intervencao
 https://canalizador-norte-reparos.pt/deteccao-fugas
