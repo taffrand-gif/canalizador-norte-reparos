@@ -4,7 +4,6 @@ import Footer from '@/components/Footer';
 import EmotionalHero from '@/components/EmotionalHero';
 import PainPointSection from '@/components/PainPointSection';
 import SolutionTimeline from '@/components/SolutionTimeline';
-import EmergencyTestimonials from '@/components/EmergencyTestimonials';
 import GuaranteeBox from '@/components/GuaranteeBox';
 import { ACTIVE_CONFIG } from '@/../../shared/serviceConfig';
 export default function CheiroMauCanalizacao() {
@@ -117,11 +116,6 @@ export default function CheiroMauCanalizacao() {
  icon: 'check'
  }
  ]}
- />
- <EmergencyTestimonials
- title="Testemunhos de Clientes"
- subtitle="Famílias que recuperaram o conforto e dignidade."
- testimonials={[]}
  />
  <GuaranteeBox
  title="Como Trabalhamos"

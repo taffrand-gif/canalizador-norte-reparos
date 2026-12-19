@@ -4,7 +4,6 @@ import Footer from '@/components/Footer';
 import EmotionalHero from '@/components/EmotionalHero';
 import PainPointSection from '@/components/PainPointSection';
 import SolutionTimeline from '@/components/SolutionTimeline';
-import EmergencyTestimonials from '@/components/EmergencyTestimonials';
 import GuaranteeBox from '@/components/GuaranteeBox';
 import { ACTIVE_CONFIG } from '@/../../shared/serviceConfig';
 export default function FugaAguaUrgente() {
@@ -125,11 +124,6 @@ export default function FugaAguaUrgente() {
  icon: 'check'
  }
  ]}
- />
- <EmergencyTestimonials
- title="Já Ajudámos Centenas em Situações Urgentes"
- subtitle="Pessoas reais, problemas reais, soluções reais. Leia o que dizem."
- testimonials={[]}
  />
  <GuaranteeBox
  title="Garantias Que Dão Paz de Espírito"
