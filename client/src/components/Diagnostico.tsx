@@ -164,7 +164,7 @@ export default function Diagnostico() {
  target="_blank"
  rel="noopener noreferrer"
  className="inline-flex items-center justify-center gap-2 text-white font-bold text-lg px-8 py-4 rounded-xl shadow-lg hover:shadow-xl transition-all"
- style={{ backgroundColor: '#25D366' }}
+ style={{ backgroundColor: '#15803d' }}
  >
  💬 Confirmar via WhatsApp
  </a>

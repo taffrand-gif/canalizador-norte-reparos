@@ -404,7 +404,7 @@ ${ldScripts}
     section[style*="linear-gradient"] .rounded-full { display: inline-flex; gap: .5rem; margin: 0; padding: .4rem 1.25rem; border-radius: 999px; background: #1E5F8C; font-size: .875rem; font-weight: 700; }
     section[style*="linear-gradient"] .bg-white\\/10 { display: inline-flex; gap: .75rem; padding: .75rem 1.5rem; border-radius: .5rem; background: rgba(255, 255, 255, .1); border: 1px solid rgba(255, 255, 255, .2); }
     section[style*="linear-gradient"] a.rounded-lg { display: inline-flex; gap: .5rem; margin: 0; min-height: 58px; padding: 0 2rem; border-radius: 14px; font-size: 1.15rem; font-weight: 900; text-decoration: none; background: #1E5F8C; color: #fff; box-shadow: 0 8px 24px rgba(0, 0, 0, .25); }
-    section[style*="linear-gradient"] a.bg-green-600 { background: #25d366; color: #062d16; }
+    section[style*="linear-gradient"] a.bg-green-600 { background: #15803d; color: #fff; }
     section[style*="linear-gradient"] svg { width: 20px; height: 20px; flex: none; }
   </style>
 </head>

@@ -56,7 +56,7 @@ if(saved==='granted'||saved==='denied'){update(saved);return}
 var b=document.createElement('div');b.id='rgpd-banner-cnr';b.setAttribute('role','dialog');b.setAttribute('aria-label','Consentimento de cookies');
 b.style.cssText='position:fixed;bottom:0;left:0;right:0;background:#1a1a2e;color:#fff;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;font:14px/1.4 -apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif;z-index:999999;box-shadow:0 -2px 10px rgba(0,0,0,.3)';
 b.innerHTML='<div style="flex:1;min-width:220px"><strong>Cookies e análise de utilização.</strong> Utilizamos cookies para analisar a utilização do site. Pode aceitar ou recusar. <a href="/politica-cookies" style="color:#7dd3fc">Política de cookies</a></div><div style="display:flex;gap:10px"><button id="rgpd-accept-cnr" type="button">Aceitar</button><button id="rgpd-reject-cnr" type="button">Recusar</button></div>';
-document.body.appendChild(b);['#rgpd-accept-cnr','#rgpd-reject-cnr'].forEach(function(sel,i){var x=b.querySelector(sel);x.style.cssText='background:#2193b0;color:#fff;border:0;padding:10px 18px;border-radius:6px;font-weight:700;cursor:pointer';x.addEventListener('click',function(){var v=i?'denied':'granted';try{localStorage.setItem(KEY,v)}catch(e){}update(v);b.remove()})})})();
+document.body.appendChild(b);['#rgpd-accept-cnr','#rgpd-reject-cnr'].forEach(function(sel,i){var x=b.querySelector(sel);x.style.cssText='background:#1E5F8C;color:#fff;border:0;padding:10px 18px;border-radius:6px;font-weight:700;cursor:pointer';x.addEventListener('click',function(){var v=i?'denied':'granted';try{localStorage.setItem(KEY,v)}catch(e){}update(v);b.remove()})})})();
 </script>
 
 </body></html>

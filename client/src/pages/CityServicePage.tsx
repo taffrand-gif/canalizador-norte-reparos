@@ -176,7 +176,7 @@ export default function CityServicePage() {
  <a
  href={`https://wa.me/${ACTIVE_CONFIG.whatsappNumber}?text=${encodeURIComponent(`Olá! Preciso de ${service.name} em ${city.name}. Podem fazer orçamento?`)}`}
  className="block w-full text-center text-white font-bold text-lg py-4 rounded-xl shadow-lg hover:shadow-xl transition-all"
- style={{ backgroundColor: '#25D366' }}
+ style={{ backgroundColor: '#15803d' }}
  >
  💬 estimativa indicativa A confirmar → Sem Compromisso
  </a>

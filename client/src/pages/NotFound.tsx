@@ -51,7 +51,7 @@ export default function NotFound() {
  href="https://wa.me/351928484451"
  target="_blank"
  rel="noopener"
- className="inline-flex items-center justify-center bg-[#25D366] hover:bg-[#1eb855] text-white px-6 py-2.5 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg"
+ className="inline-flex items-center justify-center bg-[#15803d] hover:bg-[#1eb855] text-white px-6 py-2.5 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg"
  >
  <MessageCircle className="w-4 h-4 mr-2" />
  WhatsApp
