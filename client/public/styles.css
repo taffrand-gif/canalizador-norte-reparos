@@ -57,14 +57,16 @@ h3{color:#144865;font-weight:700}
 .breadcrumb a{color:#1E5F8C}
 .footer{background:#16191D}
 .footer a{color:#BFDDF2}
-.footer a[style*="color:#2193b0"],.footer a[style*="color:#FF6B35"]{color:#BFDDF2!important}
-.footer [style*="background:#f5f5f5"] a[style*="color:#2193b0"]{color:#1E5F8C!important}
+.footer a[style*="color:#1E5F8C"],.footer a[style*="color:#FF6B35"]{color:#BFDDF2!important}
+.footer [style*="background:#f5f5f5"] a[style*="color:#1E5F8C"]{color:#1E5F8C!important}
 .footer [style*="background:#f5f5f5"] p{opacity:1}
 /* Gabarit blog : un seul fil d'Ariane, bouton d'appel flottant et barre mobile en bleu CNR (2026-12-19). */
 body:has(nav.breadcrumb) nav.breadcrumbs{display:none}
-a[href^="tel:"][style*="background:#2193b0"][style*="border-radius:50%"]{background:#1E5F8C!important}
+a[href^="tel:"][style*="background:#1E5F8C"][style*="border-radius:50%"]{background:#1E5F8C!important}
 .sticky-cta{background:linear-gradient(135deg,#1E5F8C,#144865)!important}
 .sticky-cta a:not(.wa){color:#1E5F8C!important}
+/* Encadré d'appel plein bleu CNR : titres en blanc (2026-12-19, ex-bleu-vert #2193b0). */
+section[style*="background: #1E5F8C"][style*="color: white"] :is(h2,h3){color:#fff}
 .cta-btn{background:#1E5F8C;border-radius:14px;box-shadow:0 8px 24px rgba(30,95,140,.25)}
 .cta-box{background:linear-gradient(135deg,#144865,#1E5F8C);border-radius:20px}
 .distance-box,.tip-box,blockquote{background:#EAF2F8;border-left-color:#1E5F8C;border-radius:14px}
@@ -82,6 +84,6 @@ a[href^="tel:"][style*="background:#2193b0"][style*="border-radius:50%"]{backgro
 
 /* Titres des encadrés CTA sur fond bleu foncé : blancs, lisibles (fix contraste 2026-12-19). */
 .cta-box h2,.cta-box h3{color:#fff}
-/* Encadrés CTA à fond clair en style inline (#2193b015) : texte sombre (fix contraste 2026-12-19). */
-.cta-box[style*="#2193b015"]{color:#16191D}
-.cta-box[style*="#2193b015"] h2,.cta-box[style*="#2193b015"] h3{color:#144865}
+/* Encadrés CTA à fond clair en style inline (#1E5F8C15) : texte sombre (fix contraste 2026-12-19). */
+.cta-box[style*="#1E5F8C15"]{color:#16191D}
+.cta-box[style*="#1E5F8C15"] h2,.cta-box[style*="#1E5F8C15"] h3{color:#144865}

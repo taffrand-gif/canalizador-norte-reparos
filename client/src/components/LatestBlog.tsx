@@ -35,7 +35,7 @@ export default function LatestBlog() {
  <a
  key={i}
  href={a.href}
- className="group bg-white rounded-xl border-2 border-gray-100 p-6 hover:border-[#2193b0] hover:shadow-lg transition-all flex flex-col"
+ className="group bg-white rounded-xl border-2 border-gray-100 p-6 hover:border-[#1E5F8C] hover:shadow-lg transition-all flex flex-col"
  >
  <div className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-[#0e7490]/10 text-[#0e7490] mb-4">
  <BookOpen className="w-5 h-5" />

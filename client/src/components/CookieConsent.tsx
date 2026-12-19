@@ -110,7 +110,7 @@ export default function CookieConsent() {
           type="button"
           onClick={handleAccept}
           style={{
-            background: '#2193b0',
+            background: '#1E5F8C',
             color: '#fff',
             border: 0,
             padding: '10px 18px',
@@ -127,7 +127,7 @@ export default function CookieConsent() {
           type="button"
           onClick={handleDecline}
           style={{
-            background: '#2193b0',
+            background: '#1E5F8C',
             color: '#fff',
             border: 0,
             padding: '10px 18px',

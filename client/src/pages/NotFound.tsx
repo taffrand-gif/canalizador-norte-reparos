@@ -42,7 +42,7 @@ export default function NotFound() {
  </Button>
  <a
  href="tel:+351928484451"
- className="inline-flex items-center justify-center bg-[#2193b0] hover:bg-[#197a92] text-white px-6 py-2.5 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg"
+ className="inline-flex items-center justify-center bg-[#1E5F8C] hover:bg-[#197a92] text-white px-6 py-2.5 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg"
  >
  <Phone className="w-4 h-4 mr-2" />
  928 484 451
