@@ -66,10 +66,6 @@
       {
        "href": "/concelhos/macedo-de-cavaleiros",
        "text": "Canalizador no Concelho de Macedo de Cavaleiros"
-      },
-      {
-       "href": "/canalizador-canalizacao-nova-macedo-de-cavaleiros",
-       "text": "Canalização nova em Macedo de Cavaleiros"
       }
      ]
     },
@@ -352,7 +348,7 @@
    "links": [
     {
      "href": "/arranjo-esquentadores",
-     "text": "Arranjo de Esquentadores e Caldeiras"
+     "text": "Arranjo de Esquentadores"
     },
     {
      "href": "/arranjo-fugas-agua",
@@ -367,16 +363,8 @@
      "text": "Baixa Pressão de Água em Casa: Causas e Soluções"
     },
     {
-     "href": "/urgencias/canalizacao-entupida-resolver",
-     "text": "Canalização Entupida? Resolvemos Disponível"
-    },
-    {
      "href": "/cano-rebentado-o-que-fazer",
      "text": "Cano Rebentado: O Que Fazer Imediatamente"
-    },
-    {
-     "href": "/cano-rebentado",
-     "text": "Cano Rebentado? Paramos a Inundação AGORA"
     },
     {
      "href": "/cheiro-mau-canalizacao",
@@ -419,20 +407,8 @@
      "text": "Deteção de fugas de água não destrutiva"
     },
     {
-     "href": "/emergencia-canalizacao",
-     "text": "Emergência Canalização: O Que Fazer"
-    },
-    {
-     "href": "/urgencias/esquentador-avariado-reparar",
-     "text": "Esquentador Avariado? Confirme a intervenção por telefone"
-    },
-    {
      "href": "/fuga-agua-entre-vizinhos",
      "text": "Fuga de Água Entre Vizinhos: Quem é Responsável?"
-    },
-    {
-     "href": "/urgencias/fuga-agua-oculta-detetar",
-     "text": "Fuga de Água Oculta? Confirme a intervenção por telefone"
     },
     {
      "href": "/fuga-agua-urgente",
@@ -441,10 +417,6 @@
     {
      "href": "/detecao-fugas-sem-obras",
      "text": "Fuga encastrada: pesquisa antes de abrir paredes ou pavimentos"
-    },
-    {
-     "href": "/urgencias/picheleiro-braganca-urgente",
-     "text": "Picheleiro Bragança? Confirme a intervenção por telefone"
     },
     {
      "href": "/blog/pressao-agua-baixa-causas",
@@ -457,10 +429,6 @@
     {
      "href": "/esquentador-avariado",
      "text": "Sem Água Quente? Chame-nos Agora"
-    },
-    {
-     "href": "/urgencias/torneira-pinga-reparar",
-     "text": "Torneira a Pingar? Confirme a intervenção por telefone"
     },
     {
      "href": "/urgencias/wc-entupido-desentupir",
@@ -650,10 +618,6 @@
      "text": "Câmara de Inspeção de Canalização CCTV"
     },
     {
-     "href": "/desentupimento",
-     "text": "Desentupimento com FlexShaft K9-102"
-    },
-    {
      "href": "/empresa-canalizacao",
      "text": "Empresa de Canalização Trás-os-Montes"
     },
@@ -672,10 +636,6 @@
     {
      "href": "/instalacao-esquentadores",
      "text": "Instalação de esquentadores em Trás-os-Montes"
-    },
-    {
-     "href": "/instalacao-caldeiras",
-     "text": "Instalação e substituição de caldeiras"
     },
     {
      "href": "/manutencao-canalizacao",
@@ -700,6 +660,6 @@
    ]
   }
  ],
- "count": 125,
+ "count": 115,
  "sans_ancre": []
 }
