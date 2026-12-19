@@ -60,6 +60,11 @@ h3{color:#144865;font-weight:700}
 .footer a[style*="color:#2193b0"],.footer a[style*="color:#FF6B35"]{color:#BFDDF2!important}
 .footer [style*="background:#f5f5f5"] a[style*="color:#2193b0"]{color:#1E5F8C!important}
 .footer [style*="background:#f5f5f5"] p{opacity:1}
+/* Gabarit blog : un seul fil d'Ariane, bouton d'appel flottant et barre mobile en bleu CNR (2026-12-19). */
+body:has(nav.breadcrumb) nav.breadcrumbs{display:none}
+a[href^="tel:"][style*="background:#2193b0"][style*="border-radius:50%"]{background:#1E5F8C!important}
+.sticky-cta{background:linear-gradient(135deg,#1E5F8C,#144865)!important}
+.sticky-cta a:not(.wa){color:#1E5F8C!important}
 .cta-btn{background:#1E5F8C;border-radius:14px;box-shadow:0 8px 24px rgba(30,95,140,.25)}
 .cta-box{background:linear-gradient(135deg,#144865,#1E5F8C);border-radius:20px}
 .distance-box,.tip-box,blockquote{background:#EAF2F8;border-left-color:#1E5F8C;border-radius:14px}
