@@ -57,6 +57,9 @@ h3{color:#144865;font-weight:700}
 .breadcrumb a{color:#1E5F8C}
 .footer{background:#16191D}
 .footer a{color:#BFDDF2}
+.footer a[style*="color:#2193b0"],.footer a[style*="color:#FF6B35"]{color:#BFDDF2!important}
+.footer [style*="background:#f5f5f5"] a[style*="color:#2193b0"]{color:#1E5F8C!important}
+.footer [style*="background:#f5f5f5"] p{opacity:1}
 .cta-btn{background:#1E5F8C;border-radius:14px;box-shadow:0 8px 24px rgba(30,95,140,.25)}
 .cta-box{background:linear-gradient(135deg,#144865,#1E5F8C);border-radius:20px}
 .distance-box,.tip-box,blockquote{background:#EAF2F8;border-left-color:#1E5F8C;border-radius:14px}
