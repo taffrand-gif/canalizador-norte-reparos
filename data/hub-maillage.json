@@ -626,10 +626,6 @@
      "text": "Faq"
     },
     {
-     "href": "/galeria",
-     "text": "Galeria de Trabalhos"
-    },
-    {
      "href": "/garantia",
      "text": "Garantia, Seguros e Certificações"
     },
@@ -660,6 +656,6 @@
    ]
   }
  ],
- "count": 115,
+ "count": 114,
  "sans_ancre": []
 }
