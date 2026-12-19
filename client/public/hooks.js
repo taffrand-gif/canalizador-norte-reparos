@@ -56,7 +56,7 @@
  widget.style.color = 'white';
  widget.innerHTML = '🟢 Disponível 24h/7 dias • Orçamento por escrito | <a href="tel:+351' + PHONE + '" style="color:white;text-decoration:underline">Ligar: ' + PHONE.replace(/(\d{3})(\d{3})(\d{3})/, '$1 $2 $3') + '</a>';
  } else {
- widget.style.background = 'linear-gradient(90deg,#e65100,#f57c00)';
+ widget.style.background = 'linear-gradient(90deg,#1E5F8C,#144865)';
  widget.style.color = 'white';
  widget.innerHTML = '🟡 Urgência noturna — 100 €/h e deslocação 50 € | <a href="tel:+351' + PHONE + '" style="color:white;text-decoration:underline">Ligar: ' + PHONE.replace(/(\d{3})(\d{3})(\d{3})/, '$1 $2 $3') + '</a>';
  }
