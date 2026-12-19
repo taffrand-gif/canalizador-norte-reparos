@@ -79,7 +79,7 @@ const relatedSection = (links) => section('Onde continuar?', `<ul class="links">
 
 const commonRelated = [
   ['/instalacao-esquentadores', 'Instalação de esquentadores'],
-  ['/instalacao-caldeiras', 'Instalação e substituição de caldeiras'],
+  ['/deteccao-fugas', 'Deteção de fugas de água'],
   ['/manutencao-canalizacao', 'Manutenção de canalização'],
   ['/contactos', 'Contactos e pedido de orçamento']
 ];
@@ -211,7 +211,7 @@ const pages = [
       { q: 'O equipamento está incluído no preço?', a: 'O orçamento por escrito apresenta o âmbito e os valores aplicáveis. O modelo e as condições são definidos antes da intervenção, para que saiba o que está a contratar.' }
     ],
     related: [
-      ['/instalacao-caldeiras', 'Instalação e substituição de caldeiras'],
+      ['/arranjo-esquentadores', 'Arranjo de esquentadores'],
       ['/manutencao-canalizacao', 'Manutenção de esquentadores e canalização'],
       ['/transparence-prix', 'Tabela de preços e condições'],
       ...commonRelated.slice(2)
@@ -448,7 +448,7 @@ const pages = [
     ],
     related: [
       ['/instalacao-esquentadores', 'Instalação de esquentadores'],
-      ['/instalacao-caldeiras', 'Instalação e substituição de caldeiras'],
+      ['/deteccao-fugas', 'Deteção de fugas de água'],
       ['/transparence-prix', 'Tabela de preços e condições'],
       ...commonRelated.slice(2)
     ]
@@ -510,23 +510,23 @@ const pages = [
     file: 'sobre.html',
     path: '/sobre',
     title: 'Sobre a Norte Reparos | Canalização em Trás-os-Montes',
-    description: 'Conheça a Norte Reparos: equipa de canalização em Trás-os-Montes, dedicada a instalação, remodelação e manutenção em Trás-os-Montes.',
+    description: 'Conheça a Norte Reparos: equipa de canalização em Trás-os-Montes, especializada em deteção de fugas e danos por água.',
     h1: 'Sobre a Norte Reparos',
-    answer: 'A Norte Reparos é uma equipa de canalização em Trás-os-Montes, dedicada a instalação, remodelação e manutenção em Trás-os-Montes. O trabalho é planeado, o âmbito é confirmado por escrito e os valores são TTC. Falamos português europeu e trabalhamos em Portugal.',
+    answer: 'A Norte Reparos é uma equipa de canalização em Trás-os-Montes, especializada em deteção de fugas e danos por água. O trabalho é planeado, o âmbito é confirmado por escrito e os valores são TTC. Falamos português europeu e trabalhamos em Portugal.',
     serviceName: 'Canalização em Trás-os-Montes',
     serviceType: 'Canalização',
     sections: [
       section('Quem somos?', `
-        <p>Somos uma equipa de canalização dedicada a trabalhos planeados: instalação, remodelação e manutenção. A área de trabalho é Trás-os-Montes e os pedidos são organizados por telefone e WhatsApp.</p>
+        <p>Somos uma equipa de canalização dedicada a trabalhos planeados: deteção de fugas, inspeção de canalização e esquentadores. A área de trabalho é Trás-os-Montes e os pedidos são organizados por telefone e WhatsApp.</p>
         <p>O nosso foco são as habitações e os pequenos espaços de Trás-os-Montes. Cada pedido é avaliado antes de ser marcado, para que o âmbito e as condições fiquem claros.</p>
         <p>Não publicamos uma morada de atendimento ao público. A cobertura é confirmada no contacto.</p>
       `),
       section('O que fazemos?', `
         <p>O trabalho organiza-se em três áreas de canalização. Cada uma tem um processo próprio, mas todas seguem a mesma lógica: avaliar, definir o âmbito e confirmar por escrito.</p>
         ${ul([
-          '<a href="/instalacao-esquentadores">Instalação de esquentadores</a> elétricos e a gás.',
-          '<a href="/instalacao-caldeiras">Instalação e substituição de caldeiras</a>.',
-          '<a href="/manutencao-canalizacao">Manutenção de canalização</a> preventiva e corretiva.'
+          '<a href="/deteccao-fugas">Deteção de fugas de água</a> não destrutiva, infiltrações e danos por água.',
+          '<a href="/camera-inspecao-canalizacao">Inspeção de canalização com câmara</a>.',
+          '<a href="/instalacao-esquentadores">Esquentadores</a> elétricos e a gás, com a habilitação necessária.'
         ])}
         <p>A parte elétrica é executada por profissionais habilitados para essa especialidade. A nossa intervenção concentra-se na canalização e nos esgotos.</p>
       `),
@@ -576,9 +576,9 @@ const pages = [
     file: 'perguntas-frequentes.html',
     path: '/perguntas-frequentes',
     title: 'Perguntas frequentes sobre canalização | Norte Reparos',
-    description: 'Respostas sobre instalação, remodelação e manutenção de canalização em Trás-os-Montes: preços TTC, orçamento por escrito, zona de intervenção e garantias.',
+    description: 'Respostas sobre deteção de fugas, danos por água e canalização em Trás-os-Montes: preços TTC, orçamento por escrito, zona de intervenção e garantias.',
     h1: 'Perguntas frequentes sobre canalização',
-    answer: 'Reunimos as perguntas mais comuns sobre instalação, remodelação e manutenção de canalização em Trás-os-Montes. As respostas explicam o processo, os preços TTC, a zona de intervenção e o que precisa de enviar para receber um orçamento por escrito com o âmbito definido.',
+    answer: 'Reunimos as perguntas mais comuns sobre deteção de fugas, danos por água e canalização em Trás-os-Montes. As respostas explicam o processo, os preços TTC, a zona de intervenção e o que precisa de enviar para receber um orçamento por escrito com o âmbito definido.',
     serviceName: 'Canalização em Trás-os-Montes',
     serviceType: 'Canalização',
     sections: [
@@ -641,7 +641,7 @@ const pages = [
         <p>Quanto mais claro for o pedido, mais rápida é a preparação do orçamento. Não precisa de ter tudo no primeiro contacto.</p>
         ${ul([
           'Localidade, freguesia e código postal.',
-          'Tipo de trabalho: instalação, substituição, remodelação ou manutenção.',
+          'Tipo de problema: fuga, humidade, infiltração, obstrução ou esquentador.',
           'Fotografias do espaço e do equipamento existente.',
           'Medidas, planta ou desenho dos pontos de água, quando existirem.',
           'Descrição do problema e há quanto tempo o observa.'
