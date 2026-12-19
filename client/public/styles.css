@@ -57,7 +57,7 @@ h3{color:#144865;font-weight:700}
 .breadcrumb a{color:#1E5F8C}
 .footer{background:#16191D}
 .footer a{color:#BFDDF2}
-.footer a[style*="color:#1E5F8C"],.footer a[style*="color:#FF6B35"]{color:#BFDDF2!important}
+.footer a[style*="color:#1E5F8C"],.footer a[style*="color:#C2410C"]{color:#BFDDF2!important}
 .footer [style*="background:#f5f5f5"] a[style*="color:#1E5F8C"]{color:#1E5F8C!important}
 .footer [style*="background:#f5f5f5"] p{opacity:1}
 /* Gabarit blog : un seul fil d'Ariane, bouton d'appel flottant et barre mobile en bleu CNR (2026-12-19). */
