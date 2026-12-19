@@ -21,8 +21,8 @@ PAGES = {
         "aria": "Pedir deteção de fugas",
         "h2": "Pedir deteção de fugas",
         "p": (
-            "Localizamos a origem da fuga sem demolir: câmara endoscópica, detetor de humidade e "
-            "corante fluorescente quando ajuda ao diagnóstico. O trabalho é feito pela nossa equipa."
+            "Localizamos a origem da fuga antes de abrir: ROLeak, fluoresceína, câmara endoscópica e "
+            "câmara térmica, conforme o caso. O trabalho é feito pela nossa equipa."
         ),
         "note": "O valor final depende da origem da fuga e do acesso à canalização. Orçamento por escrito antes de qualquer intervenção.",
     },
