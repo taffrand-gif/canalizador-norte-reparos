@@ -17,7 +17,7 @@ export default function ArranjacaoFugasAgua() {
  const serviceSchema = {
  "@context": "https://schema.org", "@type": "Service",
  "name": "Arranjo de Fugas de Água", "provider": { "@type": "Plumber", "name": "Norte Reparos", "telephone": ACTIVE_CONFIG.phone },
- "areaServed": [{ "@type": "AdministrativeArea", "name": "Trás-os-Montes" }, { "@type": "AdministrativeArea", "name": "Beira Interior Norte" }],
+ "areaServed": [{ "@type": "AdministrativeArea", "name": "Trás-os-Montes" }],
  "description": "Serviço profissional de deteção e arranjo de fugas de água em Trás-os-Montes."
  };
  return (

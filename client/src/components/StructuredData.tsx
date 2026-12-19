@@ -62,10 +62,6 @@ export default function StructuredData() {
  "name": "Trás-os-Montes"
  },
  {
- "@type": "AdministrativeArea",
- "name": "Beira Interior Norte"
- },
- {
  "@type": "City",
  "name": detectedCity,
  "containedInPlace": {

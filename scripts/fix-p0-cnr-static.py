@@ -149,8 +149,7 @@ EXACT = [
 ]
 
 # JSON-LD geo: no coordinates, no radius (Filipe 2026-12-08). areaServed becomes named areas.
-AREA_SERVED = ('"areaServed":[{"@type":"AdministrativeArea","name":"Trás-os-Montes"},'
-               '{"@type":"AdministrativeArea","name":"Beira Interior Norte"}]')
+AREA_SERVED = '"areaServed":[{"@type":"AdministrativeArea","name":"Trás-os-Montes"}]'
 GEO_CIRCLE_RX = re.compile(r'"areaServed"\s*:\s*\{\s*"@type"\s*:\s*"GeoCircle"\s*,\s*"geoMidpoint"\s*:\s*\{[^{}]*\}'
                            r'\s*,\s*"geoRadius"\s*:\s*"?\d+"?\s*\}')
 GEO_AFTER_RX = re.compile(r',\s*"geo"\s*:\s*\{\s*"@type"\s*:\s*"GeoCoordinates"[^{}]*\}')

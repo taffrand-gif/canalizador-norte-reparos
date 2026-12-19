@@ -19,7 +19,7 @@
  "Sa 09:00-13:00"
  ],
  "priceRange":"€€",
- "areaServed":[{"@type":"AdministrativeArea","name":"Trás-os-Montes"},{"@type":"AdministrativeArea","name":"Beira Interior Norte"}],
+ "areaServed":[{"@type":"AdministrativeArea","name":"Trás-os-Montes"}],
  "sameAs": [
  "https://www.facebook.com/canalizador-norte-reparos.pt",
  "https://www.instagram.com/canalizador-norte-reparos.pt"
