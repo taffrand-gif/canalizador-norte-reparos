@@ -89,52 +89,74 @@ const pages = [
     slug: 'home',
     file: 'home.html',
     path: '/',
-    title: 'Canalizador de instalação e remodelação em Trás-os-Montes | Norte Reparos',
-    description: 'Canalização de instalação, remodelação e manutenção em Trás-os-Montes. Esquentadores, caldeiras, casas de banho e redes de água e esgoto. Orçamento por escrito.',
-    h1: 'Canalizador de instalação e remodelação em Trás-os-Montes',
-    answer: 'A Norte Reparos é uma equipa de canalização dedicada a instalação, remodelação e manutenção em Trás-os-Montes. Trabalhamos com esquentadores, caldeiras, casas de banho e redes de água e esgoto. O âmbito e o preço são confirmados por escrito antes de qualquer intervenção.',
-    serviceName: 'Instalação, remodelação e manutenção de canalização',
-    serviceType: 'Canalização',
+    title: 'Deteção de fugas e danos por água em Trás-os-Montes | Norte Reparos',
+    description: 'Deteção de fugas não destrutiva, infiltrações e danos por água em Trás-os-Montes. ROLeak, fluoresceína, câmara endoscópica e câmara térmica. Orçamento por escrito.',
+    eyebrow: 'Canalizador especializado em deteção de fugas',
+    h1: 'Deteção de fugas e danos por água em Trás-os-Montes',
+    answer: 'Somos uma equipa de canalização especializada em encontrar a origem de fugas de água, infiltrações e humidade. Usamos ROLeak, fluoresceína, câmara endoscópica e câmara térmica, conforme o caso, para localizar o problema antes de abrir paredes ou pavimentos. O orçamento é confirmado por escrito antes de qualquer intervenção.',
+    serviceName: 'Deteção de fugas de água e diagnóstico de danos por água',
+    serviceType: 'Deteção de fugas não destrutiva',
     sections: [
-      section('O que fazemos?', `
-        <p>Organizamos o trabalho em três frentes. Cada pedido começa por uma conversa sobre o que precisa de ser instalado, substituído ou corrigido.</p>
+      section('Em que situações podemos ajudar?', `
+        <p>Trabalhamos sobretudo quando há água onde não devia haver e ninguém sabe de onde vem.</p>
         <div class="service-grid">
-          <a class="service-card" href="/instalacao-esquentadores"><strong>Esquentadores</strong><span>Instalação e substituição de esquentadores elétricos e a gás.</span></a>
-          <a class="service-card" href="/instalacao-caldeiras"><strong>Caldeiras</strong><span>Instalação e substituição com avaliação do local e da evacuação de fumos.</span></a>
-          <a class="service-card" href="/manutencao-canalizacao"><strong>Manutenção</strong><span>Diagnóstico, prevenção e correção de problemas de canalização.</span></a>
+          <a class="service-card" href="/deteccao-fugas"><strong>Fugas encastradas ou visíveis</strong><span>Tubagens dentro de paredes e pavimentos, ou à vista: localizamos a fuga antes de abrir.</span></a>
+          <a class="service-card" href="/deteccao-fugas"><strong>Danos por água e infiltrações</strong><span>Manchas, humidade, tetos molhados ou água entre vizinhos: procuramos a origem.</span></a>
+          <a class="service-card" href="/camera-inspecao-canalizacao"><strong>Canalização obstruída</strong><span>Inspeção com câmara endoscópica para ver o interior do tubo e o ponto do problema.</span></a>
         </div>
-        <p>Para uma urgência ativa, como uma fuga ou um entupimento, o percurso é diferente: primeiro confirmamos a situação por telefone e depois indicamos a melhor forma de avançar.</p>
+        <p>Sinais frequentes: a conta da água subiu sem explicação, o contador gira com as torneiras fechadas, a pressão desce, aparece uma mancha que cresce ou um cheiro a humidade que não desaparece.</p>
+      `),
+      section('Que tecnologias utilizamos?', `
+        <p>Cada método responde a uma situação diferente. Escolhemos o que faz sentido para o seu caso; nem todos são usados em todas as intervenções.</p>
+        ${ul([
+          '<strong>ROLeak Aqua 3 Plus com microfone de solo:</strong> deteção acústica do ruído de uma fuga em tubagens sob pressão, através do pavimento ou da parede.',
+          '<strong>Fluoresceína:</strong> corante fluorescente que segue o caminho da água e ajuda a confirmar de onde vem uma infiltração; com luz UV quando é pertinente.',
+          '<strong>Câmara endoscópica:</strong> inspeção visual do interior de tubagens e esgotos, para ver fissuras, obstruções ou ligações defeituosas.',
+          '<strong>Câmara térmica:</strong> mostra diferenças de temperatura em paredes e pavimentos, úteis para seguir uma tubagem de água quente ou uma zona húmida.',
+          '<strong>Detetor de humidade:</strong> mede a humidade dos materiais e delimita a zona afetada.'
+        ])}
+        <p>Os resultados dependem da instalação, dos materiais e do acesso. Explicamos sempre o que foi possível confirmar e o que continua por confirmar.</p>
       `),
       section('Como trabalhamos?', `
         ${ol([
-          'Ouvimos o pedido e confirmamos a localidade, o tipo de trabalho e o estado atual da instalação.',
-          'Pedimos fotografias, medidas ou plantas quando ajudam a compreender o espaço.',
-          'Definimos o âmbito e apresentamos um orçamento por escrito antes de qualquer intervenção.',
-          'Executamos o trabalho combinado e testamos os pontos de água, os esgotos e os equipamentos instalados.'
+          'Ouvimos a descrição do problema e pedimos fotografias das manchas, do contador ou da zona afetada.',
+          'Indicamos os valores e confirmamos por escrito o âmbito da deteção antes de qualquer intervenção.',
+          'No local, combinamos os métodos adequados para localizar a origem da fuga ou da infiltração.',
+          'Explicamos o que encontrámos e, se for preciso reparar, apresentamos o orçamento da reparação por escrito.'
         ])}
-        <p>O objetivo é que saiba o que vai ser feito, como e por que valor antes de começar. Não avançamos com trabalhos que não estejam definidos no orçamento.</p>
+        <p>O objetivo é abrir apenas onde é necessário, depois de localizar o problema.</p>
+      `),
+      section('Recebe um relatório para a seguradora?', `
+        <p>Sim. No fim da deteção, entregamos um relatório escrito da deteção, que pode apresentar à sua seguradora. O relatório descreve o que foi verificado e o que foi encontrado.</p>
+        <p>A decisão de cobertura cabe sempre à seguradora, de acordo com a sua apólice.</p>
       `),
       priceSection(),
-      zonesSection('Trabalhamos em toda a região de Trás-os-Montes e recebemos pedidos dentro da cobertura definida.'),
+      zonesSection('Trabalhamos em Trás-os-Montes e recebemos pedidos de deteção de fugas dentro da cobertura definida.'),
       section('Porque escolher a Norte Reparos?', `
         ${ul([
-          'Orçamento por escrito antes da intervenção.',
+          'Especialização em deteção de fugas, infiltrações e danos por água.',
+          'Equipamento próprio: ROLeak, fluoresceína, câmara endoscópica e câmara térmica.',
+          'Orçamento por escrito antes de qualquer intervenção, sem surpresas na fatura.',
           'Preços TTC, com IVA incluído, sem zonas de preço nem preço ao quilómetro.',
-          'Equipa com habilitação necessária para intervenções em esquentadores a gás.',
-          'Seguro de responsabilidade civil profissional até 50.000 €.',
-          'Nos equipamentos, aplica-se a garantia do fabricante.'
+          'Seguro de responsabilidade civil profissional até 50.000 €.'
         ])}
-        <p>O trabalho é planeado e comunicado. Se o âmbito mudar durante a intervenção, explicamos a razão e só avançamos com a sua autorização.</p>
       `)
     ],
     faqs: [
-      { q: 'Quanto custa uma intervenção?', a: 'Em dias úteis, entre as 09:00 e as 18:00, a mão de obra é de 70 €/hora e a deslocação de 30 €. À noite, aos fins de semana e feriados, a mão de obra é de 100 €/hora e a deslocação de 50 €. Os valores são TTC, com IVA incluído. A hora começada é devida.' },
-      { q: 'Como peço um orçamento?', a: 'Ligue para 928 484 451 ou envie uma mensagem por WhatsApp. Indique a localidade, o tipo de trabalho e envie fotografias, medidas ou plantas quando existirem. O orçamento é confirmado por escrito antes da intervenção.' },
-      { q: 'Que zonas cobre?', a: 'A área de trabalho é Trás-os-Montes. A disponibilidade é confirmada conforme a localização e a situação operacional.' },
-      { q: 'Fazem intervenções em esquentadores a gás?', a: 'Sim. A nossa equipa realiza intervenções em esquentadores elétricos e a gás, com a habilitação necessária. A avaliação prévia do local e da evacuação de gases faz parte do processo.' },
-      { q: 'Os valores incluem IVA?', a: 'Sim. Todos os valores indicados são TTC, com IVA incluído. O orçamento por escrito apresenta o âmbito e os valores aplicáveis antes de qualquer intervenção.' }
+      { q: 'Como sei se tenho uma fuga de água escondida?', a: 'Feche todas as torneiras e observe o contador. Se continuar a rodar, há provavelmente uma fuga. Outros sinais são uma conta da água invulgarmente alta, manchas de humidade que crescem ou a pressão que desce sem motivo.' },
+      { q: 'É preciso partir paredes para encontrar a fuga?', a: 'Primeiro localizamos a fuga com os métodos adequados ao caso, como o ROLeak, a fluoresceína ou a câmara térmica. Só depois se abre, no ponto identificado, se a reparação o exigir.' },
+      { q: 'Quanto custa uma deteção de fugas?', a: 'Em dias úteis, entre as 09:00 e as 18:00, a mão de obra é de 70 €/hora e a deslocação de 30 €. À noite, aos fins de semana e feriados, a mão de obra é de 100 €/hora e a deslocação de 50 €. Os valores são TTC, com IVA incluído. A hora começada é devida.' },
+      { q: 'Entregam relatório para o seguro?', a: 'Sim. Entregamos um relatório escrito da deteção, que pode apresentar à sua seguradora. A decisão de cobertura cabe à seguradora.' },
+      { q: 'Têm uma urgência com água a correr?', a: 'Feche a torneira de segurança geral e ligue para 928 484 451. Confirmamos a situação por telefone e indicamos a melhor forma de avançar.' }
     ],
-    related: commonRelated
+    related: [
+      ['/deteccao-fugas', 'Deteção de fugas de água não destrutiva'],
+      ['/camera-inspecao-canalizacao', 'Inspeção de canalização com câmara'],
+      ['/fuga-agua-entre-vizinhos', 'Fuga de água entre vizinhos'],
+      ['/conta-agua-subiu-muito', 'A conta da água subiu muito?'],
+      ['/precos', 'Preços'],
+      ['/contactos', 'Contactos e pedido de orçamento']
+    ]
   },
   {
     slug: 'instalacao-esquentadores',
@@ -884,6 +906,7 @@ function render(page, tracking) {
       <div class="wrap header-inner">
         <a class="brand" href="/" aria-label="Norte Reparos — página inicial"><span class="brand-mark">NR</span><span>Norte Reparos<small>Canalização · Trás-os-Montes</small></span></a>
         <nav aria-label="Navegação principal">
+          <a href="/deteccao-fugas">Deteção de fugas</a>
           <a href="/instalacao-esquentadores">Esquentadores</a>
           <a href="/instalacao-caldeiras">Caldeiras</a>
           <a href="/manutencao-canalizacao">Manutenção</a>
@@ -895,7 +918,7 @@ function render(page, tracking) {
   const hero = `
     <section class="hero">
       <div class="wrap">
-        <p class="eyebrow">Instalação · Manutenção</p>
+        <p class="eyebrow">${esc(page.eyebrow || 'Instalação · Manutenção')}</p>
         <h1>${esc(page.h1)}</h1>
         <p class="answer">${esc(page.answer)}</p>
         <div class="cta-row">
