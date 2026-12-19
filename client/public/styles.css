@@ -70,3 +70,9 @@ h3{color:#144865;font-weight:700}
 @media(max-width:768px){.header{padding:2.6rem 1rem 2.2rem}.content{margin:1rem .6rem;padding:1.6rem 1.1rem;border-radius:16px}}
 /* H1 sur en-tête sombre en style inline (dégradé) : texte blanc, lisible (fix contraste 2026-12-18). */
 [style*="linear-gradient"] h1{color:#fff}
+
+/* Titres des encadrés CTA sur fond bleu foncé : blancs, lisibles (fix contraste 2026-12-19). */
+.cta-box h2,.cta-box h3{color:#fff}
+/* Encadrés CTA à fond clair en style inline (#2193b015) : texte sombre (fix contraste 2026-12-19). */
+.cta-box[style*="#2193b015"]{color:#16191D}
+.cta-box[style*="#2193b015"] h2,.cta-box[style*="#2193b015"] h3{color:#144865}
