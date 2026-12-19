@@ -105,10 +105,6 @@ export default function TransparencePrix() {
  answer: "Não. Dias úteis (9h–18h): mão de obra 70 €/hora e deslocação 30 €. Noite (18h–9h), fins de semana e feriados: 100 €/hora e deslocação 50 €. É cobrado uma única vez por intervenção, mesmo que demore vários dias."
  },
  {
- question: "Oferecem desconto para clientes regulares?",
- answer: "Sim. Clientes que nos chamam 3+ vezes por ano recebem 10% de desconto em todas as intervenções seguintes. Condomínios e empresas têm condições especiais com contratos de manutenção preventiva. Contacte-nos para saber mais."
- },
- {
  question: "O que acontece se não ficar satisfeito?",
  answer: "Explicamos a causa observada e o trabalho feito. Orçamento por escrito antes de qualquer intervenção, sem surpresas na fatura."
  },
