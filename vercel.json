@@ -1697,6 +1697,676 @@
   ],
   "redirects": [
     {
+      "source": "/busca-de-fuga-alfandega-da-fe",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-alfandega-da-fe.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-alijo",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-alijo.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-almendra",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-almendra.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-argozelo",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-argozelo.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-armamar",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-armamar.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-boticas",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-boticas.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-braganca",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-braganca.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-britiande",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-britiande.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-cambres",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-cambres.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-carrazeda-de-ansiaes",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-carrazeda-de-ansiaes.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-carrazedo-de-montenegro",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-carrazedo-de-montenegro.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-cedovim",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-cedovim.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-chaves",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-chaves.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-cumieira",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-cumieira.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-ervedosa-do-douro",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-ervedosa-do-douro.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-favaios",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-favaios.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-figueira-de-castelo-rodrigo",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-figueira-de-castelo-rodrigo.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-freixo-de-espada-a-cinta",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-freixo-de-espada-a-cinta.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-freixo-de-numao",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-freixo-de-numao.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-izeda",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-izeda.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-lalim",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-lalim.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-lamego",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-lamego.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-lazarim",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-lazarim.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-lordelo",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-lordelo.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-macedo-de-cavaleiros",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-macedo-de-cavaleiros.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-marialva",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-marialva.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-mesao-frio",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-mesao-frio.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-miranda-do-douro",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-miranda-do-douro.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-mirandela",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-mirandela.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-mogadouro",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-mogadouro.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-mondim-da-beira",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-mondim-da-beira.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-montalegre",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-montalegre.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-moucos",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-moucos.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-murca",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-murca.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-pedras-salgadas",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-pedras-salgadas.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-penedono",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-penedono.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-peso-da-regua",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-peso-da-regua.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-pinhao",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-pinhao.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-ribeira-de-pena",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-ribeira-de-pena.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-sabrosa",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-sabrosa.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-salzedas",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-salzedas.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-sanfins-do-douro",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-sanfins-do-douro.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-santa-marta-de-penaguiao",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-santa-marta-de-penaguiao.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-santo-estevao",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-santo-estevao.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-sao-cosmado",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-sao-cosmado.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-sao-joao-da-pesqueira",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-sao-joao-da-pesqueira.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-sao-joao-de-tarouca",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-sao-joao-de-tarouca.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-sao-martinho-de-anta",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-sao-martinho-de-anta.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-sendim",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-sendim.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-sernancelhe",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-sernancelhe.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-tabuaco",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-tabuaco.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-tarouca",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-tarouca.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-torre-de-dona-chama",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-torre-de-dona-chama.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-torre-de-moncorvo",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-torre-de-moncorvo.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-trevoes",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-trevoes.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-valdigem",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-valdigem.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-valpacos",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-valpacos.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-vidago",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-vidago.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-vila-flor",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-vila-flor.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-vila-franca-das-naves",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-vila-franca-das-naves.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-vila-nova-de-foz-coa",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-vila-nova-de-foz-coa.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-vila-pouca-de-aguiar",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-vila-pouca-de-aguiar.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-vila-real",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-vila-real.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-vilar-de-macada",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-vilar-de-macada.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-vilarandelo",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-vilarandelo.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-vimioso",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-vimioso.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-vinhais",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
+      "source": "/busca-de-fuga-vinhais.html",
+      "destination": "/deteccao-fugas",
+      "statusCode": 301
+    },
+    {
       "source": "/testemunhos",
       "destination": "/sobre",
       "statusCode": 301
