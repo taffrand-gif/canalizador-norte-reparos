@@ -32,8 +32,6 @@ ORC = "orçamento por escrito antes de qualquer intervenção, sem surpresas na 
 DISP = "A disponibilidade é confirmada conforme a localização e a situação operacional."
 
 SERV = [
-    ("/desentupimento", "Desentupimento",
-     "Sanitas, lava-loiças, ralos e esgotos entupidos: desobstrução conforme o diagnóstico."),
     ("/deteccao-fugas", "Deteção de fugas",
      "Fuga de água escondida, humidade ou contador que não para: localizamos antes de abrir."),
     ("/instalacao-esquentadores", "Esquentadores e termoacumuladores",
