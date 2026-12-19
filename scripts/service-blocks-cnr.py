@@ -57,7 +57,7 @@ PAGES = {
 
 
 def block(cfg):
-    return f"""<section {MARKER} aria-label="{cfg['aria']}" style="background:linear-gradient(135deg,#eff6ff 0%,#dbeafe 100%);border:2px solid #dc2626;border-radius:10px;padding:22px 24px;margin:24px 0 28px 0;">
+    return f"""<section {MARKER} aria-label="{cfg['aria']}" style="background:linear-gradient(135deg,#eff6ff 0%,#dbeafe 100%);border:2px solid #1E5F8C;border-radius:10px;padding:22px 24px;margin:24px 0 28px 0;">
 <h2 style="margin-top:0;border-bottom:none;padding-bottom:0;font-size:1.3rem;">{cfg['h2']}</h2>
 <p style="margin-bottom:10px;">{cfg['p']}</p>
 <p style="font-size:1.15rem;font-weight:700;color:#1e40af;margin:6px 0 4px 0;">{PRICE}</p>
