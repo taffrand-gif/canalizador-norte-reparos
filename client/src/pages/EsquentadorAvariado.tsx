@@ -4,7 +4,6 @@ import Footer from '@/components/Footer';
 import EmotionalHero from '@/components/EmotionalHero';
 import PainPointSection from '@/components/PainPointSection';
 import SolutionTimeline from '@/components/SolutionTimeline';
-import EmergencyTestimonials from '@/components/EmergencyTestimonials';
 import GuaranteeBox from '@/components/GuaranteeBox';
 import { ACTIVE_CONFIG } from '@/../../shared/serviceConfig';
 export default function EsquentadorAvariado() {
@@ -117,11 +116,6 @@ document.title = "Esquentador Avariado? Água Quente | Norte Reparos"
  icon: 'check'
  }
  ]}
- />
- <EmergencyTestimonials
- title="Já Devolvemos Água Quente a Milhares"
- subtitle="Famílias que recuperaram o conforto no mesmo dia."
- testimonials={[]}
  />
  <GuaranteeBox
  title="Garantias de Conforto"

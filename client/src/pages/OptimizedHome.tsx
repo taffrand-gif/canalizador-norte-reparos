@@ -13,8 +13,6 @@ import Trabalhos from '@/components/Trabalhos';
 import LatestBlog from '@/components/LatestBlog';
 import Equipa from '@/components/Equipa';
 import Garantias from '@/components/Garantias';
-import Testimonials from '@/components/Testimonials';
-import GoogleReviews from '@/components/GoogleReviews';
 import Blog from '@/components/Blog';
 import ZonaIntervencao from '@/components/ZonaIntervencao';
 import Contactos from '@/components/Contactos';
@@ -75,11 +73,7 @@ export default function OptimizedHome() {
  {/* FAQ Local SEO */}
  <FAQLocal />
 
- {/* Secção testemunhos */}
- <Testimonials />
 
- {/* Avaliações Google */}
- <GoogleReviews />
 
  {/* Secção Blog */}
  <Blog />

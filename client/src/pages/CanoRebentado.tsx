@@ -4,7 +4,6 @@ import Footer from '@/components/Footer';
 import EmotionalHero from '@/components/EmotionalHero';
 import PainPointSection from '@/components/PainPointSection';
 import SolutionTimeline from '@/components/SolutionTimeline';
-import EmergencyTestimonials from '@/components/EmergencyTestimonials';
 import GuaranteeBox from '@/components/GuaranteeBox';
 import { ACTIVE_CONFIG } from '@/../../shared/serviceConfig';
 export default function CanoRebentado() {
@@ -117,11 +116,6 @@ export default function CanoRebentado() {
  icon: 'check'
  }
  ]}
- />
- <EmergencyTestimonials
- title="Já Parámos Centenas de Inundações"
- subtitle="Famílias que salvaram as suas casas graças à nossa rapidez."
- testimonials={[]}
  />
  <GuaranteeBox
  title="Garantias de Emergência"
