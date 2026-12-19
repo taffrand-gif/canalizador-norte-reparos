@@ -1697,6 +1697,26 @@
   ],
   "redirects": [
     {
+      "source": "/testemunhos",
+      "destination": "/sobre",
+      "statusCode": 301
+    },
+    {
+      "source": "/testemunhos.html",
+      "destination": "/sobre",
+      "statusCode": 301
+    },
+    {
+      "source": "/avaliacoes-clientes",
+      "destination": "/sobre",
+      "statusCode": 301
+    },
+    {
+      "source": "/avaliacoes-clientes.html",
+      "destination": "/sobre",
+      "statusCode": 301
+    },
+    {
       "source": "/detecao-fugas-agua",
       "destination": "/deteccao-fugas",
       "statusCode": 301
