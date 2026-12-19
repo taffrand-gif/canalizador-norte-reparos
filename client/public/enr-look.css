@@ -13,3 +13,7 @@ html body a.cta,html body .cta a{border-radius:14px;font-weight:700}
 
 /* H1 sur en-tête sombre en style inline (dégradé) : texte blanc, lisible (fix contraste 2026-12-18). */
 [style*="linear-gradient"] h1{color:#fff}
+
+/* Encadré prix placé dans un en-tête à texte blanc (precos) : texte sombre sur fond clair (fix contraste 2026-12-19). */
+header [data-service-block]{color:#16191D}
+header [data-service-block] h2{color:#144865}
