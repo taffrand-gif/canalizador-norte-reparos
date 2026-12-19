@@ -65,7 +65,7 @@ function Testimonials() {
               </p>
               <Button
                 asChild
-                className="bg-[#25D366] hover:bg-[#1EBE5A] text-white font-semibold"
+                className="bg-[#15803d] hover:bg-[#1EBE5A] text-white font-semibold"
               >
                 <a
                   href={`https://wa.me/${phoneRaw}`}

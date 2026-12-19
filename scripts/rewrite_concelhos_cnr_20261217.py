@@ -71,11 +71,11 @@ body{font-family:Poppins,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;max
 .cz-faq p{margin-top:10px;line-height:1.6}
 .cz-cta{text-align:center;margin:15px 0 0}
 .cz-btn{display:inline-block;padding:14px 26px;border-radius:14px;font-size:17px;font-weight:700;text-decoration:none;margin:8px;color:#fff;white-space:nowrap;background:#1E5F8C;box-shadow:0 8px 24px rgba(30,95,140,.25)}
-.cz-btn.cz-wa{background:#25D366}
+.cz-btn.cz-wa{background:#15803d}
 .cz-final{text-align:center;background:linear-gradient(135deg,#144865,#1E5F8C);color:#fff}
 .cz-final h2{color:#fff}
 .cz-final .cz-btn{background:#fff;color:#144865}
-.cz-final .cz-btn.cz-wa{background:#25D366;color:#fff}
+.cz-final .cz-btn.cz-wa{background:#15803d;color:#fff}
 @media(max-width:640px){.cz-card,.cz-sec{margin:16px 10px;padding:1.4rem 1.1rem;border-radius:16px}.cz-btn{display:block;white-space:normal}}
 </style>"""
 

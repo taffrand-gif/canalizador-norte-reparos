@@ -52,7 +52,7 @@
  widget.style.cssText = 'position:fixed;top:0;left:0;right:0;z-index:10000;text-align:center;padding:8px 15px;font-size:14px;font-weight:600;transition:all 0.3s;cursor:pointer;';
 
  if (isDay) {
- widget.style.background = 'linear-gradient(90deg,#1b8a2e,#25a33a)';
+ widget.style.background = 'linear-gradient(90deg,#166534,#15803d)';
  widget.style.color = 'white';
  widget.innerHTML = '🟢 Disponível 24h/7 dias • Orçamento por escrito | <a href="tel:+351' + PHONE + '" style="color:white;text-decoration:underline">Ligar: ' + PHONE.replace(/(\d{3})(\d{3})(\d{3})/, '$1 $2 $3') + '</a>';
  } else {
@@ -107,7 +107,7 @@
 
  var mainBtn = document.createElement('button');
  mainBtn.setAttribute('aria-label', 'WhatsApp');
- mainBtn.style.cssText = 'width:56px;height:56px;border-radius:50%;background:#25D366;color:white;display:flex;align-items:center;justify-content:center;border:none;font-size:28px;box-shadow:0 4px 12px rgba(0,0,0,0.3);cursor:pointer;';
+ mainBtn.style.cssText = 'width:56px;height:56px;border-radius:50%;background:#15803d;color:white;display:flex;align-items:center;justify-content:center;border:none;font-size:28px;box-shadow:0 4px 12px rgba(0,0,0,0.3);cursor:pointer;';
  mainBtn.textContent = '💬';
 
  var dropdown = document.createElement('div');
@@ -229,7 +229,7 @@
  '<h3 style="margin:0 0 10px;font-size:20px;color:#333">Tem uma urgência?</h3>' +
  '<p style="color:#666;margin:0 0 20px;font-size:15px">Ligue agora — respondemos com disponibilidade 24h/7 dias!</p>' +
  '<a href="tel:+351' + PHONE + '" style="display:block;background:#2193b0;color:white;padding:15px;border-radius:50px;font-size:18px;font-weight:bold;text-decoration:none;margin:8px 0">📞 ' + PHONE.replace(/(\d{3})(\d{3})(\d{3})/, '$1 $2 $3') + '</a>' +
- '<a href="https://wa.me/' + WA + '?text=' + encodeURIComponent('Olá! Preciso de ajuda urgente.') + '" target="_blank" rel="noopener" style="display:block;background:#25D366;color:white;padding:15px;border-radius:50px;font-size:18px;font-weight:bold;text-decoration:none;margin:8px 0">💬 WhatsApp</a>' +
+ '<a href="https://wa.me/' + WA + '?text=' + encodeURIComponent('Olá! Preciso de ajuda urgente.') + '" target="_blank" rel="noopener" style="display:block;background:#15803d;color:white;padding:15px;border-radius:50px;font-size:18px;font-weight:bold;text-decoration:none;margin:8px 0">💬 WhatsApp</a>' +
  '<button id="exit-close" style="position:absolute;top:10px;right:15px;background:none;border:none;font-size:24px;color:#999;cursor:pointer">✕</button>';
 
  overlay.appendChild(popup);
