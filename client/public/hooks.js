@@ -97,7 +97,7 @@
  var phoneBtn = document.createElement('a');
  phoneBtn.href = 'tel:+351' + PHONE;
  phoneBtn.setAttribute('aria-label', 'Ligar agora');
- phoneBtn.style.cssText = 'width:56px;height:56px;border-radius:50%;background:#2193b0;color:white;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:28px;box-shadow:0 4px 12px rgba(0,0,0,0.3);';
+ phoneBtn.style.cssText = 'width:56px;height:56px;border-radius:50%;background:#1E5F8C;color:white;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:28px;box-shadow:0 4px 12px rgba(0,0,0,0.3);';
  phoneBtn.textContent = '📞';
  container.appendChild(phoneBtn);
 
@@ -228,7 +228,7 @@
  popup.innerHTML = '<div style="font-size:40px;margin-bottom:10px">🚨</div>' +
  '<h3 style="margin:0 0 10px;font-size:20px;color:#333">Tem uma urgência?</h3>' +
  '<p style="color:#666;margin:0 0 20px;font-size:15px">Ligue agora — respondemos com disponibilidade 24h/7 dias!</p>' +
- '<a href="tel:+351' + PHONE + '" style="display:block;background:#2193b0;color:white;padding:15px;border-radius:50px;font-size:18px;font-weight:bold;text-decoration:none;margin:8px 0">📞 ' + PHONE.replace(/(\d{3})(\d{3})(\d{3})/, '$1 $2 $3') + '</a>' +
+ '<a href="tel:+351' + PHONE + '" style="display:block;background:#1E5F8C;color:white;padding:15px;border-radius:50px;font-size:18px;font-weight:bold;text-decoration:none;margin:8px 0">📞 ' + PHONE.replace(/(\d{3})(\d{3})(\d{3})/, '$1 $2 $3') + '</a>' +
  '<a href="https://wa.me/' + WA + '?text=' + encodeURIComponent('Olá! Preciso de ajuda urgente.') + '" target="_blank" rel="noopener" style="display:block;background:#15803d;color:white;padding:15px;border-radius:50px;font-size:18px;font-weight:bold;text-decoration:none;margin:8px 0">💬 WhatsApp</a>' +
  '<button id="exit-close" style="position:absolute;top:10px;right:15px;background:none;border:none;font-size:24px;color:#999;cursor:pointer">✕</button>';
 

@@ -187,7 +187,7 @@ export default function QuantoTempoDemoraDesentupirSanita() {
  <Header />
  <main className="min-h-screen bg-gradient-to-b from-white to-blue-50">
  {/* Hero */}
- <section className="bg-gradient-to-r from-[#2193b0] to-[#6dd5ed] text-white py-16">
+ <section className="bg-gradient-to-r from-[#1E5F8C] to-[#6dd5ed] text-white py-16">
  <div className="container mx-auto px-4">
  <div className="max-w-4xl mx-auto text-center">
  <div className="inline-flex items-center gap-2 bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full font-semibold mb-6">
@@ -206,7 +206,7 @@ export default function QuantoTempoDemoraDesentupirSanita() {
  <div className="flex flex-col sm:flex-row gap-4 justify-center">
  <a
  href={`tel:${config.phone.replace(/\s/g, "")}`}
- className="bg-white text-[#2193b0] hover:bg-gray-100 font-bold px-8 py-4 rounded-lg text-xl transition-colors shadow-lg flex items-center justify-center gap-2"
+ className="bg-white text-[#1E5F8C] hover:bg-gray-100 font-bold px-8 py-4 rounded-lg text-xl transition-colors shadow-lg flex items-center justify-center gap-2"
  >
  <Phone className="w-6 h-6" />
  Ligar: {config.phone}
@@ -224,7 +224,7 @@ export default function QuantoTempoDemoraDesentupirSanita() {
  </div>
  </section>
  {/* Transparence prix */}
- <section className="py-12 bg-white border-b-2 border-[#2193b0]">
+ <section className="py-12 bg-white border-b-2 border-[#1E5F8C]">
  <div className="container mx-auto px-4">
  <h2 className="text-2xl md:text-3xl font-bold text-center mb-4 text-gray-900">
  Preço claro antes de começar
@@ -233,22 +233,22 @@ export default function QuantoTempoDemoraDesentupirSanita() {
  Trabalhamos com tarifa horária fixa e告知 prévio por escrito. Sem surpresas.
  </p>
  <div className="max-w-4xl mx-auto grid md:grid-cols-3 gap-4 mb-6">
- <div className="bg-blue-50 p-5 rounded-lg border-l-4 border-[#2193b0]">
+ <div className="bg-blue-50 p-5 rounded-lg border-l-4 border-[#1E5F8C]">
  <p className="text-sm text-gray-600">Tarifa diurna</p>
  <p className="text-2xl font-bold text-gray-900">70 €/hora</p>
  </div>
- <div className="bg-blue-50 p-5 rounded-lg border-l-4 border-[#2193b0]">
+ <div className="bg-blue-50 p-5 rounded-lg border-l-4 border-[#1E5F8C]">
  <p className="text-sm text-gray-600">Noite / fim de semana / feriado</p>
  <p className="text-2xl font-bold text-gray-900">100 €/hora <span className="text-sm font-normal text-gray-600">(noite, fim de semana, feriado)</span></p>
  </div>
- <div className="bg-blue-50 p-5 rounded-lg border-l-4 border-[#2193b0]">
+ <div className="bg-blue-50 p-5 rounded-lg border-l-4 border-[#1E5F8C]">
  <p className="text-sm text-gray-600">Deslocação</p>
  <p className="text-2xl font-bold text-gray-900">30 € / 50 €</p>
  <p className="text-xs text-gray-600">dias úteis / noite, fim de semana, feriado</p>
  </div>
  </div>
  <p className="text-center text-gray-700 max-w-3xl mx-auto">
- <strong className="text-[#2193b0]">Orçamento por escrito antes de qualquer intervenção.</strong> Explicamos o problema, indicamos a solução, dizemos quanto vai custar e quanto tempo vai demorar — tudo por escrito.
+ <strong className="text-[#1E5F8C]">Orçamento por escrito antes de qualquer intervenção.</strong> Explicamos o problema, indicamos a solução, dizemos quanto vai custar e quanto tempo vai demorar — tudo por escrito.
  </p>
  </div>
  </section>
@@ -263,9 +263,9 @@ export default function QuantoTempoDemoraDesentupirSanita() {
  </p>
  <div className="max-w-4xl mx-auto space-y-4">
  {factores.map((item, index) => (
- <div key={index} className="bg-white p-6 rounded-lg shadow-md border-l-4 border-[#2193b0]">
+ <div key={index} className="bg-white p-6 rounded-lg shadow-md border-l-4 border-[#1E5F8C]">
  <div className="flex items-start gap-4">
- <item.icon className="w-8 h-8 text-[#2193b0] flex-shrink-0 mt-1" />
+ <item.icon className="w-8 h-8 text-[#1E5F8C] flex-shrink-0 mt-1" />
  <div className="flex-1">
  <h3 className="text-xl font-bold text-gray-900 mb-2">{item.factor}</h3>
  <p className="text-gray-600">{item.impacto}</p>
@@ -288,7 +288,7 @@ export default function QuantoTempoDemoraDesentupirSanita() {
  <div className="max-w-4xl mx-auto grid md:grid-cols-2 gap-6">
  {metodos.map((item, index) => (
  <div key={index} className="bg-blue-50 p-6 rounded-lg">
- <item.icon className="w-10 h-10 text-[#2193b0] mb-3" />
+ <item.icon className="w-10 h-10 text-[#1E5F8C] mb-3" />
  <h3 className="text-xl font-bold text-gray-900 mb-2">{item.metodo}</h3>
  <p className="text-gray-700">{item.uso}</p>
  </div>
@@ -304,22 +304,22 @@ export default function QuantoTempoDemoraDesentupirSanita() {
  </h2>
  <div className="max-w-4xl mx-auto grid md:grid-cols-2 gap-6">
  <div className="bg-white p-6 rounded-lg shadow">
- <CheckCircle className="w-8 h-8 text-[#2193b0] mb-3" />
+ <CheckCircle className="w-8 h-8 text-[#1E5F8C] mb-3" />
  <h3 className="font-bold text-gray-900 mb-2">Tipo de bloqueio</h3>
  <p className="text-gray-700">Papel higiénico, toalhitas, objeto sólido, raízes, acumulação de gordura ou calcário. Cada tipo pede equipamento e tempo diferentes.</p>
  </div>
  <div className="bg-white p-6 rounded-lg shadow">
- <CheckCircle className="w-8 h-8 text-[#2193b0] mb-3" />
+ <CheckCircle className="w-8 h-8 text-[#1E5F8C] mb-3" />
  <h3 className="font-bold text-gray-900 mb-2">Profundidade do bloqueio</h3>
  <p className="text-gray-700">Quanto mais afastado da sanita, mais equipamento é necessário. A câmara de inspeção localiza o problema sem adivinhar.</p>
  </div>
  <div className="bg-white p-6 rounded-lg shadow">
- <CheckCircle className="w-8 h-8 text-[#2193b0] mb-3" />
+ <CheckCircle className="w-8 h-8 text-[#1E5F8C] mb-3" />
  <h3 className="font-bold text-gray-900 mb-2">Idade da canalização</h3>
  <p className="text-gray-700">Em Trás-os-Montes, muitos canos têm 30+ anos (ferro galvanizado, PVC antigo). Reduzem o diâmetro útil e criam bloqueios recorrentes.</p>
  </div>
  <div className="bg-white p-6 rounded-lg shadow">
- <CheckCircle className="w-8 h-8 text-[#2193b0] mb-3" />
+ <CheckCircle className="w-8 h-8 text-[#1E5F8C] mb-3" />
  <h3 className="font-bold text-gray-900 mb-2">Recorrência</h3>
  <p className="text-gray-700">Se entope com frequência, há uma causa estrutural. Indicamos a solução duradoura no orçamento, não apenas o desentupimento pontual.</p>
  </div>
@@ -341,7 +341,7 @@ export default function QuantoTempoDemoraDesentupirSanita() {
  { step: '5', title: 'Teste e verificação', desc: 'Descarga completa, papel higiénico, verificação de escoamento. Se necessário, câmara de inspeção final para confirmar tubagem limpa.' }
  ].map((item, i) => (
  <div key={i} className="flex gap-4 items-start bg-gray-50 p-6 rounded-lg shadow-md">
- <div className="bg-[#2193b0] text-white w-12 h-12 rounded-full flex items-center justify-center font-bold text-xl flex-shrink-0">
+ <div className="bg-[#1E5F8C] text-white w-12 h-12 rounded-full flex items-center justify-center font-bold text-xl flex-shrink-0">
  {item.step}
  </div>
  <div>
@@ -363,26 +363,26 @@ export default function QuantoTempoDemoraDesentupirSanita() {
  <p className="text-center text-gray-600 mb-10 max-w-2xl mx-auto">
  A Norte Reparos é uma empresa de canalização em Trás-os-Montes. Fala sempre connosco — do primeiro contacto à fatura.
  </p>
- <div className="bg-gradient-to-br from-blue-50 to-white p-8 rounded-2xl shadow-lg border-l-4 border-[#2193b0]">
+ <div className="bg-gradient-to-br from-blue-50 to-white p-8 rounded-2xl shadow-lg border-l-4 border-[#1E5F8C]">
  <h3 className="text-2xl font-bold text-gray-900 mb-3">Filipe Bragança · Responsável técnico</h3>
  <p className="text-gray-700 mb-4">
  A Norte Reparos trata cada entupimento como se fosse na nossa própria casa. Atendemos, deslocamo-nos, avaliamos e orçamentamos — tudo por escrito, tudo com o mesmo interlocutor. Pode confiar que a pessoa que atende o telefone é a mesma que resolve o problema.
  </p>
  <div className="grid md:grid-cols-2 gap-4 text-sm text-gray-700">
  <div className="flex items-start gap-2">
- <CheckCircle className="w-5 h-5 text-[#2193b0] flex-shrink-0 mt-0.5" />
+ <CheckCircle className="w-5 h-5 text-[#1E5F8C] flex-shrink-0 mt-0.5" />
  <span>Fatura com NIF · seguro de responsabilidade civil</span>
  </div>
  <div className="flex items-start gap-2">
- <CheckCircle className="w-5 h-5 text-[#2193b0] flex-shrink-0 mt-0.5" />
+ <CheckCircle className="w-5 h-5 text-[#1E5F8C] flex-shrink-0 mt-0.5" />
  <span>Equipamento profissional verificado (câmara 70 m, máquina profissional)</span>
  </div>
  <div className="flex items-start gap-2">
- <CheckCircle className="w-5 h-5 text-[#2193b0] flex-shrink-0 mt-0.5" />
+ <CheckCircle className="w-5 h-5 text-[#1E5F8C] flex-shrink-0 mt-0.5" />
  <span>Trabalhos em conformidade com a (registo em curso)</span>
  </div>
  <div className="flex items-start gap-2">
- <CheckCircle className="w-5 h-5 text-[#2193b0] flex-shrink-0 mt-0.5" />
+ <CheckCircle className="w-5 h-5 text-[#1E5F8C] flex-shrink-0 mt-0.5" />
  <span>24h/7 dias · Trás-os-Montes</span>
  </div>
  </div>
@@ -401,10 +401,10 @@ export default function QuantoTempoDemoraDesentupirSanita() {
  </p>
  <div className="max-w-4xl mx-auto grid md:grid-cols-2 gap-4">
  {zonas.map((z, i) => (
- <div key={i} className="bg-gray-50 p-5 rounded-lg shadow border-l-4 border-[#2193b0]">
+ <div key={i} className="bg-gray-50 p-5 rounded-lg shadow border-l-4 border-[#1E5F8C]">
  <div className="flex justify-between items-start mb-2">
  <span className="font-bold text-gray-900">{z.zona}</span>
- <span className="font-bold text-[#2193b0]">{z.deslocacao}</span>
+ <span className="font-bold text-[#1E5F8C]">{z.deslocacao}</span>
  </div>
  <p className="text-sm text-gray-700">{z.cidades}</p>
  </div>
@@ -422,7 +422,7 @@ export default function QuantoTempoDemoraDesentupirSanita() {
  </div>
  </section>
  {/* CTA Final */}
- <section className="py-16 bg-gradient-to-r from-[#2193b0] to-[#6dd5ed] text-white">
+ <section className="py-16 bg-gradient-to-r from-[#1E5F8C] to-[#6dd5ed] text-white">
  <div className="container mx-auto px-4 text-center">
  <Phone className="w-16 h-16 mx-auto mb-6" />
  <h2 className="text-3xl font-bold mb-4">
@@ -434,7 +434,7 @@ export default function QuantoTempoDemoraDesentupirSanita() {
  <div className="flex flex-col sm:flex-row gap-4 justify-center">
  <a
  href={`tel:${config.phone.replace(/\s/g, "")}`}
- className="bg-white text-[#2193b0] hover:bg-gray-100 font-bold px-8 py-4 rounded-lg text-xl transition-colors inline-flex items-center gap-2 shadow-lg"
+ className="bg-white text-[#1E5F8C] hover:bg-gray-100 font-bold px-8 py-4 rounded-lg text-xl transition-colors inline-flex items-center gap-2 shadow-lg"
  >
  <Phone className="w-6 h-6" />
  {config.phone}

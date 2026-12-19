@@ -107,7 +107,7 @@ export default function QuantoCustaArranjarAguaCastanha() {
  <Header />
  <main className="min-h-screen bg-gradient-to-b from-white to-blue-50">
  {/* Hero */}
- <section className="bg-gradient-to-r from-[#2193b0] to-[#6dd5ed] text-white py-16">
+ <section className="bg-gradient-to-r from-[#1E5F8C] to-[#6dd5ed] text-white py-16">
  <div className="container mx-auto px-4">
  <div className="max-w-4xl mx-auto text-center">
  <div className="inline-flex items-center gap-2 bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full font-semibold mb-6">
@@ -124,7 +124,7 @@ export default function QuantoCustaArranjarAguaCastanha() {
  <div className="flex flex-col sm:flex-row gap-4 justify-center">
  <a
  href={`tel:${config.phone.replace(/\s/g, "")}`}
- className="bg-white text-[#2193b0] hover:bg-gray-100 font-bold px-8 py-4 rounded-lg text-xl transition-colors shadow-lg flex items-center justify-center gap-2"
+ className="bg-white text-[#1E5F8C] hover:bg-gray-100 font-bold px-8 py-4 rounded-lg text-xl transition-colors shadow-lg flex items-center justify-center gap-2"
  >
  <Phone className="w-6 h-6" />
  Orçamento por escrito: {config.phone}
@@ -162,7 +162,7 @@ export default function QuantoCustaArranjarAguaCastanha() {
  <div className="flex flex-col sm:flex-row gap-4 items-start sm:items-center">
  <div className="text-center">
  <div className="text-sm text-gray-500 mb-1">Preço</div>
- <div className="text-2xl font-bold text-[#2193b0]">{item.preco}</div>
+ <div className="text-2xl font-bold text-[#1E5F8C]">{item.preco}</div>
  </div>
  <div className="text-center">
  <div className="text-sm text-gray-500 mb-1">Tempo</div>
@@ -181,7 +181,7 @@ export default function QuantoCustaArranjarAguaCastanha() {
  </p>
  <a
  href={`tel:${config.phone.replace(/\s/g, "")}`}
- className="inline-flex items-center gap-2 bg-[#2193b0] hover:bg-[#1a7a94] text-white font-bold px-8 py-4 rounded-lg text-xl transition-colors shadow-lg"
+ className="inline-flex items-center gap-2 bg-[#1E5F8C] hover:bg-[#1a7a94] text-white font-bold px-8 py-4 rounded-lg text-xl transition-colors shadow-lg"
  >
  <Phone className="w-6 h-6" />
  Pedir Orçamento: {config.phone}
@@ -197,11 +197,11 @@ export default function QuantoCustaArranjarAguaCastanha() {
  </h2>
  <div className="max-w-4xl mx-auto space-y-4">
  {causas.map((item, index) => (
- <div key={index} className="bg-white p-6 rounded-lg shadow-md border-l-4 border-[#2193b0]">
+ <div key={index} className="bg-white p-6 rounded-lg shadow-md border-l-4 border-[#1E5F8C]">
  <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
  <div className="flex-1">
  <h3 className="text-lg font-bold mb-2 flex items-center gap-2">
- <Wrench className="w-5 h-5 text-[#2193b0]" />
+ <Wrench className="w-5 h-5 text-[#1E5F8C]" />
  {item.causa}
  </h3>
  <p className="text-gray-600">
@@ -276,7 +276,7 @@ export default function QuantoCustaArranjarAguaCastanha() {
  </div>
  </section>
  {/* CTA Final */}
- <section className="py-16 bg-gradient-to-r from-[#2193b0] to-[#6dd5ed] text-white">
+ <section className="py-16 bg-gradient-to-r from-[#1E5F8C] to-[#6dd5ed] text-white">
  <div className="container mx-auto px-4 text-center">
  <Clock className="w-16 h-16 mx-auto mb-6" />
  <h2 className="text-3xl font-bold mb-4">
@@ -288,7 +288,7 @@ export default function QuantoCustaArranjarAguaCastanha() {
  </p>
  <a
  href={`tel:${config.phone.replace(/\s/g, "")}`}
- className="bg-white text-[#2193b0] hover:bg-gray-100 font-bold px-8 py-4 rounded-lg text-xl transition-colors inline-flex items-center gap-2 shadow-lg"
+ className="bg-white text-[#1E5F8C] hover:bg-gray-100 font-bold px-8 py-4 rounded-lg text-xl transition-colors inline-flex items-center gap-2 shadow-lg"
  >
  <Phone className="w-6 h-6" />
  {config.phone}

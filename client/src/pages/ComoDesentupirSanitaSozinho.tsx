@@ -148,7 +148,7 @@ export default function ComoDesentupirSanitaSozinho() {
  <Header />
  <main className="min-h-screen bg-gradient-to-b from-white to-blue-50">
  {/* Hero */}
- <section className="bg-gradient-to-r from-[#2193b0] to-[#6dd5ed] text-white py-16">
+ <section className="bg-gradient-to-r from-[#1E5F8C] to-[#6dd5ed] text-white py-16">
  <div className="container mx-auto px-4">
  <div className="max-w-4xl mx-auto text-center">
  <div className="inline-flex items-center gap-2 bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full font-semibold mb-6">
@@ -165,7 +165,7 @@ export default function ComoDesentupirSanitaSozinho() {
  <div className="flex flex-col sm:flex-row gap-4 justify-center">
  <a
  href={`tel:${config.phone.replace(/\s/g, "")}`}
- className="bg-white text-[#2193b0] hover:bg-gray-100 font-bold px-8 py-4 rounded-lg text-xl transition-colors shadow-lg flex items-center justify-center gap-2"
+ className="bg-white text-[#1E5F8C] hover:bg-gray-100 font-bold px-8 py-4 rounded-lg text-xl transition-colors shadow-lg flex items-center justify-center gap-2"
  >
  <Phone className="w-6 h-6" />
  Não Funcionou? {config.phone}
@@ -183,7 +183,7 @@ export default function ComoDesentupirSanitaSozinho() {
  <div className="max-w-5xl mx-auto space-y-8">
  {metodos.map((metodo, index) => (
  <div key={index} className="bg-gradient-to-r from-blue-50 to-white rounded-xl shadow-lg overflow-hidden border border-blue-200">
- <div className="bg-gradient-to-r from-[#2193b0] to-[#6dd5ed] text-white p-6">
+ <div className="bg-gradient-to-r from-[#1E5F8C] to-[#6dd5ed] text-white p-6">
  <h3 className="text-2xl font-bold mb-3">{metodo.metodo}</h3>
  <div className="flex flex-wrap gap-4 text-sm">
  <span className="bg-white/20 px-3 py-1 rounded-full">
@@ -220,7 +220,7 @@ export default function ComoDesentupirSanitaSozinho() {
  <ol className="space-y-3">
  {metodo.passos.map((passo, i) => (
  <li key={i} className="flex gap-3">
- <span className="bg-[#2193b0] text-white w-7 h-7 rounded-full flex items-center justify-center flex-shrink-0 font-bold text-sm">
+ <span className="bg-[#1E5F8C] text-white w-7 h-7 rounded-full flex items-center justify-center flex-shrink-0 font-bold text-sm">
  {i + 1}
  </span>
  <span className="text-gray-700 pt-1">{passo}</span>
@@ -288,7 +288,7 @@ export default function ComoDesentupirSanitaSozinho() {
  </p>
  <a
  href={`tel:${config.phone.replace(/\s/g, "")}`}
- className="inline-flex items-center gap-2 bg-[#2193b0] hover:bg-[#1a7a94] text-white font-bold px-8 py-4 rounded-lg text-xl transition-colors shadow-lg"
+ className="inline-flex items-center gap-2 bg-[#1E5F8C] hover:bg-[#1a7a94] text-white font-bold px-8 py-4 rounded-lg text-xl transition-colors shadow-lg"
  >
  <Phone className="w-6 h-6" />
  Chamar Canalizador: {config.phone}
@@ -306,7 +306,7 @@ export default function ComoDesentupirSanitaSozinho() {
  </div>
  </section>
  {/* CTA Final */}
- <section className="py-16 bg-gradient-to-r from-[#2193b0] to-[#6dd5ed] text-white">
+ <section className="py-16 bg-gradient-to-r from-[#1E5F8C] to-[#6dd5ed] text-white">
  <div className="container mx-auto px-4 text-center">
  <Clock className="w-16 h-16 mx-auto mb-6" />
  <h2 className="text-3xl font-bold mb-4">
@@ -318,7 +318,7 @@ export default function ComoDesentupirSanitaSozinho() {
  </p>
  <a
  href={`tel:${config.phone.replace(/\s/g, "")}`}
- className="bg-white text-[#2193b0] hover:bg-gray-100 font-bold px-8 py-4 rounded-lg text-xl transition-colors inline-flex items-center gap-2 shadow-lg"
+ className="bg-white text-[#1E5F8C] hover:bg-gray-100 font-bold px-8 py-4 rounded-lg text-xl transition-colors inline-flex items-center gap-2 shadow-lg"
  >
  <Phone className="w-6 h-6" />
  {config.phone}
