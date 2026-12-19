@@ -559,7 +559,7 @@ const pages = [
     ],
     faqs: [
       { q: 'Onde fica a Norte Reparos?', a: 'A área de trabalho é Trás-os-Montes, no norte de Portugal. A disponibilidade é confirmada conforme a localização e a situação operacional.' },
-      { q: 'Que serviços prestam?', a: 'Instalação de esquentadores, instalação e substituição de caldeiras, remodelação de casas de banho, instalação sanitária e manutenção de canalização. O âmbito de cada trabalho é confirmado por escrito.' },
+      { q: 'Que serviços prestam?', a: 'Deteção de fugas de água não destrutiva, diagnóstico de infiltrações e danos por água, inspeção de canalização com câmara e intervenções em esquentadores elétricos e a gás, com a habilitação necessária. O âmbito de cada trabalho é confirmado por escrito.' },
       { q: 'Trabalham com eletricidade?', a: 'A nossa intervenção concentra-se na canalização e nos esgotos. A parte elétrica deve ser executada por um profissional habilitado para essa especialidade.' },
       { q: 'Têm seguro?', a: 'Sim. Temos seguro de responsabilidade civil profissional até 50.000 €. O detalhe do âmbito do seguro não é apresentado como cobertura automática de todas as situações.' },
       { q: 'Como peço um orçamento?', a: 'Ligue para 928 484 451 ou envie WhatsApp. Indique a localidade, o tipo de trabalho e envie fotografias ou medidas quando existirem. O orçamento é confirmado por escrito antes da intervenção.' }
@@ -907,9 +907,9 @@ function render(page, tracking) {
         <a class="brand" href="/" aria-label="Norte Reparos — página inicial"><span class="brand-mark">NR</span><span>Norte Reparos<small>Canalização · Trás-os-Montes</small></span></a>
         <nav aria-label="Navegação principal">
           <a href="/deteccao-fugas">Deteção de fugas</a>
+          <a href="/camera-inspecao-canalizacao">Inspeção câmara</a>
           <a href="/instalacao-esquentadores">Esquentadores</a>
-          <a href="/instalacao-caldeiras">Caldeiras</a>
-          <a href="/manutencao-canalizacao">Manutenção</a>
+          <a href="/precos">Preços</a>
           <a href="/zona-intervencao">Zona</a>
         </nav>
         <a class="header-phone" href="tel:${PHONE}">${PHONE_DISPLAY}</a>
@@ -937,15 +937,15 @@ function render(page, tracking) {
       <div class="wrap footer-grid">
         <div>
           <strong>Norte Reparos</strong>
-          <p>Canalização de instalação e manutenção em Trás-os-Montes.</p>
+          <p>Deteção de fugas e canalização em Trás-os-Montes.</p>
           <p>Valores TTC, IVA incluído.</p>
         </div>
         <div>
           <strong>Serviços</strong>
           <ul>
+            <li><a href="/deteccao-fugas">Deteção de fugas</a></li>
+            <li><a href="/camera-inspecao-canalizacao">Inspeção com câmara</a></li>
             <li><a href="/instalacao-esquentadores">Esquentadores</a></li>
-            <li><a href="/instalacao-caldeiras">Caldeiras</a></li>
-            <li><a href="/manutencao-canalizacao">Manutenção</a></li>
           </ul>
         </div>
         <div>
