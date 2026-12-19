@@ -40,7 +40,7 @@ export default function Desentupimentos() {
  "addressCountry": "PT"
  }
  },
- "areaServed": [{ "@type": "AdministrativeArea", "name": "Trás-os-Montes" }, { "@type": "AdministrativeArea", "name": "Beira Interior Norte" }],
+ "areaServed": [{ "@type": "AdministrativeArea", "name": "Trás-os-Montes" }],
  "hasOfferCatalog": {
  "@type": "OfferCatalog",
  "name": "Serviços de Desentupimento",
