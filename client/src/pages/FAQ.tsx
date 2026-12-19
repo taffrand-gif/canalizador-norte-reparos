@@ -90,7 +90,7 @@ export default function FAQPage() {
  },
  {
  question: "Fazem serviços para empresas e condomínios?",
- answer: "Sim, atendemos particulares, empresas, restaurantes, hotéis, escolas, ginásios e condomínios. Para condomínios, oferecemos contratos de manutenção anual com visitas programadas e desconto em intervenções."
+ answer: "Sim, atendemos particulares, empresas, restaurantes, hotéis, escolas, ginásios e condomínios."
  },
  {
  question: "Como posso prevenir entupimentos?",
