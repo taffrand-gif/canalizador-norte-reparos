@@ -1696,6 +1696,8 @@
     }
   ],
   "redirects": [
+    { "source": "/galeria", "destination": "/sobre", "statusCode": 301 },
+    { "source": "/galeria.html", "destination": "/sobre", "statusCode": 301 },
     {
       "source": "/busca-de-fuga-alfandega-da-fe",
       "destination": "/deteccao-fugas",
