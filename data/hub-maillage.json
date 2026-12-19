@@ -536,10 +536,6 @@
      "text": "Glossário Canalização"
     },
     {
-     "href": "/guia-casa-de-banho",
-     "text": "Guia Casa de Banho: Autoclismos, Sanitas, Bases de Duche e Reparações"
-    },
-    {
      "href": "/guia-canalizacao",
      "text": "Guia Completo Canalização 2026"
     },
@@ -682,20 +678,12 @@
      "text": "Instalação e substituição de caldeiras"
     },
     {
-     "href": "/instalacao-sanitaria",
-     "text": "Instalação sanitária e redes de água e esgoto"
-    },
-    {
      "href": "/manutencao-canalizacao",
      "text": "Manutenção de canalização"
     },
     {
      "href": "/perguntas-frequentes",
      "text": "Perguntas frequentes sobre canalização"
-    },
-    {
-     "href": "/remodelacao-casa-de-banho",
-     "text": "Remodelação de casas de banho"
     },
     {
      "href": "/sobre",
@@ -712,6 +700,6 @@
    ]
   }
  ],
- "count": 128,
+ "count": 125,
  "sans_ancre": []
 }

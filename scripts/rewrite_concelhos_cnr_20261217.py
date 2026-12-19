@@ -38,10 +38,6 @@ SERV = [
      "Fuga de água escondida, humidade ou contador que não para: localizamos antes de abrir."),
     ("/instalacao-esquentadores", "Esquentadores e termoacumuladores",
      "Substituição e instalação de aparelhos elétricos e a gás, com a habilitação necessária."),
-    ("/remodelacao-casa-de-banho", "Remodelação de casa de banho",
-     "Nova canalização, base de duche, sanita, lavatório e torneiras, com orçamento por escrito."),
-    ("/instalacao-sanitaria", "Instalação sanitária",
-     "Instalação de loiças sanitárias, torneiras e ligações de água e esgoto."),
     ("/instalacao-caldeiras", "Caldeiras e aquecimento",
      "Instalação e manutenção de caldeiras e circuitos de aquecimento central."),
 ]

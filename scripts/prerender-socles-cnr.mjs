@@ -80,8 +80,6 @@ const relatedSection = (links) => section('Onde continuar?', `<ul class="links">
 const commonRelated = [
   ['/instalacao-esquentadores', 'Instalação de esquentadores'],
   ['/instalacao-caldeiras', 'Instalação e substituição de caldeiras'],
-  ['/remodelacao-casa-de-banho', 'Remodelação de casas de banho'],
-  ['/instalacao-sanitaria', 'Instalação sanitária'],
   ['/manutencao-canalizacao', 'Manutenção de canalização'],
   ['/contactos', 'Contactos e pedido de orçamento']
 ];
@@ -99,12 +97,10 @@ const pages = [
     serviceType: 'Canalização',
     sections: [
       section('O que fazemos?', `
-        <p>Organizamos o trabalho em cinco frentes. Cada pedido começa por uma conversa sobre o que precisa de ser instalado, substituído ou corrigido.</p>
+        <p>Organizamos o trabalho em três frentes. Cada pedido começa por uma conversa sobre o que precisa de ser instalado, substituído ou corrigido.</p>
         <div class="service-grid">
           <a class="service-card" href="/instalacao-esquentadores"><strong>Esquentadores</strong><span>Instalação e substituição de esquentadores elétricos e a gás.</span></a>
           <a class="service-card" href="/instalacao-caldeiras"><strong>Caldeiras</strong><span>Instalação e substituição com avaliação do local e da evacuação de fumos.</span></a>
-          <a class="service-card" href="/remodelacao-casa-de-banho"><strong>Casas de banho</strong><span>Remodelação da canalização, pontos de água e esgoto.</span></a>
-          <a class="service-card" href="/instalacao-sanitaria"><strong>Instalação sanitária</strong><span>Redes de água fria e quente, esgotos e pontos para equipamentos.</span></a>
           <a class="service-card" href="/manutencao-canalizacao"><strong>Manutenção</strong><span>Diagnóstico, prevenção e correção de problemas de canalização.</span></a>
         </div>
         <p>Para uma urgência ativa, como uma fuga ou um entupimento, o percurso é diferente: primeiro confirmamos a situação por telefone e depois indicamos a melhor forma de avançar.</p>
@@ -504,12 +500,10 @@ const pages = [
         <p>Não publicamos uma morada de atendimento ao público. A cobertura é confirmada no contacto.</p>
       `),
       section('O que fazemos?', `
-        <p>O trabalho organiza-se em cinco áreas de canalização. Cada uma tem um processo próprio, mas todas seguem a mesma lógica: avaliar, definir o âmbito e confirmar por escrito.</p>
+        <p>O trabalho organiza-se em três áreas de canalização. Cada uma tem um processo próprio, mas todas seguem a mesma lógica: avaliar, definir o âmbito e confirmar por escrito.</p>
         ${ul([
           '<a href="/instalacao-esquentadores">Instalação de esquentadores</a> elétricos e a gás.',
           '<a href="/instalacao-caldeiras">Instalação e substituição de caldeiras</a>.',
-          '<a href="/remodelacao-casa-de-banho">Remodelação de casas de banho</a> e pontos de água.',
-          '<a href="/instalacao-sanitaria">Instalação sanitária</a> e redes de água e esgoto.',
           '<a href="/manutencao-canalizacao">Manutenção de canalização</a> preventiva e corretiva.'
         ])}
         <p>A parte elétrica é executada por profissionais habilitados para essa especialidade. A nossa intervenção concentra-se na canalização e nos esgotos.</p>
@@ -892,8 +886,6 @@ function render(page, tracking) {
         <nav aria-label="Navegação principal">
           <a href="/instalacao-esquentadores">Esquentadores</a>
           <a href="/instalacao-caldeiras">Caldeiras</a>
-          <a href="/remodelacao-casa-de-banho">Casas de banho</a>
-          <a href="/instalacao-sanitaria">Instalação sanitária</a>
           <a href="/manutencao-canalizacao">Manutenção</a>
           <a href="/zona-intervencao">Zona</a>
         </nav>
@@ -903,7 +895,7 @@ function render(page, tracking) {
   const hero = `
     <section class="hero">
       <div class="wrap">
-        <p class="eyebrow">Instalação · Remodelação · Manutenção</p>
+        <p class="eyebrow">Instalação · Manutenção</p>
         <h1>${esc(page.h1)}</h1>
         <p class="answer">${esc(page.answer)}</p>
         <div class="cta-row">
@@ -922,7 +914,7 @@ function render(page, tracking) {
       <div class="wrap footer-grid">
         <div>
           <strong>Norte Reparos</strong>
-          <p>Canalização de instalação, remodelação e manutenção em Trás-os-Montes.</p>
+          <p>Canalização de instalação e manutenção em Trás-os-Montes.</p>
           <p>Valores TTC, IVA incluído.</p>
         </div>
         <div>
@@ -930,8 +922,6 @@ function render(page, tracking) {
           <ul>
             <li><a href="/instalacao-esquentadores">Esquentadores</a></li>
             <li><a href="/instalacao-caldeiras">Caldeiras</a></li>
-            <li><a href="/remodelacao-casa-de-banho">Casas de banho</a></li>
-            <li><a href="/instalacao-sanitaria">Instalação sanitária</a></li>
             <li><a href="/manutencao-canalizacao">Manutenção</a></li>
           </ul>
         </div>
