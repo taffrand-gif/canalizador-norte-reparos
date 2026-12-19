@@ -397,9 +397,9 @@ const pages = [
     file: 'manutencao-canalizacao.html',
     path: '/manutencao-canalizacao',
     title: 'Manutenção de canalização em Trás-os-Montes | Norte Reparos',
-    description: 'Manutenção preventiva e corretiva de canalização em Trás-os-Montes: fugas, pressão, pontos de água, esquentadores e caldeiras. Orçamento por escrito.',
+    description: 'Manutenção preventiva e corretiva de canalização em Trás-os-Montes: fugas, pressão, pontos de água e esquentadores. Orçamento por escrito.',
     h1: 'Manutenção de canalização',
-    answer: 'Fazemos manutenção preventiva e corretiva de canalização em habitações e pequenos espaços de Trás-os-Montes: verificação de fugas, pressão, pontos de água, esquentadores e caldeiras. A intervenção começa por um diagnóstico e um orçamento por escrito. Envie a localidade e uma descrição do problema.',
+    answer: 'Fazemos manutenção preventiva e corretiva de canalização em habitações e pequenos espaços de Trás-os-Montes: verificação de fugas, pressão, pontos de água e esquentadores. A intervenção começa por um diagnóstico e um orçamento por escrito. Envie a localidade e uma descrição do problema.',
     serviceName: 'Manutenção de canalização',
     serviceType: 'Manutenção preventiva e corretiva de canalização',
     sections: [
@@ -409,7 +409,7 @@ const pages = [
           'Inspeção visual de tubagens, torneiras, autoclismos e ligações.',
           'Verificação de fugas visíveis e de sinais de humidade.',
           'Leitura da pressão e observação do funcionamento dos pontos de água.',
-          'Verificação do estado de esquentadores e caldeiras.',
+          'Verificação do estado dos esquentadores.',
           'Registo do que foi observado e das recomendações.'
         ])}
         <p>Quando é necessária uma reparação, o âmbito é explicado antes de avançar. O orçamento por escrito apresenta os valores aplicáveis.</p>
@@ -440,7 +440,7 @@ const pages = [
       `)
     ],
     faqs: [
-      { q: 'Fazem manutenção preventiva?', a: 'Sim. A manutenção pode incluir a verificação de fugas, pressão, pontos de água, esquentadores e caldeiras. O âmbito é definido depois de ouvir a descrição do problema e de avaliar o que é possível verificar.' },
+      { q: 'Fazem manutenção preventiva?', a: 'Sim. A manutenção pode incluir a verificação de fugas, pressão, pontos de água e esquentadores. O âmbito é definido depois de ouvir a descrição do problema e de avaliar o que é possível verificar.' },
       { q: 'Quanto custa uma visita de manutenção?', a: 'Em dias úteis, entre as 09:00 e as 18:00, a mão de obra é de 70 €/hora e a deslocação de 30 €. À noite, aos fins de semana e feriados, a mão de obra é de 100 €/hora e a deslocação de 50 €. Os valores são TTC, com IVA incluído.' },
       { q: 'O que devo enviar antes da visita?', a: 'Envie a localidade, uma descrição do problema, fotografias ou um vídeo curto. Indique também se a água foi cortada ou se existe alguma situação urgente a considerar.' },
       { q: 'Quanto tempo demora?', a: 'Depende do que for encontrado no diagnóstico e do acesso aos pontos de canalização. Não anunciamos um prazo fixo antes da avaliação. A janela de chegada é confirmada por telefone e depende da situação operacional.' },
