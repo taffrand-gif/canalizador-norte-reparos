@@ -160,6 +160,7 @@ const pages = [
   },
   {
     slug: 'instalacao-esquentadores',
+    bandeau: 'esquentador',
     file: 'instalacao-esquentadores.html',
     path: '/instalacao-esquentadores',
     title: 'Instalação de esquentadores em Trás-os-Montes | Norte Reparos',
@@ -394,6 +395,7 @@ const pages = [
   },
   {
     slug: 'manutencao-canalizacao',
+    bandeau: 'manutencao',
     file: 'manutencao-canalizacao.html',
     path: '/manutencao-canalizacao',
     title: 'Manutenção de canalização em Trás-os-Montes | Norte Reparos',
@@ -917,7 +919,8 @@ function render(page, tracking) {
     </header>`;
   const hero = `
     <section class="hero">
-      <div class="wrap">
+      <div class="wrap">${page.bandeau ? `
+        <div class="cnr-bandeau cnr-bandeau--${page.bandeau}" aria-hidden="true"></div>` : ''}
         <p class="eyebrow">${esc(page.eyebrow || 'Instalação · Manutenção')}</p>
         <h1>${esc(page.h1)}</h1>
         <p class="answer">${esc(page.answer)}</p>
@@ -998,7 +1001,7 @@ function render(page, tracking) {
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <script src="/counter.js" defer></script>
 <script type="application/ld+json">${schema}</script>
-${tracking}
+${tracking}${page.bandeau ? '\n<link rel="stylesheet" href="/cnr-bandeau.css">' : ''}
 </head>
 <body class="${page.slug === 'home' ? 'nr home' : 'nr'}">
 ${nav}

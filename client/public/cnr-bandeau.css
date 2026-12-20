@@ -1,0 +1,10 @@
+/* Bandeau photo par service (photos libres : Licence Unsplash, domaine public). Lot 2026-12-20. */
+html body .cnr-bandeau{display:block;width:100%;max-width:100%;height:180px;margin:0 0 1.2rem;border-radius:16px;background-color:#1f2933;background-size:cover;background-position:center}
+@media (max-width:640px){html body .cnr-bandeau{height:110px;border-radius:12px}}
+html body .cnr-bandeau.cnr-bandeau--fuga-agua{background-image:url(/images/services/fuga-agua.jpg);background-image:image-set(url(/images/services/fuga-agua.webp) type("image/webp"),url(/images/services/fuga-agua.jpg) type("image/jpeg"))}
+html body .cnr-bandeau.cnr-bandeau--contador{background-image:url(/images/services/contador.jpg);background-image:image-set(url(/images/services/contador.webp) type("image/webp"),url(/images/services/contador.jpg) type("image/jpeg"))}
+html body .cnr-bandeau.cnr-bandeau--esgoto{background-image:url(/images/services/esgoto.jpg);background-image:image-set(url(/images/services/esgoto.webp) type("image/webp"),url(/images/services/esgoto.jpg) type("image/jpeg"))}
+html body .cnr-bandeau.cnr-bandeau--esquentador{background-image:url(/images/services/esquentador.jpg);background-image:image-set(url(/images/services/esquentador.webp) type("image/webp"),url(/images/services/esquentador.jpg) type("image/jpeg"))}
+html body .cnr-bandeau.cnr-bandeau--pressao-agua{background-image:url(/images/services/pressao-agua.jpg);background-image:image-set(url(/images/services/pressao-agua.webp) type("image/webp"),url(/images/services/pressao-agua.jpg) type("image/jpeg"))}
+html body .cnr-bandeau.cnr-bandeau--autoclismo{background-image:url(/images/services/autoclismo.jpg);background-image:image-set(url(/images/services/autoclismo.webp) type("image/webp"),url(/images/services/autoclismo.jpg) type("image/jpeg"))}
+html body .cnr-bandeau.cnr-bandeau--manutencao{background-image:url(/images/services/manutencao.jpg);background-image:image-set(url(/images/services/manutencao.webp) type("image/webp"),url(/images/services/manutencao.jpg) type("image/jpeg"))}
