@@ -87,7 +87,7 @@ export default function GuiaPrevencaoEsgotos() {
             "@context": "https://schema.org",
             "@type": "Article",
             "headline": "Prevenção de Entupimentos de Esgoto: Guia Prático 2026",
-            "description": "Guia informativo de prevenção de entupimentos do esgoto: o que deitar e o que nunca deitar, manutenção da fossa séptica, check-list sazonal e quando chamar canalizador. Espelho do pilar canalizador-urgente.pt/desentupimento-esgoto.",
+            "description": "Guia informativo de prevenção de entupimentos do esgoto: o que deitar e o que nunca deitar, manutenção da fossa séptica, check-list sazonal e quando chamar canalizador.",
             "author": { "@type": "Organization", "name": "Norte Reparos" },
             "publisher": {
               "@type": "Organization",
@@ -133,7 +133,7 @@ export default function GuiaPrevencaoEsgotos() {
           <div className="bg-amber-50 border-l-4 border-amber-500 p-6 mb-8">
             <p className="text-lg font-semibold text-gray-900 mb-2">Em resumo:</p>
             <p className="text-gray-800">
-              A maioria dos entupimentos do esgoto <strong>não é inevitável</strong>: resulta do que se deita na sanita e no lava-loiça, da ausência de uma rotina mínima de manutenção, e da falta de vigilância sobre a fossa séptica. Este guia concentra-se no que depende de si — o que entra na rede, o que se limpa, quando se chama o profissional — para reduzir a probabilidade de uma emergência. Quando o problema aparece, a página pilar do site irmão <strong>canalizador-urgente.pt</strong> cobre o diagnóstico e a intervenção 24h; este guia cobre a parte que evita que lá tenha de chegar.
+              A maioria dos entupimentos do esgoto <strong>não é inevitável</strong>: resulta do que se deita na sanita e no lava-loiça, da ausência de uma rotina mínima de manutenção, e da falta de vigilância sobre a fossa séptica. Este guia concentra-se no que depende de si — o que entra na rede, o que se limpa, quando se chama o profissional — para reduzir a probabilidade de uma emergência. Quando o problema aparece, o site irmão <strong>canalizador-urgente.pt</strong> cobre o diagnóstico e a intervenção 24h; este guia cobre a parte que evita que lá tenha de chegar.
             </p>
           </div>
 
@@ -265,7 +265,7 @@ export default function GuiaPrevencaoEsgotos() {
           </div>
 
           <div className="mt-8 p-6 bg-gray-50 border-l-4 border-gray-400 rounded-r-lg">
-            <h2 className="text-xl font-bold text-gray-900 mb-3">Página pilar urgência (2.º resultado orgânico)</h2>
+            <h2 className="text-xl font-bold text-gray-900 mb-3">Precisa de intervenção urgente?</h2>
             <p className="text-gray-700 mb-3">
               Esta página cobre a parte <strong>informativa e de prevenção</strong>. Se precisa de intervenção profissional em desentupimento de esgoto, a página abaixo cobre diagnóstico por câmara, máquina elétrica de molas DN110/DN125 e tarifário 24h:
             </p>

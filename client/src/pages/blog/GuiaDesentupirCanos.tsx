@@ -84,7 +84,7 @@ export default function GuiaDesentupirCanos() {
             "@context": "https://schema.org",
             "@type": "Article",
             "headline": "Desentupir Canos: Causas, Prevenção e Quando Não Tentar Sozinho",
-            "description": "Guia informativo sobre entupimento de canos: causas habituais, prevenção, métodos caseiros, limites e quando chamar canalizador. Espelho do pilar canalizador-urgente.pt/desentupir-canos.",
+            "description": "Guia informativo sobre entupimento de canos: causas habituais, prevenção, métodos caseiros, limites e quando chamar canalizador.",
             "author": { "@type": "Organization", "name": "Norte Reparos" },
             "publisher": {
               "@type": "Organization",
@@ -241,7 +241,7 @@ export default function GuiaDesentupirCanos() {
             </div>
             <div>
               <h3 className="font-bold text-gray-900 mb-2 text-xl">Quanto custa prevenir/reparar entupimentos?</h3>
-              <p className="text-gray-700">A tarifa interna de canalizador é 70 €/h. A deslocação segue a grelha deslocação 30 € em dias úteis e 50 € à noite, fins de semana e feriados; mão de obra: 70 €/hora em dias úteis (9h–18h) e 100 €/hora à noite (18h–9h), fins de semana e feriados. O orçamento por escrito é preparado antes da intervenção, sem surpresas; o valor de uma inspeção ou reparação depende do diagnóstico.</p>
+              <p className="text-gray-700">A mão de obra de canalizador é 70 €/h. A deslocação segue a grelha deslocação 30 € em dias úteis e 50 € à noite, fins de semana e feriados; mão de obra: 70 €/hora em dias úteis (9h–18h) e 100 €/hora à noite (18h–9h), fins de semana e feriados. O orçamento por escrito é preparado antes da intervenção, sem surpresas; o valor de uma inspeção ou reparação depende do diagnóstico.</p>
             </div>
             <div>
               <h3 className="font-bold text-gray-900 mb-2 text-xl">Fossa séptica cheia pode apresentar-se como entupimento?</h3>
@@ -265,7 +265,7 @@ export default function GuiaDesentupirCanos() {
           </div>
 
           <div className="mt-8 p-6 bg-gray-50 border-l-4 border-gray-400 rounded-r-lg">
-            <h2 className="text-xl font-bold text-gray-900 mb-3">Página pilar urgência (2.º resultado orgânico)</h2>
+            <h2 className="text-xl font-bold text-gray-900 mb-3">Precisa de intervenção urgente?</h2>
             <p className="text-gray-700 mb-3">
               Esta página cobre a parte <strong>informativa e de prevenção</strong>. Se precisa de desentupimento de canos em curso, a página abaixo cobre diagnóstico, intervenção e tarifário 24h:
             </p>
