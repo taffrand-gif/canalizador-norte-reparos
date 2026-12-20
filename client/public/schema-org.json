@@ -6,22 +6,24 @@
  "image": "https://canalizador-norte-reparos.pt/images-optimized/hero/hero-plumber-portugal.jpg",
  "description": "Serviços de canalizador profissional",
  "address": {
- "@type": "PostalAddress",
- "streetAddress": "Trás-os-Montes, Portugal",
- "addressLocality": "Trás-os-Montes",
- "addressRegion": "Trás-os-Montes",
- "addressCountry": "PT",
- "postalCode": "5340"
+  "@type": "PostalAddress",
+  "addressRegion": "Trás-os-Montes",
+  "addressCountry": "PT"
  },
  "telephone": "+351928484451",
  "openingHours": [
- "Mo-Fr 08:00-18:00",
- "Sa 09:00-13:00"
+  "Mo-Fr 08:00-18:00",
+  "Sa 09:00-13:00"
  ],
- "priceRange":"€€",
- "areaServed":[{"@type":"AdministrativeArea","name":"Trás-os-Montes"}],
+ "priceRange": "€€",
+ "areaServed": [
+  {
+   "@type": "AdministrativeArea",
+   "name": "Trás-os-Montes"
+  }
+ ],
  "sameAs": [
- "https://www.facebook.com/canalizador-norte-reparos.pt",
- "https://www.instagram.com/canalizador-norte-reparos.pt"
+  "https://www.facebook.com/canalizador-norte-reparos.pt",
+  "https://www.instagram.com/canalizador-norte-reparos.pt"
  ]
 }
