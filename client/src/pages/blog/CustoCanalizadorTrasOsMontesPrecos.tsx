@@ -333,8 +333,8 @@ const CustoCanalizadorTrasOsMontesPrecos: React.FC = () => {
  <div>
  <h4 className="font-bold text-gray-900 mb-2">Exija garantia</h4>
  <p className="text-gray-700">
- Serviços de canalização devem ter garantia mínima de 1 ano para mão-de-obra.
- Materiais têm garantia do fabricante (normalmente 2-5 anos).
+ Pergunte antes da intervenção o que está coberto.
+ Nos equipamentos e peças aplica-se a garantia do fabricante.
  </p>
  </div>
  </div>
