@@ -149,7 +149,7 @@ export default function Contactos() {
  <div>
  <h3 className="font-bold text-base sm:text-lg text-gray-900 mb-2">Zona de Cobertura</h3>
  <p className="text-gray-700 text-sm sm:text-base">
-Todo o distrito de Bragança, Vila Real, Guarda e Viseu
+Distritos de Bragança e Vila Real, parte da Guarda e de Viseu
  </p>
  </div>
  </div>
@@ -387,7 +387,7 @@ Todo o distrito de Bragança, Vila Real, Guarda e Viseu
  Nossa Localização
  </h2>
  <p className="text-base sm:text-lg text-gray-700 mb-6 sm:mb-8">
-Servimos toda a região de Trás-os-Montes — distrito de Bragança, Vila Real, Guarda e Viseu
+Servimos Trás-os-Montes — distritos de Bragança e Vila Real e parte dos distritos da Guarda e de Viseu
  </p>
  <div className="bg-gray-200 rounded-lg h-64 sm:h-96 flex items-center justify-center">
  <p className="text-gray-600 text-sm sm:text-base">
