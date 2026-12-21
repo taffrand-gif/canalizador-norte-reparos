@@ -765,7 +765,7 @@ const QuantoCustaCanalizadorPortugal: React.FC = () => {
  <li>✅ Seguro responsabilidade civil</li>
  </ul>
  <ul className="text-green-800 space-y-2">
- <li>✅ Garantia do trabalho (6-12 meses</li>
+ <li>✅ Garantia do fabricante nos equipamentos e peças</li>
  <li>✅ Pagamento faseado (sinal + final</li>
  <li>✅ Recibo/fatura oficial</li>
  <li>✅ Avaliações positivas online</li>
@@ -856,13 +856,8 @@ const QuantoCustaCanalizadorPortugal: React.FC = () => {
  <div className="bg-gray-50 p-6 rounded-xl">
  <h3 className="font-bold text-gray-900 mb-3">Canalizador dá garantia do trabalho?</h3>
  <p className="text-gray-700 mb-2">
- <strong>Profissionais sérios oferecem garantia:</strong>
+ Nos equipamentos e peças aplica-se a garantia do fabricante. Pergunte antes da intervenção o que está coberto.
  </p>
- <ul className="text-gray-600 space-y-1 ml-4">
- <li>• Reparações: 3-6 meses garantia</li>
- <li>• Instalações: 6-12 meses garantia</li>
- <li>• Trabalhos complexos: até 24 meses</li>
- </ul>
  <p className="text-red-700 font-semibold mt-3">
  ⚠️ Exija orçamento por escrito e fatura com NIF
  </p>
