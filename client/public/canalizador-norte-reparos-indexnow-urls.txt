@@ -1715,6 +1715,7 @@ https://canalizador-norte-reparos.pt/canalizador-limoes
 https://canalizador-norte-reparos.pt/canalizador-linhares
 https://canalizador-norte-reparos.pt/canalizador-lixa-do-alvao
 https://canalizador-norte-reparos.pt/canalizador-lodoes
+https://canalizador-norte-reparos.pt/canalizador-loivos-da-ribeira
 https://canalizador-norte-reparos.pt/canalizador-loivos-do-monte
 https://canalizador-norte-reparos.pt/canalizador-loivos
 https://canalizador-norte-reparos.pt/canalizador-lombo
@@ -2037,6 +2038,7 @@ https://canalizador-norte-reparos.pt/canalizador-sanjurge
 https://canalizador-norte-reparos.pt/canalizador-santa-comba-de-rossas
 https://canalizador-norte-reparos.pt/canalizador-santa-comba-de-vilarica
 https://canalizador-norte-reparos.pt/canalizador-santa-combinha
+https://canalizador-norte-reparos.pt/canalizador-santa-cruz-do-douro
 https://canalizador-norte-reparos.pt/canalizador-santa-cruz
 https://canalizador-norte-reparos.pt/canalizador-santa-eugenia
 https://canalizador-norte-reparos.pt/canalizador-santa-justa
@@ -2083,6 +2085,7 @@ https://canalizador-norte-reparos.pt/canalizador-sao-pedro-velho
 https://canalizador-norte-reparos.pt/canalizador-sao-romao-de-aregos
 https://canalizador-norte-reparos.pt/canalizador-sao-romao
 https://canalizador-norte-reparos.pt/canalizador-sao-salvador
+https://canalizador-norte-reparos.pt/canalizador-sao-tome-de-covelas
 https://canalizador-norte-reparos.pt/canalizador-sao-tome-do-castelo
 https://canalizador-norte-reparos.pt/canalizador-sao-vicente
 https://canalizador-norte-reparos.pt/canalizador-sapiaos
@@ -2306,6 +2309,7 @@ https://canalizador-norte-reparos.pt/canalizador-urgente-vinhais
 https://canalizador-norte-reparos.pt/canalizador-urros
 https://canalizador-norte-reparos.pt/canalizador-uva
 https://canalizador-norte-reparos.pt/canalizador-vacalar
+https://canalizador-norte-reparos.pt/canalizador-valadares
 https://canalizador-norte-reparos.pt/canalizador-valbom-da-trindade
 https://canalizador-norte-reparos.pt/canalizador-valbom-de-figos
 https://canalizador-norte-reparos.pt/canalizador-valdigem
@@ -2373,6 +2377,7 @@ https://canalizador-norte-reparos.pt/canalizador-vermiosa
 https://canalizador-norte-reparos.pt/canalizador-viade-de-baixo
 https://canalizador-norte-reparos.pt/canalizador-viariz
 https://canalizador-norte-reparos.pt/canalizador-vidago
+https://canalizador-norte-reparos.pt/canalizador-vide-entre-vinhas
 https://canalizador-norte-reparos.pt/canalizador-viduedo
 https://canalizador-norte-reparos.pt/canalizador-vila-boa-de-ousilhao
 https://canalizador-norte-reparos.pt/canalizador-vila-boa
@@ -4464,6 +4469,7 @@ https://canalizador-norte-reparos.pt/canalizador-uniao-das-freguesias-de-aguiar-
 https://canalizador-norte-reparos.pt/canalizador-uniao-das-freguesias-de-sequeiros-e-gradiz
 https://canalizador-norte-reparos.pt/canalizador-uniao-das-freguesias-de-souto-de-aguiar-da-beira-e-valverde
 https://canalizador-norte-reparos.pt/canalizador-muxagata-2
+https://canalizador-norte-reparos.pt/canalizador-queiriz
 https://canalizador-norte-reparos.pt/canalizador-uniao-das-freguesias-de-cortico-e-vila-cha
 https://canalizador-norte-reparos.pt/canalizador-uniao-das-freguesias-de-sobral-pichorro-e-fuinhas
 https://canalizador-norte-reparos.pt/canalizador-atei
