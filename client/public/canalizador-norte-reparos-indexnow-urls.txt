@@ -1054,10 +1054,8 @@ https://canalizador-norte-reparos.pt/canalizador-autoclismo-izeda
 https://canalizador-norte-reparos.pt/canalizador-autoclismo-lalim
 https://canalizador-norte-reparos.pt/canalizador-autoclismo-lamego
 https://canalizador-norte-reparos.pt/canalizador-autoclismo-lazarim
-https://canalizador-norte-reparos.pt/canalizador-autoclismo-lixa
 https://canalizador-norte-reparos.pt/canalizador-autoclismo-lordelo
 https://canalizador-norte-reparos.pt/canalizador-autoclismo-macedo-de-cavaleiros
-https://canalizador-norte-reparos.pt/canalizador-autoclismo-marco-de-canaveses
 https://canalizador-norte-reparos.pt/canalizador-autoclismo-marialva
 https://canalizador-norte-reparos.pt/canalizador-autoclismo-mesao-frio
 https://canalizador-norte-reparos.pt/canalizador-autoclismo-miranda-do-douro
@@ -1201,9 +1199,7 @@ https://canalizador-norte-reparos.pt/canalizador-canalizacao-nova-izeda
 https://canalizador-norte-reparos.pt/canalizador-canalizacao-nova-lalim
 https://canalizador-norte-reparos.pt/canalizador-canalizacao-nova-lamego
 https://canalizador-norte-reparos.pt/canalizador-canalizacao-nova-lazarim
-https://canalizador-norte-reparos.pt/canalizador-canalizacao-nova-lixa
 https://canalizador-norte-reparos.pt/canalizador-canalizacao-nova-lordelo
-https://canalizador-norte-reparos.pt/canalizador-canalizacao-nova-marco-de-canaveses
 https://canalizador-norte-reparos.pt/canalizador-canalizacao-nova-marialva
 https://canalizador-norte-reparos.pt/canalizador-canalizacao-nova-mesao-frio
 https://canalizador-norte-reparos.pt/canalizador-canalizacao-nova-miranda-do-douro
@@ -1381,10 +1377,8 @@ https://canalizador-norte-reparos.pt/canalizador-desentupimento-izeda
 https://canalizador-norte-reparos.pt/canalizador-desentupimento-lalim
 https://canalizador-norte-reparos.pt/canalizador-desentupimento-lamego
 https://canalizador-norte-reparos.pt/canalizador-desentupimento-lazarim
-https://canalizador-norte-reparos.pt/canalizador-desentupimento-lixa
 https://canalizador-norte-reparos.pt/canalizador-desentupimento-lordelo
 https://canalizador-norte-reparos.pt/canalizador-desentupimento-macedo-de-cavaleiros
-https://canalizador-norte-reparos.pt/canalizador-desentupimento-marco-de-canaveses
 https://canalizador-norte-reparos.pt/canalizador-desentupimento-marialva
 https://canalizador-norte-reparos.pt/canalizador-desentupimento-mesao-frio
 https://canalizador-norte-reparos.pt/canalizador-desentupimento-miranda-do-douro
@@ -1485,10 +1479,8 @@ https://canalizador-norte-reparos.pt/canalizador-esquentador-izeda
 https://canalizador-norte-reparos.pt/canalizador-esquentador-lalim
 https://canalizador-norte-reparos.pt/canalizador-esquentador-lamego
 https://canalizador-norte-reparos.pt/canalizador-esquentador-lazarim
-https://canalizador-norte-reparos.pt/canalizador-esquentador-lixa
 https://canalizador-norte-reparos.pt/canalizador-esquentador-lordelo
 https://canalizador-norte-reparos.pt/canalizador-esquentador-macedo-de-cavaleiros
-https://canalizador-norte-reparos.pt/canalizador-esquentador-marco-de-canaveses
 https://canalizador-norte-reparos.pt/canalizador-esquentador-marialva
 https://canalizador-norte-reparos.pt/canalizador-esquentador-mesao-frio
 https://canalizador-norte-reparos.pt/canalizador-esquentador-miranda-do-douro
@@ -1559,7 +1551,6 @@ https://canalizador-norte-reparos.pt/canalizador-fiolhoso
 https://canalizador-norte-reparos.pt/canalizador-folgosa
 https://canalizador-norte-reparos.pt/canalizador-folhada
 https://canalizador-norte-reparos.pt/canalizador-folhadela
-https://canalizador-norte-reparos.pt/canalizador-fonfra
 https://canalizador-norte-reparos.pt/canalizador-fontao
 https://canalizador-norte-reparos.pt/canalizador-fonte-da-urze
 https://canalizador-norte-reparos.pt/canalizador-fonte-longa
@@ -1611,10 +1602,8 @@ https://canalizador-norte-reparos.pt/canalizador-fuga-agua-izeda
 https://canalizador-norte-reparos.pt/canalizador-fuga-agua-lalim
 https://canalizador-norte-reparos.pt/canalizador-fuga-agua-lamego
 https://canalizador-norte-reparos.pt/canalizador-fuga-agua-lazarim
-https://canalizador-norte-reparos.pt/canalizador-fuga-agua-lixa
 https://canalizador-norte-reparos.pt/canalizador-fuga-agua-lordelo
 https://canalizador-norte-reparos.pt/canalizador-fuga-agua-macedo-de-cavaleiros
-https://canalizador-norte-reparos.pt/canalizador-fuga-agua-marco-de-canaveses
 https://canalizador-norte-reparos.pt/canalizador-fuga-agua-marialva
 https://canalizador-norte-reparos.pt/canalizador-fuga-agua-mesao-frio
 https://canalizador-norte-reparos.pt/canalizador-fuga-agua-miranda-do-douro
@@ -1663,7 +1652,6 @@ https://canalizador-norte-reparos.pt/canalizador-fuga-agua-vimioso
 https://canalizador-norte-reparos.pt/canalizador-fuga-agua-vinhais
 https://canalizador-norte-reparos.pt/canalizador-fuinhas
 https://canalizador-norte-reparos.pt/canalizador-galafura
-https://canalizador-norte-reparos.pt/canalizador-gallegos-del-ro
 https://canalizador-norte-reparos.pt/canalizador-gandaricas
 https://canalizador-norte-reparos.pt/canalizador-gatao
 https://canalizador-norte-reparos.pt/canalizador-gateira
@@ -1727,9 +1715,7 @@ https://canalizador-norte-reparos.pt/canalizador-limaos
 https://canalizador-norte-reparos.pt/canalizador-limoes
 https://canalizador-norte-reparos.pt/canalizador-linhares
 https://canalizador-norte-reparos.pt/canalizador-lixa-do-alvao
-https://canalizador-norte-reparos.pt/canalizador-lixa
 https://canalizador-norte-reparos.pt/canalizador-lodoes
-https://canalizador-norte-reparos.pt/canalizador-loivos-da-ribeira
 https://canalizador-norte-reparos.pt/canalizador-loivos-do-monte
 https://canalizador-norte-reparos.pt/canalizador-loivos
 https://canalizador-norte-reparos.pt/canalizador-lombo
@@ -1744,7 +1730,6 @@ https://canalizador-norte-reparos.pt/canalizador-macedinho
 https://canalizador-norte-reparos.pt/canalizador-macedo-de-cavaleiros
 https://canalizador-norte-reparos.pt/canalizador-macedo-do-mato
 https://canalizador-norte-reparos.pt/canalizador-macedo-do-peso
-https://canalizador-norte-reparos.pt/canalizador-maceira
 https://canalizador-norte-reparos.pt/canalizador-macores
 https://canalizador-norte-reparos.pt/canalizador-madalena
 https://canalizador-norte-reparos.pt/canalizador-magueija
@@ -1753,7 +1738,6 @@ https://canalizador-norte-reparos.pt/canalizador-malhadas
 https://canalizador-norte-reparos.pt/canalizador-malta
 https://canalizador-norte-reparos.pt/canalizador-mancelos
 https://canalizador-norte-reparos.pt/canalizador-manigoto
-https://canalizador-norte-reparos.pt/canalizador-marco-de-canaveses
 https://canalizador-norte-reparos.pt/canalizador-marialva
 https://canalizador-norte-reparos.pt/canalizador-marmelos
 https://canalizador-norte-reparos.pt/canalizador-martim
@@ -1862,7 +1846,6 @@ https://canalizador-norte-reparos.pt/canalizador-paramio
 https://canalizador-norte-reparos.pt/canalizador-pardelhas
 https://canalizador-norte-reparos.pt/canalizador-paredes-da-beira
 https://canalizador-norte-reparos.pt/canalizador-paredes
-https://canalizador-norte-reparos.pt/canalizador-pas
 https://canalizador-norte-reparos.pt/canalizador-passo
 https://canalizador-norte-reparos.pt/canalizador-passos
 https://canalizador-norte-reparos.pt/canalizador-paus
@@ -1934,10 +1917,8 @@ https://canalizador-norte-reparos.pt/canalizador-pressao-agua-izeda
 https://canalizador-norte-reparos.pt/canalizador-pressao-agua-lalim
 https://canalizador-norte-reparos.pt/canalizador-pressao-agua-lamego
 https://canalizador-norte-reparos.pt/canalizador-pressao-agua-lazarim
-https://canalizador-norte-reparos.pt/canalizador-pressao-agua-lixa
 https://canalizador-norte-reparos.pt/canalizador-pressao-agua-lordelo
 https://canalizador-norte-reparos.pt/canalizador-pressao-agua-macedo-de-cavaleiros
-https://canalizador-norte-reparos.pt/canalizador-pressao-agua-marco-de-canaveses
 https://canalizador-norte-reparos.pt/canalizador-pressao-agua-marialva
 https://canalizador-norte-reparos.pt/canalizador-pressao-agua-mesao-frio
 https://canalizador-norte-reparos.pt/canalizador-pressao-agua-miranda-do-douro
@@ -2003,7 +1984,6 @@ https://canalizador-norte-reparos.pt/canalizador-quintela-de-lampacas
 https://canalizador-norte-reparos.pt/canalizador-quiras
 https://canalizador-norte-reparos.pt/canalizador-rabacal
 https://canalizador-norte-reparos.pt/canalizador-rabal
-https://canalizador-norte-reparos.pt/canalizador-randn
 https://canalizador-norte-reparos.pt/canalizador-ranhados
 https://canalizador-norte-reparos.pt/canalizador-rapa
 https://canalizador-norte-reparos.pt/canalizador-ratoeira
@@ -2027,7 +2007,6 @@ https://canalizador-norte-reparos.pt/canalizador-rio-de-onor
 https://canalizador-norte-reparos.pt/canalizador-rio-frio
 https://canalizador-norte-reparos.pt/canalizador-rio-torto
 https://canalizador-norte-reparos.pt/canalizador-riodades
-https://canalizador-norte-reparos.pt/canalizador-riofro-de-aliste
 https://canalizador-norte-reparos.pt/canalizador-rocamondo
 https://canalizador-norte-reparos.pt/canalizador-rogodeiro
 https://canalizador-norte-reparos.pt/canalizador-roios
@@ -2059,7 +2038,6 @@ https://canalizador-norte-reparos.pt/canalizador-sanjurge
 https://canalizador-norte-reparos.pt/canalizador-santa-comba-de-rossas
 https://canalizador-norte-reparos.pt/canalizador-santa-comba-de-vilarica
 https://canalizador-norte-reparos.pt/canalizador-santa-combinha
-https://canalizador-norte-reparos.pt/canalizador-santa-cruz-do-douro
 https://canalizador-norte-reparos.pt/canalizador-santa-cruz
 https://canalizador-norte-reparos.pt/canalizador-santa-eugenia
 https://canalizador-norte-reparos.pt/canalizador-santa-justa
@@ -2106,7 +2084,6 @@ https://canalizador-norte-reparos.pt/canalizador-sao-pedro-velho
 https://canalizador-norte-reparos.pt/canalizador-sao-romao-de-aregos
 https://canalizador-norte-reparos.pt/canalizador-sao-romao
 https://canalizador-norte-reparos.pt/canalizador-sao-salvador
-https://canalizador-norte-reparos.pt/canalizador-sao-tome-de-covelas
 https://canalizador-norte-reparos.pt/canalizador-sao-tome-do-castelo
 https://canalizador-norte-reparos.pt/canalizador-sao-vicente
 https://canalizador-norte-reparos.pt/canalizador-sapiaos
@@ -2193,10 +2170,8 @@ https://canalizador-norte-reparos.pt/canalizador-torneira-izeda
 https://canalizador-norte-reparos.pt/canalizador-torneira-lalim
 https://canalizador-norte-reparos.pt/canalizador-torneira-lamego
 https://canalizador-norte-reparos.pt/canalizador-torneira-lazarim
-https://canalizador-norte-reparos.pt/canalizador-torneira-lixa
 https://canalizador-norte-reparos.pt/canalizador-torneira-lordelo
 https://canalizador-norte-reparos.pt/canalizador-torneira-macedo-de-cavaleiros
-https://canalizador-norte-reparos.pt/canalizador-torneira-marco-de-canaveses
 https://canalizador-norte-reparos.pt/canalizador-torneira-marialva
 https://canalizador-norte-reparos.pt/canalizador-torneira-mesao-frio
 https://canalizador-norte-reparos.pt/canalizador-torneira-miranda-do-douro
@@ -2281,10 +2256,8 @@ https://canalizador-norte-reparos.pt/canalizador-urgente-izeda
 https://canalizador-norte-reparos.pt/canalizador-urgente-lalim
 https://canalizador-norte-reparos.pt/canalizador-urgente-lamego
 https://canalizador-norte-reparos.pt/canalizador-urgente-lazarim
-https://canalizador-norte-reparos.pt/canalizador-urgente-lixa
 https://canalizador-norte-reparos.pt/canalizador-urgente-lordelo
 https://canalizador-norte-reparos.pt/canalizador-urgente-macedo-de-cavaleiros
-https://canalizador-norte-reparos.pt/canalizador-urgente-marco-de-canaveses
 https://canalizador-norte-reparos.pt/canalizador-urgente-marialva
 https://canalizador-norte-reparos.pt/canalizador-urgente-mesao-frio
 https://canalizador-norte-reparos.pt/canalizador-urgente-miranda-do-douro
@@ -2334,7 +2307,6 @@ https://canalizador-norte-reparos.pt/canalizador-urgente-vinhais
 https://canalizador-norte-reparos.pt/canalizador-urros
 https://canalizador-norte-reparos.pt/canalizador-uva
 https://canalizador-norte-reparos.pt/canalizador-vacalar
-https://canalizador-norte-reparos.pt/canalizador-valadares
 https://canalizador-norte-reparos.pt/canalizador-valbom-da-trindade
 https://canalizador-norte-reparos.pt/canalizador-valbom-de-figos
 https://canalizador-norte-reparos.pt/canalizador-valdigem
@@ -2343,7 +2315,6 @@ https://canalizador-norte-reparos.pt/canalizador-valdujo
 https://canalizador-norte-reparos.pt/canalizador-vale-benfeito
 https://canalizador-norte-reparos.pt/canalizador-vale-bom-pitez
 https://canalizador-norte-reparos.pt/canalizador-vale-da-madre
-https://canalizador-norte-reparos.pt/canalizador-vale-da-mula
 https://canalizador-norte-reparos.pt/canalizador-vale-da-porca
 https://canalizador-norte-reparos.pt/canalizador-vale-da-sancha
 https://canalizador-norte-reparos.pt/canalizador-vale-das-fontes
@@ -2402,12 +2373,9 @@ https://canalizador-norte-reparos.pt/canalizador-ventoselo
 https://canalizador-norte-reparos.pt/canalizador-vermiosa
 https://canalizador-norte-reparos.pt/canalizador-viade-de-baixo
 https://canalizador-norte-reparos.pt/canalizador-viariz
-https://canalizador-norte-reparos.pt/canalizador-vias
 https://canalizador-norte-reparos.pt/canalizador-vidago
-https://canalizador-norte-reparos.pt/canalizador-vide-entre-vinhas
 https://canalizador-norte-reparos.pt/canalizador-viduedo
 https://canalizador-norte-reparos.pt/canalizador-vila-boa-de-ousilhao
-https://canalizador-norte-reparos.pt/canalizador-vila-boa-do-mondego
 https://canalizador-norte-reparos.pt/canalizador-vila-boa
 https://canalizador-norte-reparos.pt/canalizador-vila-caiz
 https://canalizador-norte-reparos.pt/canalizador-vila-cha-da-beira
@@ -4235,9 +4203,7 @@ https://canalizador-norte-reparos.pt/canalizador-pinhel
 https://canalizador-norte-reparos.pt/canalizador-trancoso
 https://canalizador-norte-reparos.pt/canalizador-almeida
 https://canalizador-norte-reparos.pt/canalizador-celorico-da-beira
-https://canalizador-norte-reparos.pt/canalizador-guarda
 https://canalizador-norte-reparos.pt/canalizador-aguiar-da-beira
-https://canalizador-norte-reparos.pt/canalizador-fornos-de-algodres
 https://canalizador-norte-reparos.pt/canalizador-uniao-das-freguesias-de-ala-e-vilarinho-do-monte
 https://canalizador-norte-reparos.pt/canalizador-uniao-das-freguesias-de-bornes-e-burga
 https://canalizador-norte-reparos.pt/canalizador-uniao-das-freguesias-de-castelaos-e-vilar-do-monte
@@ -4489,7 +4455,6 @@ https://canalizador-norte-reparos.pt/canalizador-uniao-das-freguesias-de-castelo
 https://canalizador-norte-reparos.pt/canalizador-uniao-das-freguesias-de-junca-e-naves
 https://canalizador-norte-reparos.pt/canalizador-uniao-das-freguesias-de-leomil-mido-senouras-e-aldeia-nova
 https://canalizador-norte-reparos.pt/canalizador-uniao-das-freguesias-de-malpartida-e-vale-de-coelha
-https://canalizador-norte-reparos.pt/canalizador-uniao-das-freguesias-de-miuzela-e-porto-de-ovelha
 https://canalizador-norte-reparos.pt/canalizador-vilar-formoso
 https://canalizador-norte-reparos.pt/canalizador-carrapichana
 https://canalizador-norte-reparos.pt/canalizador-forno-telheiro
@@ -4539,13 +4504,7 @@ https://canalizador-norte-reparos.pt/canalizador-pinheiro
 https://canalizador-norte-reparos.pt/canalizador-uniao-das-freguesias-de-aguiar-da-beira-e-coruche
 https://canalizador-norte-reparos.pt/canalizador-uniao-das-freguesias-de-sequeiros-e-gradiz
 https://canalizador-norte-reparos.pt/canalizador-uniao-das-freguesias-de-souto-de-aguiar-da-beira-e-valverde
-https://canalizador-norte-reparos.pt/canalizador-algodres
-https://canalizador-norte-reparos.pt/canalizador-casal-vasco
-https://canalizador-norte-reparos.pt/canalizador-figueiro-da-granja
-https://canalizador-norte-reparos.pt/canalizador-infias
-https://canalizador-norte-reparos.pt/canalizador-matanca
 https://canalizador-norte-reparos.pt/canalizador-muxagata-2
-https://canalizador-norte-reparos.pt/canalizador-queiriz
 https://canalizador-norte-reparos.pt/canalizador-uniao-das-freguesias-de-cortico-e-vila-cha
 https://canalizador-norte-reparos.pt/canalizador-uniao-das-freguesias-de-juncais-vila-ruiva-e-vila-soeiro-do-chao
 https://canalizador-norte-reparos.pt/canalizador-uniao-das-freguesias-de-sobral-pichorro-e-fuinhas
