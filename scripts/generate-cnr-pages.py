@@ -219,13 +219,13 @@ PILLARS = [
         "slug": "assistencia-redes",
         "title": "Assistência técnica a redes e seguradoras | Norte Reparos",
         "h1": "Assistência técnica a redes e seguradoras",
-        "description": "Prestação de assistência técnica no âmbito de redes de assistência e seguradoras, incluindo a AXA, segundo os procedimentos de cada rede.",
-        "answer": "A Norte Reparos presta assistência técnica no âmbito de redes de assistência e seguradoras, incluindo a AXA, seguindo os procedimentos e as condições de cada rede. O acionamento depende da apólice, da cobertura contratada e da autorização da rede. Não prometemos cobertura nem prazos que não estejam confirmados.",
+        "description": "Prestação de assistência técnica no âmbito de redes de assistência e seguradoras, segundo os procedimentos de cada rede.",
+        "answer": "A Norte Reparos presta assistência técnica no âmbito de redes de assistência e seguradoras, seguindo os procedimentos e as condições de cada rede. O acionamento depende da apólice, da cobertura contratada e da autorização da rede. Não prometemos cobertura nem prazos que não estejam confirmados.",
         "sections": [
             ("Como funciona o acionamento?", "O cliente contacta a sua seguradora ou rede de assistência e abre o pedido. A rede avalia a cobertura e encaminha o serviço para um prestador. Quando o pedido chega à Norte Reparos, confirmamos a morada, o tipo de intervenção e as condições de acesso."),
             ("Que serviços podem ser acionados?", "Deteção de fugas, reparações de canalização, desentupimentos e substituição de esquentadores ou termoacumuladores, conforme o âmbito definido pela rede. O serviço é executado dentro das condições autorizadas."),
             ("O cliente paga alguma coisa?", "Depende da apólice e da rede. Algumas coberturas incluem a intervenção; outras preveem franquias ou limites. A rede informa o cliente antes do serviço. A Norte Reparos não decide a cobertura."),
-            ("Trabalham com que redes?", "Trabalhamos no âmbito de redes de assistência e seguradoras, incluindo a AXA. A lista de redes ativas pode mudar; confirme o encaminhamento com a sua seguradora."),
+            ("Trabalham com que redes?", "Trabalhamos no âmbito de redes de assistência e seguradoras. A lista de redes ativas pode mudar; confirme o encaminhamento com a sua seguradora."),
         ],
         "faqs": [
             ("A Norte Reparos é uma seguradora?", "Não. Somos um prestador de serviços de canalização. A cobertura é decidida pela seguradora e pela rede de assistência."),
@@ -487,7 +487,7 @@ def services_block() -> str:
 <div class="svc"><h3><a href="/relatorio-seguradora">Relatório para seguradora</a></h3><p>Constatação, fotografias, localização, causa provável e recomendações. A aceitação depende da apólice.</p></div>
 <div class="svc"><h3><a href="/desentupimento">Desentupimento</a></h3><p>Desobstrução com FlexShaft K9-102 e alta pressão, conforme o diagnóstico.</p></div>
 <div class="svc"><h3><a href="/substituicao-esquentadores">Esquentadores e termoacumuladores</a></h3><p>Substituição de aparelhos elétricos e a gás, com verificação de ligação, ventilação e segurança.</p></div>
-<div class="svc"><h3><a href="/assistencia-redes">Assistência a redes e seguradoras</a></h3><p>Prestação de assistência técnica no âmbito de redes de assistência e seguradoras, incluindo a AXA.</p></div>
+<div class="svc"><h3><a href="/assistencia-redes">Assistência a redes e seguradoras</a></h3><p>Prestação de assistência técnica no âmbito de redes de assistência e seguradoras.</p></div>
 <div class="svc"><h3><a href="/servicos">Todos os serviços</a></h3><p>Reparação de canalização, substituição de equipamentos, instalação e manutenção.</p></div>
 </div></div>"""
 
