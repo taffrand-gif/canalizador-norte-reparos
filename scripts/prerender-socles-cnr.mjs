@@ -468,7 +468,7 @@ const pages = [
     sections: [
       section('Como é definida a zona?', `
         <p>A área de trabalho é Trás-os-Montes. Não prometemos uma intervenção sem confirmar primeiro a localização.</p>
-        <p>As localidades entre 125 km e 135 km são verificadas manualmente antes de confirmar a disponibilidade. Viseu e Tavira ficam fora da zona. Não assumimos pedidos fora de Portugal.</p>
+        <p>Cada localidade é verificada antes de confirmarmos a disponibilidade. Não assumimos pedidos fora de Portugal.</p>
         <p>A zona é uma referência operacional, não uma promessa de cobertura imediata. A confirmação depende da localização, do tipo de trabalho e da situação operacional.</p>
         <p>Quando a localidade está próxima do limite, pedimos o código postal e confirmamos a estrada utilizada. Não prometemos uma hora de chegada antes de validar a localização e a situação operacional.</p>
         <p>Se a localidade não estiver na lista, isso não significa que esteja automaticamente fora da cobertura. A confirmação é feita caso a caso.</p>
@@ -496,7 +496,6 @@ const pages = [
     ],
     faqs: [
       { q: 'Qual é a área de trabalho?', a: 'A área de trabalho é Trás-os-Montes. A disponibilidade é confirmada conforme a localização e a situação operacional.' },
-      { q: 'Cobrem Viseu ou Tavira?', a: 'Não. Viseu e Tavira ficam fora da área de trabalho, que é Trás-os-Montes. A disponibilidade é confirmada conforme a localização e a situação operacional.' },
       { q: 'Como sei se a minha localidade está coberta?', a: 'Indique a freguesia e o código postal por telefone ou WhatsApp. Confirmamos a localização e a disponibilidade antes de marcar qualquer intervenção.' },
       { q: 'A deslocação tem um preço fixo?', a: 'Em dias úteis, entre as 09:00 e as 18:00, a deslocação é de 30 €. À noite, aos fins de semana e feriados, é de 50 €. Os valores são TTC, com IVA incluído. Não há preço ao quilómetro.' },
       { q: 'Fazem intervenções fora de Portugal?', a: 'Não assumimos pedidos fora de Portugal. A área de trabalho é Trás-os-Montes.' }
