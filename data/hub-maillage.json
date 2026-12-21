@@ -344,6 +344,39 @@
  ],
  "groups": [
   {
+   "title": "Outras freguesias servidas",
+   "links": [
+    {
+     "href": "/canalizador-atei",
+     "text": "Canalizador em Atei"
+    },
+    {
+     "href": "/canalizador-loivos-da-ribeira",
+     "text": "Canalizador em Loivos da Ribeira"
+    },
+    {
+     "href": "/canalizador-queiriz",
+     "text": "Canalizador em Queiriz"
+    },
+    {
+     "href": "/canalizador-santa-cruz-do-douro",
+     "text": "Canalizador em Santa Cruz do Douro"
+    },
+    {
+     "href": "/canalizador-sao-tome-de-covelas",
+     "text": "Canalizador em São Tomé de Covelas"
+    },
+    {
+     "href": "/canalizador-valadares",
+     "text": "Canalizador em Valadares"
+    },
+    {
+     "href": "/canalizador-vide-entre-vinhas",
+     "text": "Canalizador em Vide Entre Vinhas"
+    }
+   ]
+  },
+  {
    "title": "Urgências e avarias",
    "links": [
     {
@@ -656,6 +689,6 @@
    ]
   }
  ],
- "count": 114,
+ "count": 121,
  "sans_ancre": []
 }
