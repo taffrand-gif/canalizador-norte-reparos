@@ -1,8 +1,10 @@
 # GATES.md — CNR lot de masse blogs : legacy interdit (« 24h/7 », « sem compromisso »)
 BASE: 99dd40f745 (origin/main, après merges #811/#812)
-HEAD: <à remplir au commit>
+HEAD: f312465f76b18550bfabb9d86dfcac73af67c371
 POPULATION: client/public/blog/*.html (923 fichiers) — hors blogs = 1559 fichiers client/public avec « 24h/7 » : HORS LOT (signalé)
-BRANCH: fix/cnr-blogs-legacy-masse-20261224
+FILES_SHA256: 10b485fd9cee6b434dc445e2216b10de050315a76c3e73768f8fe5fbcf4fd671
+POPULATION: 5415 (--served, HEAD f312465f76)
+BRANCH: fix/cnr-blogs-legacy-masse-20261224 (PR CNR #813)
 
 ## Objectif mesurable (1 ligne)
 0 occurrence de « 24h/7 » (regex `24h\s*/\s*7`) et de « sem compromisso » (insensible casse) dans les 923 blogs servis ; seuls ajouts de texte = wording canonique `availability.wording_pt_pt` (« Atendimento telefónico 24h/24, 7 dias por semana ») et « orçamento por escrito antes da intervenção ».
@@ -25,7 +27,8 @@ BRANCH: fix/cnr-blogs-legacy-masse-20261224
 | R8 | `orçamento por escrito sem compromisso` (casse) | `orçamento por escrito antes da intervenção` (casse conservée) |
 | R9 | `Receba orçamento por escrito e sem compromisso` | `Receba orçamento por escrito antes da intervenção` |
 | R10 | `Oferecemos orçamento por escrito sem compromisso` | `Oferecemos orçamento por escrito antes da intervenção` |
-| R11 | 6 phrases hors orçamento (liste exacte dans le script, chacune 1×) | réécriture minimale PT-PT sans « sem compromisso » (texte loggé par fichier) |
+| R11 | 9 phrases hors gabarit (liste exacte R11 dans le script, chacune 1×) | réécriture minimale PT-PT sans « sem compromisso » |
+| R12–R19 | 14 résidus hors gabarit (dry-run) : « Atendimento 24h/7d/7 dias », « Atendimento 24h/7 dias. », « emergências 24h/7d », « (24h/7) », « Service : 24h/7, 365 jours par an », « orçamento sem compromisso »… | CANON / retrait du chiffre |
 
 ## Gate
 - Motif : 766 blogs « Atendemos 24h/7 » (mesure 2026-12-24, main 99dd40f745) ; 1022 « sem compromisso » dans 692 blogs ; gabarits de masse générés en août 2026 (ancien wording).
@@ -42,4 +45,4 @@ source → build → grep HEAD → preview (production sur GO merge)
 valeur métier manquante · conflit de PR · base changée · preview inaccessible · périmètre dépassé
 
 ## Commande de clôture
-python3 ~/agents/done-gate/done-gate.py --repo ~/work/Sites/canalizador-norte-reparos --base 99dd40f745 --ref <HEAD> --gates GATES.cnr-blogs-legacy-masse-20261224.md --served-root client/public --lot-files-expect <N> --regen-mode replay --regen-cmd '<script> --apply'
+python3 ~/agents/done-gate/done-gate.py --repo ~/work/Sites/canalizador-norte-reparos --base 99dd40f745 --ref <HEAD> --gates GATES.cnr-blogs-legacy-masse-20261224.md --served --served-root client/public --pilot --expect <R hors lot> --pattern '24h\s*/\s*7|sem compromisso' --lot-files-expect 784 --lot-before-expect 4037 --regen-mode replay --regen-cmd '<script> --apply' --build-cmd 'npm run build' --level preview
