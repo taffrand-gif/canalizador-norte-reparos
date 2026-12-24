@@ -10,7 +10,7 @@ function CanalizadorUrgente() {
 
  // 5 FAQ alinhadas intenção MONEY (DFSEO CPC=14.63 EUR vol=170)
  // Schema.org FAQPage
- // R12: slogans 24h/7d purgés, doctrine «mediante confirmação»
+ // R12: slogans 24h/24 purgés, doctrine «mediante confirmação»
  const faqStructuredData = {
   "@context": "https://schema.org",
   "@type": "FAQPage",

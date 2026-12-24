@@ -65,7 +65,7 @@ export default function QuantoTempoDemoraArranjarFugaAgua() {
  "name": "Atendem urgências 24h em Trás-os-Montes?",
  "acceptedAnswer": {
  "@type": "Answer",
- "text": "Sim, 24h/7 dias em todo o distrito de Bragança, Vila Real e zonas envolventes. Chamadas urgentes têm prioridade na deslocação."
+ "text": "Sim, 24h/24, 7 dias por semana em todo o distrito de Bragança, Vila Real e zonas envolventes. Chamadas urgentes têm prioridade na deslocação."
  }
  }
  ]
@@ -110,7 +110,7 @@ export default function QuantoTempoDemoraArranjarFugaAgua() {
  },
  {
  factor: "Hora do dia",
- impacto: "Trabalhamos 24h/7 dias. O horário da chamada pode alterar a logística da deslocação, mas não a qualidade do serviço nem o valor do orçamento.",
+ impacto: "Trabalhamos 24h/24, 7 dias por semana. O horário da chamada pode alterar a logística da deslocação, mas não a qualidade do serviço nem o valor do orçamento.",
  icon: Clock
  },
  {
@@ -138,7 +138,7 @@ export default function QuantoTempoDemoraArranjarFugaAgua() {
  },
  {
  question: "Atendem urgências 24h em Trás-os-Montes?",
- answer: "Sim, 24h/7 dias em todo o distrito de Bragança, Vila Real e zonas envolventes. Chamadas urgentes têm prioridade na deslocação. Ligue 928 484 451 ou envie WhatsApp."
+ answer: "Sim, 24h/24, 7 dias por semana em todo o distrito de Bragança, Vila Real e zonas envolventes. Chamadas urgentes têm prioridade na deslocação. Ligue 928 484 451 ou envie WhatsApp."
  }
  ];
  return (
@@ -174,7 +174,7 @@ export default function QuantoTempoDemoraArranjarFugaAgua() {
  Não existe um tempo único. Depende do tipo de fuga, da localização e do acesso.
  </p>
  <p className="text-lg mb-8 opacity-95">
- A Norte Reparos dá-lhe o tempo estimado por escrito, no orçamento, antes de qualquer intervenção. Filipe Bragança — 24h/7 dias em Trás-os-Montes.
+ A Norte Reparos dá-lhe o tempo estimado por escrito, no orçamento, antes de qualquer intervenção. Filipe Bragança — 24h/24, 7 dias por semana em Trás-os-Montes.
  </p>
  <div className="flex flex-col sm:flex-row gap-4 justify-center">
  <a
@@ -287,7 +287,7 @@ export default function QuantoTempoDemoraArranjarFugaAgua() {
  </h2>
  <div className="max-w-4xl mx-auto space-y-4">
  {[
- { step: '1', title: 'Atendimento 24h/7d', desc: 'Atendemos a chamada ou WhatsApp. Esclarecemos o que fazer enquanto o técnico não chega (cortar água no contador, etc.).' },
+ { step: '1', title: 'Atendimento telefónico 24h/24, 7 dias por semana', desc: 'Atendemos a chamada ou WhatsApp. Esclarecemos o que fazer enquanto o técnico não chega (cortar água no contador, etc.).' },
  { step: '2', title: 'Diagnóstico no local', desc: 'Identificamos a fuga com equipamento profissional: câmara termográfica FLIR, câmara de inspeção 70 m. Sem partir o que não é preciso.' },
  { step: '3', title: 'Orçamento por escrito', desc: 'Explicamos o problema, indicamos a solução, dizemos quanto vai custar e quanto tempo vai demorar. Por escrito. Só começamos depois do seu OK.' },
  { step: '4', title: 'Reparação profissional', desc: 'Trabalhamos com peças de qualidade. Cortamos a água apenas no circuito afetado — não deixa a casa toda sem água.' },
@@ -336,7 +336,7 @@ export default function QuantoTempoDemoraArranjarFugaAgua() {
  </div>
  <div className="flex items-start gap-2">
  <CheckCircle className="w-5 h-5 text-[#1E5F8C] flex-shrink-0 mt-0.5" />
- <span>24h/7 dias · Trás-os-Montes</span>
+ <span>24h/24, 7 dias por semana · Trás-os-Montes</span>
  </div>
  </div>
  </div>
@@ -382,7 +382,7 @@ export default function QuantoTempoDemoraArranjarFugaAgua() {
  Fuga de água? Ligue, avaliamos e orçamentamos por escrito
  </h2>
  <p className="text-xl mb-8 max-w-2xl mx-auto">
- Atendimento 24h/7 dias em Trás-os-Montes · Orçamento por escrito antes de qualquer trabalho.
+ Atendimento 24h/24, 7 dias por semana em Trás-os-Montes · Orçamento por escrito antes de qualquer trabalho.
  </p>
  <div className="flex flex-col sm:flex-row gap-4 justify-center">
  <a

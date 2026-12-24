@@ -186,7 +186,7 @@ export default function AnchoringPrice({ serviceType = 'standard' }: AnchoringPr
  rel="noopener noreferrer"
  className="block w-full bg-green-600 hover:bg-green-700 text-white font-bold text-center px-6 py-4 rounded-lg transition-all duration-200 transform hover:scale-105 shadow-lg"
  >
- 💬 Pedir Orçamento Sem Compromisso
+ 💬 Pedir Orçamento por Escrito
  </a>
  </div>
  );

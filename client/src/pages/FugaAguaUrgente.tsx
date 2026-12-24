@@ -15,7 +15,7 @@ export default function FugaAguaUrgente() {
  meta.setAttribute('name', 'description');
  document.head.appendChild(meta);
  }
- meta.setAttribute('content', 'Fuga de água em casa? Técnico a caminho Atendimento. Paramos a fuga, evitamos danos maiores. Atendimento 24h/7d. Ligue +351 928 484 451.');
+ meta.setAttribute('content', 'Fuga de água em casa? Técnico a caminho. Paramos a fuga, evitamos danos maiores. Atendimento 24h/24. Ligue +351 928 484 451.');
  }, []);
  const faqSchema = {
  "@context": "https://schema.org",
@@ -26,7 +26,7 @@ export default function FugaAguaUrgente() {
  "name": "O que fazer quando tenho uma fuga de água urgente?",
  "acceptedAnswer": {
  "@type": "Answer",
- "text": "1) Feche a torneira de segurança principal. 2) Ligue mediante confirmação para +351 928 484 451. 3) Coloque baldes para minimizar danos. 4) Afaste equipamentos da água. Disponível 24h/7 dias."
+ "text": "1) Feche a torneira de segurança principal. 2) Ligue mediante confirmação para +351 928 484 451. 3) Coloque baldes para minimizar danos. 4) Afaste equipamentos da água. Disponível 24h/24, 7 dias por semana."
  }
  },
  {
@@ -42,7 +42,7 @@ export default function FugaAguaUrgente() {
  "name": "Quanto tempo demora a parar uma fuga de água?",
  "acceptedAnswer": {
  "@type": "Answer",
- "text": "Disponível 24h/7 dias. Paramos a fuga A confirmar na maioria dos casos. Arranjo completa em 1-2 horas dependendo da gravidade."
+ "text": "Disponível 24h/24, 7 dias por semana. Paramos a fuga A confirmar na maioria dos casos. Arranjo completa em 1-2 horas dependendo da gravidade."
  }
  }
  ]
@@ -53,9 +53,9 @@ export default function FugaAguaUrgente() {
  <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
  <EmotionalHero
  painPoint="FUGA DE ÁGUA URGENTE"
- headline="Fuga de Água? Paramos Disponível 24h/7 dias"
+ headline="Fuga de Água? Paramos a fuga: 24h/24, 7 dias por semana"
  subheadline="Sabemos o pânico que sente. Água a correr, danos a aumentar, conta de água a disparar. Não está sozinho. Estamos a caminho."
- urgencyText="Técnico Atendimento 24h • Chegamos Disponível 24h/7 dias"
+ urgencyText="Técnico 24h/24 • Chegamos ao local. Atendimento 24h/24, 7 dias por semana"
  phone={ACTIVE_CONFIG.phone}
  whatsapp={ACTIVE_CONFIG.whatsappNumber}
  whatsappMessage="Olá! Tenho uma fuga de água urgente. Preciso de ajuda imediata!"
@@ -66,7 +66,7 @@ export default function FugaAguaUrgente() {
  <PainPointSection
  title="Sabemos Exatamente Como Se Sente"
  subtitle="Uma fuga de água não é apenas um problema técnico. É stress, pânico e medo dos danos."
- empathyStatement="Já ajudámos centenas de famílias em Trás-os-Montes na mesma situação. Sabemos que cada minuto conta. Por isso, respondemos Disponível 24h/7 dias."
+ empathyStatement="Já ajudámos centenas de famílias em Trás-os-Montes na mesma situação. Sabemos que cada minuto conta. Por isso, respondemos ao telefone 24h/24, 7 dias por semana."
  painPoints={[
  {
  icon: 'alert',
@@ -95,7 +95,7 @@ export default function FugaAguaUrgente() {
  ]}
  />
  <SolutionTimeline
- title="Como Paramos a Sua Fuga Disponível 24h/7 dias"
+ title="Como Paramos a Sua Fuga Disponível 24h/24, 7 dias por semana"
  subtitle="Processo rápido, eficiente e sem stress. Você relaxa, nós resolvemos."
  totalTime="30-alguns minutos"
  steps={[
@@ -162,19 +162,19 @@ export default function FugaAguaUrgente() {
  {[
  {
  q: 'O que fazer quando tenho uma fuga de água urgente?',
- a: '1) Feche a torneira de segurança principal (normalmente perto do contador). 2) Ligue mediante confirmação para +351 928 484 451. 3) Coloque baldes para minimizar danos. 4) Afaste equipamentos da água. 5) Tire fotos para seguro se necessário. Disponível 24h/7 dias e paramos a fuga.'
+ a: '1) Feche a torneira de segurança principal (normalmente perto do contador). 2) Ligue mediante confirmação para +351 928 484 451. 3) Coloque baldes para minimizar danos. 4) Afaste equipamentos da água. 5) Tire fotos para seguro se necessário. Disponível 24h/24, 7 dias por semana e paramos a fuga.'
  },
  {
  q: 'Quanto custa arranjar uma fuga de água urgente?',
  a: 'Cada fuga (torneira, autoclismo, cano, parede ou chão) é sob orçamento por escrito antes de começar: deslocação 30 € e 70 €/h em dias úteis; 50 € e 100 €/h à noite, fins de semana e feriados.'
  },
  {
- q: 'Atendem mesmo Atendimento 24h/7d?',
- a: 'Sim! Estamos disponíveis 24h/7d incluindo fins de semana, feriados e madrugadas. Fugas de água não escolhem hora, e nós também não. Ligue a qualquer hora.'
+ q: 'Atendem mesmo 24h/24?',
+ a: 'Sim! Estamos disponíveis 24h/24 incluindo fins de semana, feriados e madrugadas. Fugas de água não escolhem hora, e nós também não. Ligue a qualquer hora.'
  },
  {
  q: 'Quanto tempo demora a parar uma fuga?',
- a: 'Disponível 24h/7 dias. Paramos a fuga A confirmar na maioria dos casos. Arranjo completa demora 1-2 horas dependendo da gravidade. O importante é parar a água rapidamente.'
+ a: 'Disponível 24h/24, 7 dias por semana. Paramos a fuga A confirmar na maioria dos casos. Arranjo completa demora 1-2 horas dependendo da gravidade. O importante é parar a água rapidamente.'
  },
  {
  q: 'Têm equipamento para detetar fugas escondidas?',
@@ -200,7 +200,7 @@ export default function FugaAguaUrgente() {
  Não Mais. Cada Minuto Conta.
  </h2>
  <p className="text-xl md:text-2xl mb-8 font-semibold">
- Técnico Atendimento 24h. Chegamos A confirmar. Paramos a fuga.
+ Técnico 24h/24. Chegamos A confirmar. Paramos a fuga.
  </p>
  <div className="flex flex-col sm:flex-row gap-4 justify-center mb-6">
  <a

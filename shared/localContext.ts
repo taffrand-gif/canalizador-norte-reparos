@@ -64,7 +64,7 @@ export const LOCAL_CONTEXTS: Record<string, LocalContext> = {
       "Atendimento telefónico humano disponível 24/7; disponibilidade da intervenção confirmada por telefone.",
     pricingHook:
       "Tarifa base para Bragança e arredores (39 freguesias, incluindo Gimonde, Grijó, Rebordãos, Izeda, Coelhoso). " +
-      "Orçamento final após diagnóstico no local, sem compromisso. Cobertura completa do concelho.",
+      "Orçamento final após diagnóstico no local. Cobertura completa do concelho.",
     freguesias: [
       "Bragança",
       "Gimonde",
@@ -131,7 +131,7 @@ export const LOCAL_CONTEXTS: Record<string, LocalContext> = {
       "Cobertura dos eixos N15, N102 e IC5. Equipamento preparado para sistemas de bombagem rural.",
     pricingHook:
       "Tarifa base aplicável a Macedo de Cavaleiros e 38 freguesias (Morais, Lagoa, Talhinhas, Salsas, etc.). " +
-      "Disponibilidade e janela de deslocação confirmadas por telefone. Orçamento sem compromisso.",
+      "Disponibilidade e janela de deslocação confirmadas por telefone. Orçamento por escrito.",
     freguesias: [
       "Macedo de Cavaleiros",
       "Morais",
@@ -164,7 +164,7 @@ export const LOCAL_CONTEXTS: Record<string, LocalContext> = {
       "Acesso por A4, N15 e N2. Atendimento telefónico humano disponível 24/7; disponibilidade da intervenção confirmada por telefone.",
     pricingHook:
       "Tarifa base para Vila Real e 30 freguesias (Constantim, Mateus, Parada de Cunhos, Folhadela). " +
-      "Cobertura do centro histórico e zonas de expansão. Orçamento sem compromisso após diagnóstico no local.",
+      "Cobertura do centro histórico e zonas de expansão. Orçamento por escrito após diagnóstico no local.",
     freguesias: [
       "Vila Real",
       "Constantim",
@@ -198,7 +198,7 @@ export const LOCAL_CONTEXTS: Record<string, LocalContext> = {
       "fugas em tubagem envelhecida. Acesso por A24 e N2. Atendimento telefónico humano disponível 24/7; disponibilidade da intervenção confirmada por telefone.",
     pricingHook:
       "Tarifa base para Chaves e 39 freguesias (Vidago, Pedras Salgadas, Vila Verde da Raia, Oura). " +
-      "Experiência em sistemas de aquecimento central e parque hoteleiro termal. Orçamento sem compromisso.",
+      "Experiência em sistemas de aquecimento central e parque hoteleiro termal. Orçamento por escrito.",
     freguesias: [
       "Chaves",
       "Vidago",
@@ -232,7 +232,7 @@ export const LOCAL_CONTEXTS: Record<string, LocalContext> = {
       "Acesso por N221 (Mogadouro). Atendimento telefónico humano disponível 24/7; disponibilidade da intervenção confirmada por telefone.",
     pricingHook:
       "Tarifa base para Miranda do Douro e 17 freguesias do planalto mirandês (Sendim, Palaçoulo, Duas Igrejas). " +
-      "Deslocação por N221 — trajeto sinuoso com troços sujeitos a nevoeiro. Orçamento sem compromisso.",
+      "Deslocação por N221 — trajeto sinuoso com troços sujeitos a nevoeiro. Orçamento por escrito.",
     freguesias: [
       "Miranda do Douro",
       "Sendim",
@@ -265,7 +265,7 @@ export const LOCAL_CONTEXTS: Record<string, LocalContext> = {
       "substituição de bombas de água. Acesso por N102. Atendimento telefónico humano disponível 24/7; disponibilidade da intervenção confirmada por telefone.",
     pricingHook:
       "Tarifa base para Vinhais e 26 freguesias (Ervedosa, Moimenta, Agrochão, Santalha, Candedo). " +
-      "Equipamento preparado para habitação rural isolada e sistemas de bombagem próprios. Orçamento sem compromisso.",
+      "Equipamento preparado para habitação rural isolada e sistemas de bombagem próprios. Orçamento por escrito.",
     freguesias: [
       "Vinhais",
       "Ervedosa",
@@ -300,7 +300,7 @@ export const LOCAL_CONTEXTS: Record<string, LocalContext> = {
       "sistemas de bombagem próprios. Acesso por IC5 e N221. Atendimento telefónico humano disponível 24/7; disponibilidade da intervenção confirmada por telefone.",
     pricingHook:
       "Tarifa base para Mogadouro e 21 freguesias (Castelo Branco, Azinhoso, Bemposta, Bruçó, Penas Roias). " +
-      "Equipamento para quintas agrícolas e habitação rural. Orçamento sem compromisso após diagnóstico no local.",
+      "Equipamento para quintas agrícolas e habitação rural. Orçamento por escrito após diagnóstico no local.",
     freguesias: [
       "Mogadouro",
       "Castelo Branco",
@@ -336,7 +336,7 @@ export const LOCAL_CONTEXTS: Record<string, LocalContext> = {
       "redes em ferro galvanizado muito envelhecidas. Pedidos frequentes em substituição de esquentadores. Acesso por IC5 e N220.",
     pricingHook:
       "Tarifa base para Torre de Moncorvo e 13 freguesias (Adeganha, Cabeça Boa, Cardanha, Larinho, Mós). " +
-      "Deslocação por IC5 e N220. Orçamento sem compromisso após diagnóstico no local.",
+      "Deslocação por IC5 e N220. Orçamento por escrito após diagnóstico no local.",
     freguesias: [
       "Torre de Moncorvo",
       "Adeganha",
@@ -370,7 +370,7 @@ export const LOCAL_CONTEXTS: Record<string, LocalContext> = {
       "aldeias históricas em xisto. Atendimento em Freixo de Espada à Cinta e 6 freguesias. Acesso por IC5 e N220. Atendimento telefónico humano disponível 24/7; disponibilidade da intervenção confirmada por telefone.",
     pricingHook:
       "Tarifa base para Freixo de Espada à Cinta e 6 freguesias (Lagoaça, Ligares, Mazouco, Poiares, Fornos). " +
-      "Deslocação por IC5 e N220. Orçamento sem compromisso após diagnóstico no local.",
+      "Deslocação por IC5 e N220. Orçamento por escrito após diagnóstico no local.",
     freguesias: [
       "Freixo de Espada à Cinta",
       "Lagoaça",

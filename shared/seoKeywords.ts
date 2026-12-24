@@ -21,7 +21,7 @@ export const norteReparosCitySEO: Record<string, CitySEOConfig> = {
  'canalizador 24h macedo de cavaleiros',
  'desentupimentos macedo de cavaleiros',
  'arranjo fugas água macedo de cavaleiros',
- 'canalizador Atendimento 24h/7d macedo de cavaleiros',
+ 'canalizador 24h/24 macedo de cavaleiros',
  'preço canalizador macedo de cavaleiros',
  'canalização nova macedo de cavaleiros',
  'arranjo esquentador macedo de cavaleiros'
@@ -37,7 +37,7 @@ export const norteReparosCitySEO: Record<string, CitySEOConfig> = {
  'canalizador 24h bragança',
  'desentupimentos bragança',
  'arranjo fugas água bragança',
- 'canalizador Atendimento 24h/7d bragança',
+ 'canalizador 24h/24 bragança',
  'preço canalizador bragança',
  'canalização nova bragança',
  'arranjo esquentador bragança'
@@ -53,7 +53,7 @@ export const norteReparosCitySEO: Record<string, CitySEOConfig> = {
  'canalizador 24h mirandela',
  'desentupimentos mirandela',
  'arranjo fugas água mirandela',
- 'canalizador Atendimento 24h/7d mirandela',
+ 'canalizador 24h/24 mirandela',
  'preço canalizador mirandela',
  'canalização nova mirandela',
  'arranjo esquentador mirandela'
@@ -69,7 +69,7 @@ export const norteReparosCitySEO: Record<string, CitySEOConfig> = {
  'canalizador 24h chaves',
  'desentupimentos chaves',
  'arranjo fugas água chaves',
- 'canalizador Atendimento 24h/7d chaves',
+ 'canalizador 24h/24 chaves',
  'preço canalizador chaves',
  'canalização nova chaves',
  'arranjo esquentador chaves'
@@ -85,7 +85,7 @@ export const norteReparosCitySEO: Record<string, CitySEOConfig> = {
  'canalizador 24h valpaços',
  'desentupimentos valpaços',
  'arranjo fugas água valpaços',
- 'canalizador Atendimento 24h/7d valpaços',
+ 'canalizador 24h/24 valpaços',
  'preço canalizador valpaços',
  'canalização nova valpaços',
  'arranjo esquentador valpaços'
@@ -101,7 +101,7 @@ export const norteReparosCitySEO: Record<string, CitySEOConfig> = {
  'canalizador 24h vinhais',
  'desentupimentos vinhais',
  'arranjo fugas água vinhais',
- 'canalizador Atendimento 24h/7d vinhais',
+ 'canalizador 24h/24 vinhais',
  'preço canalizador vinhais',
  'canalização nova vinhais',
  'arranjo esquentador vinhais'
@@ -117,7 +117,7 @@ export const norteReparosCitySEO: Record<string, CitySEOConfig> = {
  'canalizador 24h miranda do douro',
  'desentupimentos miranda do douro',
  'arranjo fugas água miranda do douro',
- 'canalizador Atendimento 24h/7d miranda do douro',
+ 'canalizador 24h/24 miranda do douro',
  'preço canalizador miranda do douro',
  'canalização nova miranda do douro',
  'arranjo esquentador miranda do douro'
@@ -133,7 +133,7 @@ export const norteReparosCitySEO: Record<string, CitySEOConfig> = {
  'canalizador 24h mogadouro',
  'desentupimentos mogadouro',
  'arranjo fugas água mogadouro',
- 'canalizador Atendimento 24h/7d mogadouro',
+ 'canalizador 24h/24 mogadouro',
  'preço canalizador mogadouro',
  'canalização nova mogadouro',
  'arranjo esquentador mogadouro'
@@ -149,7 +149,7 @@ export const norteReparosCitySEO: Record<string, CitySEOConfig> = {
  'canalizador 24h torre de moncorvo',
  'desentupimentos torre de moncorvo',
  'arranjo fugas água torre de moncorvo',
- 'canalizador Atendimento 24h/7d torre de moncorvo',
+ 'canalizador 24h/24 torre de moncorvo',
  'preço canalizador torre de moncorvo',
  'canalização nova torre de moncorvo',
  'arranjo esquentador torre de moncorvo'
@@ -165,7 +165,7 @@ export const norteReparosCitySEO: Record<string, CitySEOConfig> = {
  'canalizador 24h freixo de espada à cinta',
  'desentupimentos freixo de espada à cinta',
  'arranjo fugas água freixo de espada à cinta',
- 'canalizador Atendimento 24h/7d freixo de espada à cinta',
+ 'canalizador 24h/24 freixo de espada à cinta',
  'preço canalizador freixo de espada à cinta',
  'canalização nova freixo de espada à cinta',
  'arranjo esquentador freixo de espada à cinta'

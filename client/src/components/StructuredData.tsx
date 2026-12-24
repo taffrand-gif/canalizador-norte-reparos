@@ -308,7 +308,7 @@ export default function StructuredData() {
  "name": "Como é feito o orçamento?",
  "acceptedAnswer": {
  "@type": "Answer",
- "text": "O orçamento é sempre fornecido por escrito antes de qualquer intervenção, sem compromisso. Inclui descrição do trabalho, materiais e prazo estimado. Para trabalhos fora da grelha standard, apresentamos orçamento sob medida."
+ "text": "O orçamento é sempre fornecido por escrito antes de qualquer intervenção. Inclui descrição do trabalho, materiais e prazo estimado. Para trabalhos fora da grelha standard, apresentamos orçamento sob medida."
  }
  },
  {

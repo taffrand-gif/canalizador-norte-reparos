@@ -4,15 +4,15 @@ import { ACTIVE_CONFIG } from '@/../../shared/serviceConfig';
 import { useEffect } from 'react';
 const faqItems = [
  { question: "Como detetar uma fuga de água escondida?", answer: "Sinais comuns incluem manchas de humidade, aumento inexplicável da conta de água, som de água a correr e bolhas na pintura. Utilizamos câmaras de inspeção e detetores acústicos para localização precisa." },
- { question: "Quanto custa arranjar uma fuga de água?", answer: "O preço varia entre €80 e €300 dependendo da complexidade. Fugas visíveis são mais económicas. Oferecemos sem compromisso e sem compromisso." },
- { question: "Fazem arranjo de fugas ao fim de semana?", answer: "Sim, estamos disponíveis 24h/7d incluindo fins de semana e feriados para urgências de fugas de água em toda a região de Trás-os-Montes." }
+ { question: "Quanto custa arranjar uma fuga de água?", answer: "O preço varia entre €80 e €300 dependendo da complexidade. Fugas visíveis são mais económicas. Oferecemos orçamento por escrito." },
+ { question: "Fazem arranjo de fugas ao fim de semana?", answer: "Sim, estamos disponíveis 24h/24 incluindo fins de semana e feriados para urgências de fugas de água em toda a região de Trás-os-Montes." }
 ];
 export default function ArranjacaoFugasAgua() {
  useEffect(() => {
  document.title = "Arranjo de Fugas de Água em Trás-os-Montes | Deteção e Arranjo 24h";
  let meta = document.querySelector('meta[name="description"]');
  if (!meta) { meta = document.createElement('meta'); meta.setAttribute('name', 'description'); document.head.appendChild(meta); }
- meta.setAttribute('content', 'Arranjo de fugas de água em Trás-os-Montes. Deteção com câmara de inspeção, arranjo urgente 24h. Sem compromisso. Ligue +351 928 484 451.');
+ meta.setAttribute('content', 'Arranjo de fugas de água em Trás-os-Montes. Deteção com câmara de inspeção, arranjo urgente 24h. Orçamento por escrito. Ligue +351 928 484 451.');
  }, []);
  const serviceSchema = {
  "@context": "https://schema.org", "@type": "Service",
@@ -32,7 +32,7 @@ export default function ArranjacaoFugasAgua() {
  <section className="bg-gradient-to-br from-blue-700 to-blue-900 text-white py-20 px-4">
  <div className="max-w-4xl mx-auto text-center">
  <h1 className="text-4xl md:text-5xl font-bold mb-6">Arranjo de Fugas de Água em Trás-os-Montes</h1>
- <p className="text-xl mb-8 max-w-2xl mx-auto">Deteção e arranjo profissional de fugas de água. Equipamento moderno, Disponível 24h/7 dias 24h/7d em toda a região.</p>
+ <p className="text-xl mb-8 max-w-2xl mx-auto">Deteção e arranjo profissional de fugas de água. Equipamento moderno, disponíveis 24h/24, 7 dias por semana em toda a região.</p>
  <div className="flex flex-col sm:flex-row gap-4 justify-center">
  <a href={`tel:${ACTIVE_CONFIG.phone}`} className="bg-white text-blue-700 hover:bg-gray-100 font-bold px-8 py-4 rounded-lg text-lg transition-colors">📞 Ligar Agora</a>
  <a href={`https://wa.me/${ACTIVE_CONFIG.whatsappNumber}`} className="bg-green-700 hover:bg-green-800 text-white font-bold px-8 py-4 rounded-lg text-lg transition-colors">💬 WhatsApp</a>
@@ -48,7 +48,7 @@ export default function ArranjacaoFugasAgua() {
  { title: "Deteção de Fugas", desc: "Utilizamos câmaras de inspeção CCTV e detetores acústicos para localizar fugas escondidas sem destruir paredes ou pavimentos.", icon: "🔍" },
  { title: "Arranjo de Canos", desc: "Arranjo e substituição de canos danificados, incluindo canos de cobre, PVC e polietileno. Trabalho limpo e garantido.", icon: "🔧" },
  { title: "Fugas em Casas de Banho", desc: "Arranjo de fugas em torneiras, autoclismos, bases de duche e banheiras. Substituição de vedantes e juntas.", icon: "🚿" },
- { title: "Fugas Urgentes 24h", desc: "Serviço de urgência disponível Atendimento 24h/7d para fugas graves que necessitam Intervenção mediante confirmação. Tempo de resposta rápido.", icon: "🚨" }
+ { title: "Fugas Urgentes 24h", desc: "Serviço de urgência, atendimento 24h/24 para fugas graves que necessitam Intervenção mediante confirmação. Tempo de resposta rápido.", icon: "🚨" }
  ].map((service, i) => (
  <div key={i} className="p-6 border border-gray-200 rounded-xl hover:shadow-lg transition-shadow">
  <span className="text-4xl mb-4 block">{service.icon}</span>
@@ -67,7 +67,7 @@ export default function ArranjacaoFugasAgua() {
  {[
  { step: "1", title: "Contacto", desc: "Ligue ou envie mensagem WhatsApp" },
  { step: "2", title: "Diagnóstico", desc: "Inspeção no local com equipamento profissional" },
- { step: "3", title: "Orçamento", desc: "Sem compromisso e transparente" },
+ { step: "3", title: "Orçamento", desc: "Orçamento por escrito e transparente" },
  { step: "4", title: "Arranjo", desc: "Trabalho rápido com garantia" }
  ].map((item, i) => (
  <div key={i} className="text-center p-4">
@@ -116,7 +116,7 @@ export default function ArranjacaoFugasAgua() {
  <section className="py-16 px-4 bg-gradient-to-r from-blue-600 to-blue-800 text-white">
  <div className="max-w-4xl mx-auto text-center">
  <h2 className="text-3xl font-bold mb-4">Tem uma Fuga de Água? Não !</h2>
- <p className="text-xl mb-8">Contacte-nos agora para arranjo urgente. Sem compromisso.</p>
+ <p className="text-xl mb-8">Contacte-nos agora para arranjo urgente. Orçamento por escrito.</p>
  <div className="flex flex-col sm:flex-row gap-4 justify-center">
  <a href={`tel:${ACTIVE_CONFIG.phone}`} className="bg-white text-blue-700 hover:bg-gray-100 font-bold px-8 py-4 rounded-lg text-lg transition-colors">📞 {ACTIVE_CONFIG.phone}</a>
  <a href={`https://wa.me/${ACTIVE_CONFIG.whatsappNumber}`} className="bg-green-700 hover:bg-green-800 text-white font-bold px-8 py-4 rounded-lg text-lg transition-colors">💬 WhatsApp Urgente</a>

@@ -127,11 +127,11 @@ export function generateMetaDescription(ville?: string): string {
  
  if (ville) {
  // Meta descriptions optimisées par ville (<160 chars, mots-clés locaux, CTA)
- return `Canalizador urgente em ${ville} 24h/7d. Desentupimentos, fugas água, esquentadores. Disponível 24h/7 dias. ☎️ ${config.phone}`;
+ return `Canalizador urgente em ${ville} 24h/24. Desentupimentos, fugas água, esquentadores. Disponível 24h/24, 7 dias por semana. ☎️ ${config.phone}`;
  }
  
  // Page d'accueil - Meta description renforcée SEO
- return `Canalizador profissional 24h em Trás-os-Montes. Desentupimentos, arranjo fugas de água, caldeiras. Sem compromisso. Ligue ${config.phone}`;
+ return `Canalizador profissional 24h em Trás-os-Montes. Desentupimentos, arranjo fugas de água, caldeiras. Orçamento por escrito. Ligue ${config.phone}`;
 }
 // Fonction pour générer les mots-clés SEO
 export function generateKeywords(ville?: string): string {
@@ -140,7 +140,7 @@ export function generateKeywords(ville?: string): string {
  const baseKeywords = [
  'canalizador', 'canalizador bragança', 'fuga de água', 'entupimento', 
  'arranjo canalização', 'urgência 24h', 'piquete', 'desentupimento', 
- 'esquentador', 'desentupimento urgente', 'canalizador Atendimento 24h/7d',
+ 'esquentador', 'desentupimento urgente', 'canalizador 24h/24',
  'fuga água urgente', 'cano entupido', 'arranjo caldeira',
  'desentupir sanita', 'canalizador perto de mim', 'desentupimento esgotos',
  'arranjo autoclismo', 'canalizador urgente', 'desentupimento sanitário'

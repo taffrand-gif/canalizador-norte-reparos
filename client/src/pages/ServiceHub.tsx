@@ -19,7 +19,7 @@ export default function ServiceHub() {
  meta.setAttribute('name', 'description');
  document.head.appendChild(meta);
  }
- meta.setAttribute('content', `${service.name} em toda a região de Trás-os-Montes. Serviço profissional 24h em ${mainCities.length}+ cidades. Sem compromisso.`);
+ meta.setAttribute('content', `${service.name} em toda a região de Trás-os-Montes. Serviço profissional 24h em ${mainCities.length}+ cidades. Orçamento por escrito.`);
  }, [service.name]);
  return (
  <>

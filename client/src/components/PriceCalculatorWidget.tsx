@@ -66,7 +66,7 @@ function PriceCalculatorWidget() {
  const handleWhatsAppClick = () => {
  const message = calculatedPrice
  ? `Olá! Vi o calculador de preços. Preciso de: ${calculatedPrice.serviceName}. Preço estimado: ${calculatedPrice.totalMin}-${calculatedPrice.totalMax}€`
- : `Olá! Gostaria de um sem compromisso.`;
+ : `Olá! Gostaria de pedir um orçamento.`;
  trackWhatsAppClick('PriceCalculatorWidget');
  window.open(`https://wa.me/${config.whatsapp}?text=${encodeURIComponent(message)}`, '_blank');
  };
@@ -216,7 +216,7 @@ function PriceCalculatorWidget() {
  </button>
  </div>
  <p className="text-center text-xs text-gray-500 mt-4">
- ✅ Sem compromisso • ✅ Sem compromisso • ✅ Disponível 24h/7 dias garantida
+ ✅ Orçamento por escrito • ✅ Orçamento por escrito • ✅ Disponível 24h/24, 7 dias por semana
  </p>
  </div>
  </div>

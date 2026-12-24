@@ -50,7 +50,7 @@ export default function DesentupirSanitaUrgente() {
  <div className="grid md:grid-cols-3 gap-4 mb-8 text-left">
  <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4">
  <Zap className="w-8 h-8 text-yellow-300 mb-2" />
- <p className="font-bold">Disponível 24h/7 dias</p>
+ <p className="font-bold">Disponível 24h/24, 7 dias por semana</p>
  <p className="text-sm text-orange-100">Bragança e arredores</p>
  </div>
  <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4">
@@ -102,7 +102,7 @@ export default function DesentupirSanitaUrgente() {
  <div className="bg-white p-6 rounded-xl shadow-lg text-center border-t-4 border-yellow-500">
  <p className="text-4xl mb-3">⏰</p>
  <p className="font-bold text-lg mb-2 text-gray-900">Precisa resolver JÁ?</p>
- <p className="text-gray-600">Técnico a caminho em minutos. Atendemos Atendimento 24h/7d.</p>
+ <p className="text-gray-600">Técnico a caminho em minutos. Atendemos 24h/24.</p>
  </div>
  </div>
  <div className="bg-gradient-to-r from-orange-50 to-red-50 border-l-4 border-orange-600 p-8 rounded-xl text-center">
@@ -286,7 +286,7 @@ export default function DesentupirSanitaUrgente() {
  },
  {
  q: 'Atendem aos fins de semana?',
- a: 'Sim! Atendemos 24h/7d incluindo fins de semana, feriados e noites. Sem acréscimo de preço.'
+ a: 'Sim! Atendemos 24h/24 incluindo fins de semana, feriados e noites. Sem acréscimo de preço.'
  },
  {
  q: 'E se o problema voltar?',
@@ -297,7 +297,7 @@ export default function DesentupirSanitaUrgente() {
  a: 'Dinheiro, MB WAY, transferência bancária e cartão de débito/crédito. Pagamento após serviço concluído.'
  },
  {
- q: 'Fazem sem compromisso?',
+ q: 'Fazem orçamento por escrito?',
  a: 'Sim! Orçamento por escrito antes da intervenção.'
  }
  ].map((faq, i) => (
@@ -340,7 +340,7 @@ export default function DesentupirSanitaUrgente() {
  </a>
  </div>
  <p className="text-sm text-orange-100">
- ⚡ Atendimento 24h/7d • Bragança e toda região de Trás-os-Montes
+ ⚡ Atendimento 24h/24 • Bragança e toda região de Trás-os-Montes
  </p>
  </div>
  </section>

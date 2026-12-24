@@ -163,7 +163,7 @@ function WhyDifferent() {
  </a>
  </div>
  <p className="text-sm text-gray-500 mt-4">
- Atendimento 24h/7d • Orçamento por escrito
+ Atendimento 24h/24 • Orçamento por escrito
  </p>
  </div>
  {/* Social Proof */}
