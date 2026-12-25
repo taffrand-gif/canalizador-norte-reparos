@@ -1,0 +1,62 @@
+[
+  {
+    "file": "client/public/blog/esgoto-entupido-sinais.html",
+    "before": "d58bab3e0799e6a6300a2df9999f4ca93e7903df2b889658e67c3931b1465445",
+    "after": "3d253cb02457f67a90821a5dcbad2e2db903b1fb2c9d4406078ccc5836508d9d"
+  },
+  {
+    "file": "client/public/blog/infiltracao-parede-origem.html",
+    "before": "4314014bd4d3d0cfe1df3120a26292a68c120bfc2a8ef0b3b831d65932ca3f61",
+    "after": "638770506c1826d7e119b6a0cb3baabd04183bd1ac5e36fb4ee07531436b5130"
+  },
+  {
+    "file": "client/public/arranjo-esquentadores.html",
+    "before": "022622ae3c7563adffe816f813cd992fc250144c8bef23633800f99a76ecd6d7",
+    "after": "8f9cd1c2064eac2a5020f01e0e4b6fc09453931f6b09619c918d84cb1f175ea6"
+  },
+  {
+    "file": "client/public/blog/esquentador-nao-aquece.html",
+    "before": "d08bd426fe71b209f50b09d11d4b6be857f7930e058f8cecdca8b52d956c3ca6",
+    "after": "7fad316002ba8e9336447ed933d92a19da2419f4d56f90d76051e0774070e44a"
+  },
+  {
+    "file": "client/public/cheiro-mau-canalizacao.html",
+    "before": "5358617681123f477150489c45d090cffecdba41824a5aa693960dfb1aab5afa",
+    "after": "deeef91c64948b4442913301428138587cc374531841bfdff4e24d5e3d086ab8"
+  },
+  {
+    "file": "client/public/concelhos/mondim-de-basto.html",
+    "before": "a31605194557e2eccd480faa4da462fbdf347072484449a9446c676763c1c372",
+    "after": "de4becb9ba1e847dbd6dc94e75dcc2ebec2b63854ffae7c0c1772784e00b1650"
+  },
+  {
+    "file": "client/public/distritos/braganca.html",
+    "before": "22e7eff53872b8460d537646fa40b3734e05937ce5d721cf1dfdd9327a91ed9b",
+    "after": "0d924759046652d1aaaeb68244bbc1471fa34420785e2f990b74b3fd7f0495c0"
+  },
+  {
+    "file": "client/public/distritos/douro.html",
+    "before": "53e2df1c6a5686e51ee45fd26004da38ec35bb9c25dd26912ee46cd730bfc11f",
+    "after": "013585ea0a347acae7624450192ad265274b450ecf066bbb3e1a24c4b2312066"
+  },
+  {
+    "file": "client/public/distritos/tras-os-montes.html",
+    "before": "a8fda4a2cf3a03d46ce82a7d7ca8fefdaedf2caaeeb69896ff37579ee3a6521b",
+    "after": "9e7eb52dadea3738aa94f9356b650e194c796b65e6d56c2f09d0b4c2ea51a7e7"
+  },
+  {
+    "file": "client/public/distritos/vila-real.html",
+    "before": "af7d3072ea23fa8b163f00fb6f74c907cfb5c454241fd218a8e1d032aac0a8f4",
+    "after": "0fb6afaea66f8a03d7560c022bdee45950202240185d931b995bea2268f958ed"
+  },
+  {
+    "file": "client/public/esquentador-avariado.html",
+    "before": "7e1699ceda77f555caa5feba3a4cd4e35eb6e135c2ace621b30c2e1cbefb6c34",
+    "after": "349f08f7891f17bbcc70df359be8539276a35bfffc2322daac6270eb20a51cff"
+  },
+  {
+    "file": "client/public/tecnologia-roleak-acustica.html",
+    "before": "338f03c9c6d640d6c0bce138c20d21d8b88a8900003a53f931661bc205d33a8d",
+    "after": "41c8be2c5cb782745c0b3e8dd53f37a0d8c2016ffcf98107ae0254db69462fa9"
+  }
+]

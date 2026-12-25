@@ -1,0 +1,294 @@
+{
+  "version": "2026-12-25",
+  "domain": "https://canalizador-norte-reparos.pt",
+  "pages": {
+    "blog/esgoto-entupido-sinais": {
+      "faqs": [
+        {
+          "question": "Como distinguir um ralo entupido de um entupimento no esgoto?",
+          "answer": "Um ralo entupido afeta sobretudo esse ponto de escoamento. Quando o problema está no esgoto, a lentidão aparece em vários pontos: duche, lava-loiça e autoclismo. Os ralos podem borbulhar e a água pode voltar pelo ponto mais baixo, sinal de que o escoamento precisa de ser desobstruído."
+        },
+        {
+          "question": "Porque é que os ralos borbulham ao despejar a máquina de lavar?",
+          "answer": "O borbulhar ocorre quando o ar encontra dificuldade em acompanhar o escoamento da água. Num entupimento parcial, a água empurra esse ar pelos ralos. O sintoma merece atenção porque pode agravar-se. A desobstrução deve ser feita pelo método adequado ao diagnóstico, sem esperar que a água volte pela sanita."
+        },
+        {
+          "question": "O que fazer em casa quando a água começa a subir pelo esgoto?",
+          "answer": "Interromper a utilização de sanitas, duches e máquinas ajuda a reduzir a água que chega ao entupimento. Quando a água já está a subir, deve fechar-se a torneira de segurança da casa. Não se recomendam produtos químicos. A localização da obstrução e o orçamento são confirmados antes da intervenção."
+        },
+        {
+          "question": "Os produtos químicos são adequados para desentupir o esgoto?",
+          "answer": "Os produtos químicos não resolvem entupimentos sólidos e podem danificar a tubagem ou as juntas. Também podem complicar a intervenção seguinte. O método depende da localização e da causa do entupimento. A equipa verifica os pontos de escoamento e confirma o diagnóstico antes de propor a desobstrução adequada."
+        },
+        {
+          "question": "Porque é que o esgoto entope repetidamente no mesmo troço?",
+          "answer": "Os entupimentos repetidos podem resultar de gordura acumulada, pouco declive, incrustações, raízes ou ligações antigas na tubagem. Quando o problema volta, a inspeção com câmara endoscópica permite observar o interior da canalização e identificar a causa. O diagnóstico ajuda a definir a intervenção, sem partir do princípio de que a limpeza é sempre suficiente."
+        }
+      ]
+    },
+    "blog/infiltracao-parede-origem": {
+      "faqs": [
+        {
+          "question": "Infiltração na parede tem sempre origem na canalização?",
+          "answer": "Uma infiltração na parede não tem obrigatoriamente origem na canalização. Pode vir de um telhado, terraço, juntas de vedação, chuva ou humidade do solo. A localização e os sintomas ajudam a distinguir as hipóteses. O diagnóstico deve preceder a reparação, porque cada origem exige uma intervenção diferente."
+        },
+        {
+          "question": "Como comparar a evolução da mancha de humidade em casa?",
+          "answer": "Deve anotar-se a data e a dimensão da mancha para comparação ao fim de alguns dias. A evolução depois do duche, do lava-loiça ou da chuva ajuda a distinguir a origem. Também se pode observar o contador com todas as torneiras fechadas. O diagnóstico no local confirma a causa."
+        },
+        {
+          "question": "Como se identifica uma fuga na canalização antes de abrir a parede?",
+          "answer": "O detetor de humidade permite medir a humidade ao longo da parede e delimitar a mancha. A fluoresceína e a luz UV, quando pertinentes, ajudam a seguir o percurso da água. A câmara endoscópica permite observar o interior da tubagem com acessos limitados. O objetivo é fundamentar a localização antes de definir abertura e reparação."
+        },
+        {
+          "question": "A aplicação de tinta ou impermeabilizante resolve uma infiltração?",
+          "answer": "Pintar ou aplicar impermeabilizante sem diagnosticar a origem não elimina a causa da infiltração. A água pode continuar a avançar e agravar os danos na parede. O primeiro passo consiste em distinguir canalização, cobertura e humidade exterior. A intervenção deve ser definida depois de identificada a origem e documentados os sinais observados."
+        },
+        {
+          "question": "O que fazer se a humidade estiver perto de equipamentos elétricos?",
+          "answer": "Quando a humidade está perto de tomadas ou aparelhos elétricos, a página recomenda desligar a eletricidade desse circuito e não mexer. A intervenção deve começar pelo diagnóstico da origem da água, sem improvisar uma abertura na parede. O objetivo é identificar a causa antes de preparar uma intervenção fundamentada nos sinais observados."
+        }
+      ]
+    },
+    "arranjo-esquentadores": {
+      "faqs": [
+        {
+          "question": "Que avarias de esquentadores são avaliadas no diagnóstico?",
+          "answer": "O diagnóstico de um esquentador abrange avarias como o aparelho que não acende, a água que sai fria, fugas de gás e ruídos estranhos. A identificação do sintoma orienta a avaliação. A página distingue o arranjo do equipamento da manutenção preventiva e da sua substituição, para definir o âmbito adequado ao problema apresentado."
+        },
+        {
+          "question": "Em que consiste a manutenção preventiva de um esquentador?",
+          "answer": "A manutenção preventiva descrita na página inclui limpeza, verificação de segurança e ajuste de pressão e temperatura. A avaliação do estado do equipamento permite definir o que necessita de intervenção. A manutenção não é equivalente a um arranjo de avaria. O âmbito é explicado antes do trabalho, depois de identificadas as necessidades do esquentador."
+        },
+        {
+          "question": "Quando deve ser considerada a substituição do esquentador?",
+          "answer": "A substituição é considerada quando a reparação ou a manutenção já não constitui a opção adequada para o estado do aparelho. A avaliação inclui as avarias e a disponibilidade das peças. Depois de escolhido o equipamento, a instalação é integrada na intervenção. O âmbito da substituição é confirmado antes do trabalho."
+        },
+        {
+          "question": "Que cuidados devem acompanhar uma intervenção num esquentador?",
+          "answer": "A intervenção em esquentadores elétricos e a gás exige os cuidados próprios de cada tipo de equipamento. A equipa realiza os trabalhos com a habilitação necessária, conforme a informação da página. A intervenção deve ser definida pelo problema identificado, sem substituir um equipamento apenas por hábito. O âmbito e os materiais necessários são integrados na preparação do trabalho."
+        },
+        {
+          "question": "A intervenção é limitada a marcas específicas de esquentadores?",
+          "answer": "A página apresenta serviços para esquentadores de várias marcas, incluindo Vaillant, Junkers, Vulcano, Ariston, Baxi e Roca. A disponibilidade das peças é verificada para o equipamento apresentado. O diagnóstico identifica a operação necessária e o âmbito da intervenção. A seleção do arranjo ou da substituição depende do problema, não da marca isoladamente."
+        }
+      ]
+    },
+    "blog/esquentador-nao-aquece": {
+      "faqs": [
+        {
+          "question": "Porque é que o meu esquentador não aquece água?",
+          "answer": "Um esquentador que não aquece pode apresentar sintomas diferentes: ausência de chama, água apenas morna ou funcionamento intermitente. A avaliação começa por distinguir estas situações, porque não têm necessariamente a mesma causa. Pilhas, alimentação de gás, queimador, pressão de água e componentes de segurança são verificados. O diagnóstico determina a intervenção adequada."
+        },
+        {
+          "question": "O que verificar quando o esquentador não acende?",
+          "answer": "O esquentador que não acende deve ser avaliado com a alimentação de gás aberta, pilhas em condições e água a circular. A ausência de faísca ou a chama que se apaga após a ignição pode orientar o diagnóstico. O cheiro a gás exige parar a utilização e pedir avaliação, sem forçar a ignição."
+        },
+        {
+          "question": "Quando se deve intervir profissionalmente num esquentador?",
+          "answer": "A intervenção profissional é necessária quando o problema envolve o termopar, a válvula de gás, a descalcificação do permutador ou o sistema de ignição. A falta de chama persistente, o cheiro a gás, o fumo ou a chama amarela também exigem avaliação. Os testes devem respeitar as condições de segurança e o tipo de equipamento."
+        },
+        {
+          "question": "Que sinais de combustão exigem atenção num esquentador a gás?",
+          "answer": "Uma chama amarela ou laranja persistente merece avaliação porque pode estar associada a combustão incompleta. O cheiro a gás, o fumo e a fuligem são sinais a considerar antes de retomar a utilização. A página recomenda interromper o funcionamento e procurar avaliação técnica, sem tentar reparar componentes ligados à segurança."
+        },
+        {
+          "question": "Como distinguir água fria de água apenas morna?",
+          "answer": "A água completamente fria pode corresponder à ausência de chama ou de produção de calor. A água morna indica que o esquentador funciona, mas não aquece suficientemente. As causas possíveis incluem alimentação de gás, queimador sujo ou permutador com calcário. A avaliação do sintoma ajuda a definir a verificação necessária."
+        }
+      ]
+    },
+    "cheiro-mau-canalizacao": {
+      "faqs": [
+        {
+          "question": "Quais são as causas mais comuns de cheiro na canalização?",
+          "answer": "O cheiro na canalização pode estar associado a um sifão seco, a um entupimento parcial ou a falta de ventilação adequada. Um sifão partido também pode permitir a passagem de gases. A avaliação da origem começa pelos pontos afetados e pelo momento em que o odor aparece. A causa identificada determina a intervenção."
+        },
+        {
+          "question": "Porque é que o cheiro volta depois de usar ambientadores?",
+          "answer": "Ambientadores e outros produtos podem mascarar temporariamente o odor, sem tratar o ponto de entrada dos gases. Se a causa permanecer, o cheiro regressa. A avaliação deve identificar se o problema vem de um sifão seco, de um entupimento, de uma junta ou da ventilação. A intervenção tem como objetivo tratar a origem, não apenas o sintoma."
+        },
+        {
+          "question": "Como pode ser avaliado o cheiro a esgoto em casa?",
+          "answer": "A descrição deve identificar onde aparece o cheiro, quando surge e que tipo de odor apresenta. Esses elementos ajudam a orientar a avaliação dos sifões e dos pontos de canalização. A equipa verifica a instalação e confirma o âmbito do trabalho antes da intervenção. O diagnóstico evita confundir o ponto de entrada dos gases com a origem da obstrução."
+        },
+        {
+          "question": "O que fazer quando um sifão seco permite a passagem de cheiro?",
+          "answer": "Quando o sifão secou, a falta de água permite a passagem de gases do esgoto. A reposição de água pode ser uma solução para essa situação. Se o cheiro regressar ou estiver associado a lentidão no escoamento, é necessário avaliar outras causas. A limpeza e o estado dos componentes também devem ser considerados."
+        },
+        {
+          "question": "Quando deve ser substituído um sifão partido?",
+          "answer": "A substituição de um sifão parte da avaliação do seu estado e das ligações à canalização. Rachaduras ou uma montagem deficiente podem permitir a passagem de gases. O diagnóstico deve distinguir essa origem de um entupimento ou de falta de ventilação. A solução depende dos componentes afetados e é confirmada antes do trabalho."
+        }
+      ]
+    },
+    "concelhos/mondim-de-basto": {
+      "faqs": [
+        {
+          "question": "Quais os problemas de canalização descritos nas encostas do Marão?",
+          "answer": "A página refere condensações, infiltrações em paredes frias, fugas ocultas e degradação de redes antigas como problemas típicos na encosta do Marão. A humidade local exige diagnóstico antes da intervenção. Em casas de granito, caves e anexos agrícolas, é necessário distinguir a origem da água e avaliar as condições da canalização."
+        },
+        {
+          "question": "Que avaliação antecede a substituição de tubagens antigas em Mondim de Basto?",
+          "answer": "A substituição de tubagens antigas começa pelo diagnóstico da instalação, sobretudo nas casas de granito, caves e anexos agrícolas descritos na página. A origem da humidade e o estado da rede orientam a avaliação. A câmara de inspeção apoia a observação da canalização. A intervenção deve responder ao problema identificado, não a uma substituição indiscriminada."
+        },
+        {
+          "question": "Que aspetos devem acompanhar um pedido de intervenção em Mondim de Basto?",
+          "answer": "O pedido deve identificar a freguesia, as condições de acesso e as características da instalação. Fotografias ajudam a descrever o problema quando disponíveis. A disponibilidade, a deslocação e o âmbito são confirmados antes da intervenção. A equipa avalia os sinais descritos e apresenta o orçamento por escrito antes do trabalho."
+        },
+        {
+          "question": "Como é preparada uma intervenção numa casa de granito ou anexo agrícola?",
+          "answer": "A preparação de uma intervenção numa casa de granito ou anexo agrícola exige perceber a distribuição da canalização, o acesso e os sinais de humidade. A avaliação pode envolver deteção de fugas e inspeção com câmara, conforme as condições da instalação. O diagnóstico orienta a reparação e ajuda a limitar intervenções sem necessidade."
+        },
+        {
+          "question": "A alteração da tubagem de ferro galvanizado é integrada no diagnóstico?",
+          "answer": "A substituição de ferro galvanizado por PEX ou multicamada é uma intervenção descrita na página. A escolha deve partir do estado da rede, do traçado e das condições do local. A avaliação inclui os acessos e os pontos que necessitam de intervenção. O âmbito e o orçamento são apresentados antes de qualquer trabalho."
+        }
+      ]
+    },
+    "distritos/braganca": {
+      "faqs": [
+        {
+          "question": "Que trabalhos de canalização são avaliados no distrito de Bragança?",
+          "answer": "A página apresenta desentupimentos, pesquisa e reparação de fugas, intervenções em autoclismos e substituição de torneiras e tubagens. O âmbito é definido depois de descrito o problema e avaliadas as condições da instalação. O orçamento por escrito precede a intervenção."
+        },
+        {
+          "question": "O que indica uma lentidão de escoamento em vários pontos da casa?",
+          "answer": "A lentidão em vários pontos pode indicar uma obstrução na canalização comum, e não apenas num ralo. A avaliação distingue o escoamento local da tubagem principal. A verificação dos pontos afetados ajuda a localizar o problema. A desobstrução é definida depois do diagnóstico e do orçamento por escrito."
+        },
+        {
+          "question": "Como se distingue uma fuga visível de uma fuga escondida?",
+          "answer": "Uma fuga visível revela água no ponto de saída. Quando a água não aparece mas existem humidade ou consumo sem utilização, é necessário avaliar a origem da fuga. A inspeção da canalização ajuda a definir os pontos de observação e o âmbito da intervenção. O diagnóstico precede a reparação."
+        },
+        {
+          "question": "Que informação deve acompanhar um pedido de intervenção na canalização?",
+          "answer": "O pedido deve descrever o problema, a localização dos sinais observados e os equipamentos afetados. Fotografias podem ajudar a explicar a situação. A avaliação da disponibilidade e do âmbito é feita antes da deslocação. O orçamento por escrito confirma as operações e os materiais considerados para a intervenção."
+        },
+        {
+          "question": "O que é verificado antes da reparação de um autoclismo ou de uma torneira?",
+          "answer": "A verificação procura identificar o componente que origina o funcionamento anormal. Num autoclismo, a avaliação considera as ligações e o mecanismo de descarga. Numa torneira, distingue-se o defeito da reparação ou da substituição necessária. O orçamento define o âmbito antes de começar o trabalho."
+        }
+      ]
+    },
+    "distritos/douro": {
+      "faqs": [
+        {
+          "question": "Que serviços de canalização são avaliados no distrito de Douro?",
+          "answer": "A página apresenta intervenções em desentupimentos, fugas de água, autoclismos, esquentadores e substituição de torneiras e tubagens. A localização e os sintomas apresentados ajudam a definir o âmbito. O diagnóstico e o orçamento por escrito antecedem o início dos trabalhos."
+        },
+        {
+          "question": "Que informação ajuda a preparar um diagnóstico de fuga no Douro?",
+          "answer": "A descrição deve indicar onde se observa a fuga ou a humidade, quando o problema surgiu e se existe consumo anormal. A localidade e o acesso ao ponto afetado ajudam a preparar a avaliação. Fotografias podem documentar os sinais visíveis. O diagnóstico define a origem e a intervenção necessária."
+        },
+        {
+          "question": "Como é definido o âmbito de uma reparação de canalização?",
+          "answer": "O âmbito é definido a partir do problema identificado, das condições de acesso e dos componentes afetados. A avaliação distingue uma reparação pontual de uma intervenção que exige mais trabalho. As operações e os materiais considerados são apresentados por escrito antes do início. A aprovação do orçamento permite confirmar o trabalho previsto."
+        },
+        {
+          "question": "Porque é que a lentidão no escoamento não deve ser ignorada?",
+          "answer": "A lentidão pode ser um sinal de obstrução na canalização. Se aparece em vários pontos, deve avaliar-se se o problema está apenas num ralo ou na tubagem comum. A observação dos pontos afetados orienta o diagnóstico. A intervenção procura tratar a obstrução antes de surgirem sinais mais graves, como água a voltar."
+        },
+        {
+          "question": "Que cuidados devem acompanhar uma intervenção num autoclismo?",
+          "answer": "A avaliação de um autoclismo procura identificar a origem do funcionamento anormal e verificar as ligações à rede. A reparação deve corresponder ao componente afetado e ao estado da instalação. O âmbito é explicado antes do trabalho. A intervenção não deve avançar sem definir quais as peças e as operações necessárias."
+        }
+      ]
+    },
+    "distritos/tras-os-montes": {
+      "faqs": [
+        {
+          "question": "Quais as intervenções de canalização descritas para Trás-os-Montes?",
+          "answer": "A página descreve desentupimentos, pesquisa e reparação de fugas, intervenções em autoclismos, esquentadores e substituição de torneiras e tubagens. O âmbito depende da instalação e dos sinais apresentados. A avaliação começa pela descrição do problema e termina na confirmação do orçamento por escrito antes do trabalho."
+        },
+        {
+          "question": "Que sinais exigem avaliação de uma fuga escondida em Trás-os-Montes?",
+          "answer": "A presença de humidade persistente, consumo de água sem utilização ou alterações no funcionamento da canalização justifica avaliar a origem. O ponto onde os sinais aparecem ajuda a orientar a inspeção. A localização exata depende das condições da instalação. O diagnóstico deve anteceder qualquer abertura ou reparação."
+        },
+        {
+          "question": "Como se avalia um entupimento em vários pontos da canalização?",
+          "answer": "Quando a água escoa devagar em vários pontos, a avaliação procura distinguir uma obstrução comum de problemas independentes nos ralos ou nos sanitários. A descrição dos pontos afetados orienta a inspeção. O método de desobstrução é definido depois do diagnóstico. O âmbito e o orçamento são apresentados antes da intervenção."
+        },
+        {
+          "question": "Que dados devem acompanhar o pedido de um orçamento de canalização?",
+          "answer": "O pedido deve identificar a localidade, o tipo de problema e as características da instalação. A descrição dos sintomas e as fotografias disponíveis ajudam a preparar a avaliação. O âmbito e os materiais são considerados no orçamento. A disponibilidade é confirmada antes da intervenção, e os trabalhos só começam depois da confirmação do orçamento."
+        },
+        {
+          "question": "Que cuidados devem acompanhar uma intervenção num esquentador elétrico ou a gás?",
+          "answer": "A intervenção num esquentador deve começar pela identificação do sintoma e do tipo de equipamento. A avaliação distingue problemas de alimentação, componentes e funcionamento. A equipa trabalha com a habilitação necessária. O âmbito da reparação ou da substituição é confirmado antes do início, com a preparação dos materiais e das operações necessárias."
+        }
+      ]
+    },
+    "distritos/vila-real": {
+      "faqs": [
+        {
+          "question": "Que intervenções são descritas na página de Vila Real?",
+          "answer": "A página apresenta desentupimentos, fugas de água, autoclismos, esquentadores, termoacumuladores e substituição de torneiras e tubagens. A avaliação parte do problema descrito pelo cliente e das condições de acesso. O âmbito é definido antes da intervenção, com orçamento por escrito e confirmação das operações previstas."
+        },
+        {
+          "question": "Como distinguir um problema local de uma obstrução na tubagem principal?",
+          "answer": "Um problema local limita-se, em regra, ao ponto de escoamento onde surgiu. A lentidão em vários ralos, sanitários ou pontos da casa orienta a avaliação para a tubagem comum. A inspeção procura identificar a localização da obstrução. O diagnóstico define a intervenção adequada, antes de qualquer trabalho de desobstrução."
+        },
+        {
+          "question": "Que elementos ajudam a avaliar uma fuga numa parede?",
+          "answer": "A descrição deve referir a localização da humidade, a evolução da mancha e o momento em que os sinais se manifestam. Fotografias ajudam a documentar a situação. A avaliação distingue sinais visíveis de uma possível fuga escondida. O âmbito da intervenção é definido depois de identificada a origem."
+        },
+        {
+          "question": "Que informação deve ser confirmada antes da reparação de um autoclismo?",
+          "answer": "A avaliação procura identificar a causa do funcionamento anormal e verificar o estado das ligações. A reparação é definida a partir dos componentes afetados. O âmbito e o orçamento são apresentados por escrito antes de iniciar. A confirmação do cliente permite definir o trabalho sem alterações não explicadas."
+        },
+        {
+          "question": "Como preparar uma intervenção de canalização numa habitação?",
+          "answer": "O pedido deve descrever os pontos afetados, os sintomas e as condições de acesso. A equipa avalia a instalação e confirma o âmbito necessário. A preparação inclui identificar as operações e os materiais considerados para o trabalho. A intervenção só começa depois da confirmação do orçamento e da disponibilidade acordada."
+        }
+      ]
+    },
+    "esquentador-avariado": {
+      "faqs": [
+        {
+          "question": "Como identificar a avaria de um esquentador sem água quente?",
+          "answer": "A avaliação deve distinguir a falta de ignição, a ausência de chama e a água que sai apenas morna. O sintoma ajuda a orientar a verificação das pilhas, da alimentação de gás, da água e dos componentes de segurança. O diagnóstico define a intervenção necessária antes do orçamento."
+        },
+        {
+          "question": "O que fazer quando o esquentador faz barulho ou apresenta cheiro a gás?",
+          "answer": "O cheiro a gás ou um funcionamento anormal com ruídos deve levar a interromper a utilização e pedir avaliação técnica. A verificação procura identificar a origem do problema, sem forçar a ignição ou alterar componentes ligados à segurança. O diagnóstico determina se a intervenção envolve reparação ou substituição do equipamento."
+        },
+        {
+          "question": "Que peças podem ser consideradas numa reparação de esquentador?",
+          "answer": "A reparação pode envolver componentes como membrana, termostato ou válvulas, depois de identificado o problema. A avaliação distingue a peça afetada do estado geral do equipamento. As operações e os materiais são incluídos no âmbito do trabalho. A intervenção depende do diagnóstico, e não de uma substituição de peças sem verificação."
+        },
+        {
+          "question": "Quando se deve avaliar a substituição em vez de uma reparação?",
+          "answer": "A substituição deve ser avaliada a partir do estado do equipamento, do problema identificado e do âmbito da intervenção necessária. A avaliação distingue uma reparação localizada de uma alteração mais extensa. A escolha do equipamento faz parte da preparação do orçamento. O trabalho é confirmado por escrito antes de começar."
+        },
+        {
+          "question": "Que informação deve acompanhar um pedido de arranjo de esquentador?",
+          "answer": "O pedido deve descrever se existe água quente, se o aparelho acende e se surgem ruídos, cheiro ou outros sinais. A localização do equipamento e as fotografias disponíveis ajudam a preparar a avaliação. O âmbito é definido depois do diagnóstico, com as operações e os materiais considerados no orçamento por escrito."
+        }
+      ]
+    },
+    "tecnologia-roleak-acustica": {
+      "faqs": [
+        {
+          "question": "Para que serve a pesquisa acústica de fugas de água?",
+          "answer": "A pesquisa acústica procura sinais sonoros associados à passagem de água na instalação. O ROLeak Aqua 3 Plus permite este tipo de pesquisa quando as condições do local o tornam possível. Materiais, ruído ambiente e acessibilidade influenciam a avaliação. A leitura acústica é um apoio ao diagnóstico e pode ser combinada com outros meios."
+        },
+        {
+          "question": "Que informação ajuda a interpretar os sinais captados pelo microfone de solo?",
+          "answer": "O microfone de solo permite escutar através do pavimento ou do terreno. A interpretação considera o tipo de piso, a profundidade da canalização, a pressão na rede e o ruído ambiente. Esses elementos ajudam a avaliar a utilidade da leitura. A pesquisa depende das condições da instalação, e não apenas da disponibilidade do equipamento."
+        },
+        {
+          "question": "Quando é pertinente combinar deteção acústica e inspeção da canalização?",
+          "answer": "A combinação depende dos sintomas, dos materiais, do traçado da rede e dos acessos disponíveis. A pesquisa acústica pode ser apoiada por observação térmica, detetor de humidade ou câmara de inspeção, conforme o caso. A fluoresceína e a luz UV são consideradas apenas quando o teste é apropriado. A escolha procura fundamentar a localização da fuga."
+        },
+        {
+          "question": "Quando se deve pedir avaliação de uma suspeita de fuga de água?",
+          "answer": "A avaliação é pertinente quando o contador avança com os pontos de água fechados, existe humidade persistente ou o consumo aumenta sem utilização visível. Também pode ser considerada quando o ruído não tem origem identificada. A situação deve ser descrita por telefone para avaliar a adequação do método e a disponibilidade."
+        },
+        {
+          "question": "A abertura da parede ou do pavimento é sempre necessária para localizar uma fuga?",
+          "answer": "O objetivo da pesquisa é orientar a localização e limitar aberturas desnecessárias. A escolha do método depende da instalação, dos sinais observados e das condições no local. Algumas situações podem exigir abertura para confirmação ou reparação. A avaliação não permite anunciar a localização de todas as fugas sem abertura."
+        }
+      ]
+    }
+  }
+}

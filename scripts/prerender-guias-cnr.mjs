@@ -19,6 +19,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { JSX_RESIDUE } from './render-jsx-pages-cnr.mjs';
+import { renderFaqCnr } from './faqpage-cnr.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.resolve(__dirname, '..');
@@ -164,7 +165,12 @@ function extractUseEffectDescription(tsxContent) {
 // Les deux sont équivalentes au runtime : on doit extraire le littéral objet et le matérialiser.
 function extractJsonLdLiterals(tsxContent) {
   const scripts = [];
-
+  const faqCatalog = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'data/cnr-faqpage-20261225.json'), 'utf8'));
+  for (const match of tsxContent.matchAll(/<FAQSection\b[^>]*faqs=\{faqCatalog\[['"]([^'"]+)['"]\]\.faqs\}[\s\S]*?\/>/g)) {
+    const page = faqCatalog.pages[match[1]];
+    if (!page) throw new Error(`FAQ catalogue inconnu : ${match[1]}`);
+    scripts.push(renderFaqCnr(page).json);
+  }
   // Forme 1 : on capture le contenu entre <script type=...> ... </script>
   const re1 = /<script\b([^>]*?)>\s*([\s\S]*?)\s*<\/script>/g;
   let m1;
@@ -288,6 +294,13 @@ function extractFallbackDescription(tsxContent) {
 // Stratégie en cascade : <article> > <main> > <section> racine > premier <div> après return.
 // On extrait le bloc le plus englobant qui contient du contenu visible (hors Header/Footer).
 function extractBody(tsxContent) {
+  const faqCatalog = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'data/cnr-faqpage-20261225.json'), 'utf8'));
+  for (const match of tsxContent.matchAll(/<FAQSection\b[^>]*faqs=\{faqCatalog\[['"]([^'"]+)['"]\]\.faqs\}[\s\S]*?\/>/g)) {
+    const page = faqCatalog.pages[match[1]];
+    if (!page) throw new Error(`FAQ catalogue inconnu : ${match[1]}`);
+    const rendered = renderFaqCnr(page);
+    tsxContent = tsxContent.replace(match[0], rendered.section.replace(rendered.script, ''));
+  }
   // Stratégie 1 : <article>
   const articleMatch = tsxContent.match(/<article[\s\S]*?<\/article>/);
   if (articleMatch) return articleMatch[0];
