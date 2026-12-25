@@ -1,0 +1,325 @@
+
+> canalizador-norte-reparos@2.0.0 prebuild
+> node scripts/prerender-socles-cnr.mjs && node scripts/prerender-piliers-cnr.mjs && node scripts/curate-piliers-cnr-sitemap.mjs && node scripts/curate-core-sitemap.mjs && npm run optimize-images && npm run sync-client-sitemap
+
+WROTE / -> client/public/home.html
+WROTE /instalacao-esquentadores -> client/public/instalacao-esquentadores.html
+WROTE /instalacao-caldeiras -> client/public/instalacao-caldeiras.html
+WROTE /remodelacao-casa-de-banho -> client/public/remodelacao-casa-de-banho.html
+WROTE /instalacao-sanitaria -> client/public/instalacao-sanitaria.html
+WROTE /manutencao-canalizacao -> client/public/manutencao-canalizacao.html
+WROTE /zona-intervencao -> client/public/zona-intervencao.html
+WROTE /sobre -> client/public/sobre.html
+WROTE /perguntas-frequentes -> client/public/perguntas-frequentes.html
+WROTE /contactos -> client/public/contactos.html
+WROTE /transparence-prix -> client/public/transparence-prix.html
+WROTE /canalizador-distrito-de-braganca -> canalizador-distrito-de-braganca.html
+WROTE /canalizador-canalizacao-nova-macedo-de-cavaleiros -> canalizador-canalizacao-nova-macedo-de-cavaleiros.html
+WROTE /canalizacao-mirandela -> canalizacao-mirandela.html
+[curate-piliers-cnr-sitemap] no-op target=true obsolete=true
+[curate-core-sitemap] no-op before=124 after=124 dropped=0 missing=0
+
+> canalizador-norte-reparos@2.0.0 optimize-images
+> node scripts/optimize-images.js
+
+🖼️ Optimisation des images pour norte-reparos
+
+📁 26 images trouvées
+
+Optimisation: background/background-energy.png
+ ✓ 320w → background-energy-320w.webp
+ ✓ 640w → background-energy-640w.webp
+ ✓ 1024w → background-energy-1024w.webp
+ ✓ 1920w → background-energy-1920w.webp
+ ✓ default → background-energy.webp
+Optimisation: background/background-water.png
+ ✓ 320w → background-water-320w.webp
+ ✓ 640w → background-water-640w.webp
+ ✓ 1024w → background-water-1024w.webp
+ ✓ 1920w → background-water-1920w.webp
+ ✓ default → background-water.webp
+Optimisation: emergency-plumber.jpg
+ ✓ 320w → emergency-plumber-320w.webp
+ ✓ 640w → emergency-plumber-640w.webp
+ ✓ 1024w → emergency-plumber-1024w.webp
+ ✓ 1920w → emergency-plumber-1920w.webp
+ ✓ default → emergency-plumber.webp
+Optimisation: hero/hero-electrician-portugal.png
+ ✓ 320w → hero-electrician-portugal-320w.webp
+ ✓ 640w → hero-electrician-portugal-640w.webp
+ ✓ 1024w → hero-electrician-portugal-1024w.webp
+ ✓ 1920w → hero-electrician-portugal-1920w.webp
+ ✓ default → hero-electrician-portugal.webp
+Optimisation: hero/hero-plumber-portugal.png
+ ✓ 320w → hero-plumber-portugal-320w.webp
+ ✓ 640w → hero-plumber-portugal-640w.webp
+ ✓ 1024w → hero-plumber-portugal-1024w.webp
+ ✓ 1920w → hero-plumber-portugal-1920w.webp
+ ✓ default → hero-plumber-portugal.webp
+Optimisation: home/hero-canalizador.jpg
+ ✓ 320w → hero-canalizador-320w.webp
+ ✓ 640w → hero-canalizador-640w.webp
+ ✓ 1024w → hero-canalizador-1024w.webp
+ ✓ 1920w → hero-canalizador-1920w.webp
+ ✓ default → hero-canalizador.webp
+Optimisation: ridgid-k9-204.jpg
+ ✓ 320w → ridgid-k9-204-320w.webp
+ ✓ 640w → ridgid-k9-204-640w.webp
+ ✓ default → ridgid-k9-204.webp
+Optimisation: services/autoclismo.jpg
+ ✓ 320w → autoclismo-320w.webp
+ ✓ 640w → autoclismo-640w.webp
+ ✓ 1024w → autoclismo-1024w.webp
+ ✓ default → autoclismo.webp
+Optimisation: services/contador.jpg
+ ✓ 320w → contador-320w.webp
+ ✓ 640w → contador-640w.webp
+ ✓ 1024w → contador-1024w.webp
+ ✓ default → contador.webp
+Optimisation: services/esgoto.jpg
+ ✓ 320w → esgoto-320w.webp
+ ✓ 640w → esgoto-640w.webp
+ ✓ 1024w → esgoto-1024w.webp
+ ✓ default → esgoto.webp
+Optimisation: services/esquentador.jpg
+ ✓ 320w → esquentador-320w.webp
+ ✓ 640w → esquentador-640w.webp
+ ✓ 1024w → esquentador-1024w.webp
+ ✓ default → esquentador.webp
+Optimisation: services/fuga-agua.jpg
+ ✓ 320w → fuga-agua-320w.webp
+ ✓ 640w → fuga-agua-640w.webp
+ ✓ 1024w → fuga-agua-1024w.webp
+ ✓ default → fuga-agua.webp
+Optimisation: services/fuga-tubo.jpg
+ ✓ 320w → fuga-tubo-320w.webp
+ ✓ 640w → fuga-tubo-640w.webp
+ ✓ 1024w → fuga-tubo-1024w.webp
+ ✓ default → fuga-tubo.webp
+Optimisation: services/infiltracao.jpg
+ ✓ 320w → infiltracao-320w.webp
+ ✓ 640w → infiltracao-640w.webp
+ ✓ 1024w → infiltracao-1024w.webp
+ ✓ default → infiltracao.webp
+Optimisation: services/manutencao.jpg
+ ✓ 320w → manutencao-320w.webp
+ ✓ 640w → manutencao-640w.webp
+ ✓ 1024w → manutencao-1024w.webp
+ ✓ default → manutencao.webp
+Optimisation: services/pressao-agua.jpg
+ ✓ 320w → pressao-agua-320w.webp
+ ✓ 640w → pressao-agua-640w.webp
+ ✓ 1024w → pressao-agua-1024w.webp
+ ✓ default → pressao-agua.webp
+Optimisation: services/service-aquecimento.png
+ ✓ 320w → service-aquecimento-320w.webp
+ ✓ 640w → service-aquecimento-640w.webp
+ ✓ 1024w → service-aquecimento-1024w.webp
+ ✓ default → service-aquecimento.webp
+Optimisation: services/service-certificacao.png
+ ✓ 320w → service-certificacao-320w.webp
+ ✓ 640w → service-certificacao-640w.webp
+ ✓ 1024w → service-certificacao-1024w.webp
+ ✓ default → service-certificacao.webp
+Optimisation: services/service-desentupimentos.png
+ ✓ 320w → service-desentupimentos-320w.webp
+ ✓ 640w → service-desentupimentos-640w.webp
+ ✓ 1024w → service-desentupimentos-1024w.webp
+ ✓ default → service-desentupimentos.webp
+Optimisation: services/service-iluminacao.png
+ ✓ 320w → service-iluminacao-320w.webp
+ ✓ 640w → service-iluminacao-640w.webp
+ ✓ 1024w → service-iluminacao-1024w.webp
+ ✓ default → service-iluminacao.webp
+Optimisation: services/service-instalacao.png
+ ✓ 320w → service-instalacao-320w.webp
+ ✓ 640w → service-instalacao-640w.webp
+ ✓ 1024w → service-instalacao-1024w.webp
+ ✓ default → service-instalacao.webp
+Optimisation: services/service-quadro-eletrico.png
+ ✓ 320w → service-quadro-eletrico-320w.webp
+ ✓ 640w → service-quadro-eletrico-640w.webp
+ ✓ 1024w → service-quadro-eletrico-1024w.webp
+ ✓ default → service-quadro-eletrico.webp
+Optimisation: services/service-sala-banho.png
+ ✓ 320w → service-sala-banho-320w.webp
+ ✓ 640w → service-sala-banho-640w.webp
+ ✓ 1024w → service-sala-banho-1024w.webp
+ ✓ default → service-sala-banho.webp
+Optimisation: services/service-urgencia.png
+ ✓ 320w → service-urgencia-320w.webp
+ ✓ 640w → service-urgencia-640w.webp
+ ✓ 1024w → service-urgencia-1024w.webp
+ ✓ default → service-urgencia.webp
+Optimisation: team/joao-plumber.jpg
+ ✓ 320w → joao-plumber-320w.webp
+ ✓ default → joao-plumber.webp
+Optimisation: team/rui-heating.jpg
+ ✓ 320w → rui-heating-320w.webp
+ ✓ default → rui-heating.webp
+
+✅ Optimisation terminée!
+📂 Images optimisées dans: /private/tmp/cnr-maillage-wt-20261225/client/public/images-optimized
+
+> canalizador-norte-reparos@2.0.0 sync-client-sitemap
+> node scripts/sync-client-sitemap.mjs
+
+[sync-client-sitemap] synced: public/sitemap.xml (17092 bytes, 124 <loc>) → client/public/sitemap.xml (17092 bytes)
+
+> canalizador-norte-reparos@2.0.0 build
+> vite build && node scripts/spa-entry-rename.mjs && esbuild server/index.ts --platform=node --packages=external --bundle --format=esm --outdir=dist
+
+vite v7.3.1 building client environment for production...
+transforming...
+✓ 1842 modules transformed.
+rendering chunks...
+📦 Bundle files: [ 'assets/index-z_W5G-p6.css', 'assets/index-CfuxY8Ej.js' ]
+✅ CSS preload: assets/index-z_W5G-p6.css
+✅ JS preload: assets/index-CfuxY8Ej.js
+✅ Preload hints injected
+computing gzip size...
+../dist/public/index.html                                                 14.26 kB │ gzip:   5.03 kB
+../dist/public/assets/index-z_W5G-p6.css                                 168.84 kB │ gzip:  25.95 kB
+../dist/public/assets/vendor-radix-forms-BU7-1FYH.js                       0.04 kB │ gzip:   0.06 kB
+../dist/public/assets/check-BY85JN0p.js                                    0.12 kB │ gzip:   0.14 kB
+../dist/public/assets/circle-x-ByzDCPjH.js                                 0.20 kB │ gzip:   0.17 kB
+../dist/public/assets/trending-down-CXzp_9tp.js                            0.20 kB │ gzip:   0.17 kB
+../dist/public/assets/circle-alert-3IWmyAGg.js                             0.25 kB │ gzip:   0.18 kB
+../dist/public/assets/euro-JKleunxa.js                                     0.26 kB │ gzip:   0.20 kB
+../dist/public/assets/zap-B6bCq2YY.js                                      0.26 kB │ gzip:   0.21 kB
+../dist/public/assets/flame-DPKsa50x.js                                    0.28 kB │ gzip:   0.23 kB
+../dist/public/assets/house-Ck5sc3ZN.js                                    0.29 kB │ gzip:   0.22 kB
+../dist/public/assets/droplets-COgTyVMT.js                                 0.37 kB │ gzip:   0.28 kB
+../dist/public/assets/Mirandela-DoNG5PSL.js                                0.41 kB │ gzip:   0.29 kB
+../dist/public/assets/MacedoCavaleiros-BQkQ8wG6.js                         0.42 kB │ gzip:   0.29 kB
+../dist/public/assets/DesentupimentosRedirect-CyzYcQ-y.js                  0.55 kB │ gzip:   0.30 kB
+../dist/public/assets/cityServiceMatrix-BWKTNRYJ.js                        1.11 kB │ gzip:   0.58 kB
+../dist/public/assets/Breadcrumbs-DhtoznYS.js                              1.54 kB │ gzip:   0.74 kB
+../dist/public/assets/vendor-radix-core-hNRwuUgX.js                        2.39 kB │ gzip:   1.15 kB
+../dist/public/assets/FAQSection-BTCQdigd.js                               3.71 kB │ gzip:   1.32 kB
+../dist/public/assets/NotFound-CQcFonYa.js                                 4.01 kB │ gzip:   1.32 kB
+../dist/public/assets/vendor-react-C_kEy9Qf.js                             4.80 kB │ gzip:   2.35 kB
+../dist/public/assets/RelatedCities-C26IS6DW.js                            4.87 kB │ gzip:   1.43 kB
+../dist/public/assets/QuoteCalculator-BNv3Tqut.js                          5.73 kB │ gzip:   1.85 kB
+../dist/public/assets/ServiceHub-Bxm1hdtY.js                               6.07 kB │ gzip:   1.77 kB
+../dist/public/assets/LocationDetector-Bl7MzZeQ.js                         6.28 kB │ gzip:   1.70 kB
+../dist/public/assets/useSEO-SFMXe-VV.js                                   6.54 kB │ gzip:   2.09 kB
+../dist/public/assets/Lalim-CH_Wb-zL.js                                    7.94 kB │ gzip:   2.43 kB
+../dist/public/assets/Cerva-CcCIAxkV.js                                    7.97 kB │ gzip:   2.44 kB
+../dist/public/assets/Favaios-DVaFgCiX.js                                  8.06 kB │ gzip:   2.44 kB
+../dist/public/assets/Tarouca-DkUT1TSB.js                                  8.07 kB │ gzip:   2.43 kB
+../dist/public/assets/Cambres-DGd2Hn8B.js                                  8.07 kB │ gzip:   2.44 kB
+../dist/public/assets/Cedovim-DfQak_m-.js                                  8.12 kB │ gzip:   2.45 kB
+../dist/public/assets/Valdigem-o32k0RC0.js                                 8.13 kB │ gzip:   2.44 kB
+../dist/public/assets/Britiande-CMkCn7zW.js                                8.19 kB │ gzip:   2.44 kB
+../dist/public/assets/Trevoes-BlOn5t2r.js                                  8.19 kB │ gzip:   2.45 kB
+../dist/public/assets/vendor-radix-nav-o2UTqC8X.js                         8.24 kB │ gzip:   3.06 kB
+../dist/public/assets/AguiarBeira-EIFgzxHL.js                              8.48 kB │ gzip:   2.46 kB
+../dist/public/assets/PilarCanalizador-D7YiwT1u.js                         8.67 kB │ gzip:   1.95 kB
+../dist/public/assets/FreguesiasPage-BrTlDiDr.js                           9.57 kB │ gzip:   2.55 kB
+../dist/public/assets/CanoRebentado-CDrT502Z.js                            9.77 kB │ gzip:   3.68 kB
+../dist/public/assets/FugaAguaUrgente-B6qXVGhG.js                          9.88 kB │ gzip:   3.58 kB
+../dist/public/assets/InstalacaoCanalizacao-DyzO6Bge.js                   10.21 kB │ gzip:   2.62 kB
+../dist/public/assets/Zonas-DKPcNJq-.js                                   10.27 kB │ gzip:   2.73 kB
+../dist/public/assets/ArranjoEsquentadores-BOKpe3cp.js                    10.80 kB │ gzip:   2.71 kB
+../dist/public/assets/SEOHeadEnhanced-CYeGYns4.js                         10.94 kB │ gzip:   2.64 kB
+../dist/public/assets/ArranjoFugasAgua-DZ0OTwMM.js                        11.20 kB │ gzip:   2.85 kB
+../dist/public/assets/Servicos-BJXWJBiK.js                                11.25 kB │ gzip:   3.45 kB
+../dist/public/assets/BlogIndex-DxSe4kQN.js                               11.48 kB │ gzip:   3.52 kB
+../dist/public/assets/CheiroMauCanalizacao-DlhRJa0M.js                    11.61 kB │ gzip:   3.93 kB
+../dist/public/assets/EsquentadorAvariado-Crsba6sh.js                     13.83 kB │ gzip:   4.17 kB
+../dist/public/assets/ArranjoCaldeiraEsquentadorManutencao-DTMzRf3F.js    14.21 kB │ gzip:   3.33 kB
+../dist/public/assets/SinaisFugasAgua-Bjp9wQeL.js                         14.65 kB │ gzip:   3.86 kB
+../dist/public/assets/Tabuaco-BjjRpojw.js                                 14.73 kB │ gzip:   3.43 kB
+../dist/public/assets/EsgotoEntupidoSinais-DevNMOmX.js                    14.98 kB │ gzip:   3.60 kB
+../dist/public/assets/FAQ-CLRX0w3j.js                                     15.18 kB │ gzip:   4.44 kB
+../dist/public/assets/Vinhais-YEQiEf3C.js                                 15.30 kB │ gzip:   3.77 kB
+../dist/public/assets/cidadesProximas-ChJjTmlT.js                         15.31 kB │ gzip:   2.44 kB
+../dist/public/assets/RibeiraDePena-XsOKKo7a.js                           15.42 kB │ gzip:   3.46 kB
+../dist/public/assets/Vimioso-CpJLnR_C.js                                 15.44 kB │ gzip:   3.69 kB
+../dist/public/assets/GuaranteeBox-vyN1_3vI.js                            15.52 kB │ gzip:   3.28 kB
+../dist/public/assets/QuantoCustaArranjarAguaCastanha-BwpDcVbl.js         15.90 kB │ gzip:   3.49 kB
+../dist/public/assets/InfiltracaoParedeOrigem-cPGmx2Sp.js                 15.93 kB │ gzip:   3.85 kB
+../dist/public/assets/PesoDaRegua-eW6ZMizF.js                             15.97 kB │ gzip:   3.72 kB
+../dist/public/assets/CarrazedaDeAnsiaes-DNdASkhI.js                      15.99 kB │ gzip:   3.48 kB
+../dist/public/assets/ManutencaoEsquentador-D7zX0XsG.js                   16.02 kB │ gzip:   3.75 kB
+../dist/public/assets/SaoJoaoDaPesqueira-D1uMFBPO.js                      16.05 kB │ gzip:   3.49 kB
+../dist/public/assets/SantaMartaDePenaguiao-ClpVWiwS.js                   16.29 kB │ gzip:   3.47 kB
+../dist/public/assets/ComoDesentupirSanitaSozinho-CchwBgds.js             16.46 kB │ gzip:   4.01 kB
+../dist/public/assets/FreixoEspadaCinta-DzW8Y07K.js                       16.77 kB │ gzip:   3.74 kB
+../dist/public/assets/Alijo-Bx7vugOb.js                                   16.91 kB │ gzip:   3.76 kB
+../dist/public/assets/Murca-LonX7xNw.js                                   17.06 kB │ gzip:   3.83 kB
+../dist/public/assets/Armamar-D0dXy3tx.js                                 17.10 kB │ gzip:   3.76 kB
+../dist/public/assets/Boticas-C3wBdR2z.js                                 17.15 kB │ gzip:   3.77 kB
+../dist/public/assets/Sabrosa-CtFalzwX.js                                 17.16 kB │ gzip:   3.77 kB
+../dist/public/assets/Penedono-DjCbTxvR.js                                17.28 kB │ gzip:   3.77 kB
+../dist/public/assets/MesaoFrio-DDo6olcx.js                               17.42 kB │ gzip:   3.78 kB
+../dist/public/assets/Valpacos-DShpdc_s.js                                17.46 kB │ gzip:   3.87 kB
+../dist/public/assets/DesentupirWCMetodos-CXcJrgYx.js                     17.47 kB │ gzip:   4.19 kB
+../dist/public/assets/Montalegre-C2LAuixF.js                              17.48 kB │ gzip:   3.77 kB
+../dist/public/assets/Sernancelhe-DQe6kB9v.js                             17.60 kB │ gzip:   3.77 kB
+../dist/public/assets/Braganca-n-4cT5Fw.js                                17.70 kB │ gzip:   4.46 kB
+../dist/public/assets/Moucos-voCNZdZj.js                                  17.72 kB │ gzip:   3.73 kB
+../dist/public/assets/Pinhao-BcBQqA9Y.js                                  17.73 kB │ gzip:   3.73 kB
+../dist/public/assets/Lordelo-DFGvV4r5.js                                 17.82 kB │ gzip:   3.73 kB
+../dist/public/assets/Lamego-fCiGD7K6.js                                  17.86 kB │ gzip:   4.13 kB
+../dist/public/assets/MondimDeBasto-Dn-NYvYp.js                           17.93 kB │ gzip:   3.79 kB
+../dist/public/assets/VilaPouca-CmbL9NOq.js                               17.94 kB │ gzip:   3.88 kB
+../dist/public/assets/Salzedas-zJcUhV5u.js                                17.96 kB │ gzip:   3.71 kB
+../dist/public/assets/Chaves-05srC-Ow.js                                  17.97 kB │ gzip:   4.18 kB
+../dist/public/assets/Izeda-te12WwkT.js                                   18.00 kB │ gzip:   3.90 kB
+../dist/public/assets/Cumieira-5XfYhjTC.js                                18.08 kB │ gzip:   3.74 kB
+../dist/public/assets/VilaFlor--TfxWsRM.js                                18.14 kB │ gzip:   4.14 kB
+../dist/public/assets/Sendim-CA8nLpJQ.js                                  18.20 kB │ gzip:   3.92 kB
+../dist/public/assets/Vidago-Dupkt8v6.js                                  18.24 kB │ gzip:   3.94 kB
+../dist/public/assets/VilaReal-5QDO-fp0.js                                18.28 kB │ gzip:   4.20 kB
+../dist/public/assets/Mogadouro-D6wndt0A.js                               18.31 kB │ gzip:   4.16 kB
+../dist/public/assets/TorreDonaChama-CZbOuPHZ.js                          18.32 kB │ gzip:   4.10 kB
+../dist/public/assets/VilaNovaFozCoa-ReOtKTVm.js                          18.39 kB │ gzip:   3.92 kB
+../dist/public/assets/Argozelo-Rf8BN7pE.js                                18.46 kB │ gzip:   3.93 kB
+../dist/public/assets/MirandaDouro-dNlCfOpi.js                            18.84 kB │ gzip:   4.20 kB
+../dist/public/assets/TorreMoncorvo-B3qwy08x.js                           18.90 kB │ gzip:   4.16 kB
+../dist/public/assets/AlfandegaDaFe-CN41WK8d.js                           18.90 kB │ gzip:   4.18 kB
+../dist/public/assets/Canalizador24Horas-DCuZWY50.js                      19.01 kB │ gzip:   4.47 kB
+../dist/public/assets/CarrazedoMontenegro-ByhTANWV.js                     19.80 kB │ gzip:   3.95 kB
+../dist/public/assets/InstalacaoCasaBanho-DqBi9CH2.js                     20.38 kB │ gzip:   4.61 kB
+../dist/public/assets/PrecoCanalizadorDesentupimentoUrgente-D9nSyenP.js   21.24 kB │ gzip:   4.03 kB
+../dist/public/assets/QuantoCustaCanalizadorHoraPortugal-DngBMR6V.js      21.86 kB │ gzip:   4.20 kB
+../dist/public/assets/ValePenaArranjarVsSubstituir-DF3VmY2X.js            22.00 kB │ gzip:   4.51 kB
+../dist/public/assets/vendor-utils-Bnd8b5w4.js                            26.18 kB │ gzip:   8.50 kB
+../dist/public/assets/SistemaAquecimentoAgua-CRdAHYrw.js                  26.20 kB │ gzip:   4.99 kB
+../dist/public/assets/TransparencePrix-DK2pVCTa.js                        26.34 kB │ gzip:   5.76 kB
+../dist/public/assets/PouparAguaCasa-CZ4bNd_X.js                          27.16 kB │ gzip:   5.52 kB
+../dist/public/assets/QuantoTempoDemoraArranjarFugaAgua-_te381xD.js       27.77 kB │ gzip:   5.66 kB
+../dist/public/assets/ComoDesentupirLavaLoica-xv_Ker9i.js                 28.34 kB │ gzip:   5.21 kB
+../dist/public/assets/CanalizacaoCasaAntiga-IJ-oSDda.js                   28.64 kB │ gzip:   5.37 kB
+../dist/public/assets/CityServicePage-D7Y41SVK.js                         29.51 kB │ gzip:   7.36 kB
+../dist/public/assets/SanitaEntupida-D2jYaxqc.js                          29.57 kB │ gzip:   5.74 kB
+../dist/public/assets/GuiaDesentupirCanos-DSQJA7NQ.js                     29.79 kB │ gzip:   7.34 kB
+../dist/public/assets/Urgencia-d5APlxAK.js                                30.16 kB │ gzip:   4.97 kB
+../dist/public/assets/QuantoTempoDemoraDesentupirSanita-vZNclS2A.js       30.38 kB │ gzip:   6.07 kB
+../dist/public/assets/EvitarFugasAguaPrevencao-Dtp8v-Ov.js                30.85 kB │ gzip:   5.31 kB
+../dist/public/assets/GuiaPrevencaoEsgotos-CViEUNA_.js                    31.12 kB │ gzip:   7.98 kB
+../dist/public/assets/PiscinaTanqueAgua-BnrkZfIC.js                       31.36 kB │ gzip:   5.40 kB
+../dist/public/assets/EsquentadorVsTermoacumulador-D3pYGsXn.js            31.63 kB │ gzip:   5.19 kB
+../dist/public/assets/QuantoTempoSemAguaQuente-B6uyCuNm.js                33.46 kB │ gzip:   6.82 kB
+../dist/public/assets/ProblemasCanalizacaoInverno-BDc0264n.js             35.59 kB │ gzip:   6.47 kB
+../dist/public/assets/CustoCanalizadorTrasOsMontesPrecos-CCcaLgpc.js      48.75 kB │ gzip:   7.43 kB
+../dist/public/assets/vendor-radix-overlay-DT5XErvw.js                    55.84 kB │ gzip:  20.13 kB
+../dist/public/assets/TorneiraAPingarComoReparar-Cx45Mqvn.js              63.20 kB │ gzip:   9.59 kB
+../dist/public/assets/SifaoEntupidoComoLimpar-CrjJGnPO.js                 80.50 kB │ gzip:  11.97 kB
+../dist/public/assets/CanalizacaoComMauCheiro-BxQTCgE0.js                 96.96 kB │ gzip:  13.33 kB
+../dist/public/assets/ComoPrevenirCanosRebentadosInverno-qjBGZthn.js     104.64 kB │ gzip:  13.97 kB
+../dist/public/assets/index-CfuxY8Ej.js                                  429.52 kB │ gzip: 118.54 kB
+✓ built in 4.43s
+[spa-entry] dist/public/index.html -> dist/public/app.html
+[spa-entry] dist/public/home.html -> dist/public/index.html
+
+  dist/index.js  5.5kb
+
+⚡ Done in 2ms
+
+> canalizador-norte-reparos@2.0.0 postbuild
+> node scripts/curate-core-noindex.mjs
+
+[curate-core-noindex] html=4796 core=124/124 noindex_new=2818 noindex_merged=1400 noindex_already=452 skipped=2 missing_head=0

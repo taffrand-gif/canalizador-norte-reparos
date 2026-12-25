@@ -1,0 +1,292 @@
+
+> canalizador-norte-reparos@2.0.0 check
+> tsc --noEmit
+
+client/src/components/GoogleReviews.tsx(7,31): error TS2339: Property 'contact' does not exist on type 'SiteConfig'.
+client/src/components/GoogleReviews.tsx(8,28): error TS2339: Property 'contact' does not exist on type 'SiteConfig'.
+client/src/components/QuoteForm.tsx(43,12): error TS7006: Parameter 'error' implicitly has an 'any' type.
+client/src/components/StructuredData.tsx(55,46): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/components/StructuredData.tsx(240,46): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/components/StructuredData.tsx(415,15): error TS2345: Argument of type '{ "@context": string; "@type": string; mainEntity: { "@type": string; name: string; acceptedAnswer: { "@type": string; text: string; }; }[]; }' is not assignable to parameter of type '{ "@context": string; "@type": string; "@id": string; name: string; legalName: string; alternateName: string; description: string; slogan: string; url: string; telephone: string; email: string; priceRange: string; ... 10 more ...; makesOffer: { ...; }[]; } | { ...; } | { ...; } | { ...; } | { ...; }'.
+  Property '"itemListElement"' is missing in type '{ "@context": string; "@type": string; mainEntity: { "@type": string; name: string; acceptedAnswer: { "@type": string; text: string; }; }[]; }' but required in type '{ "@context": string; "@type": string; itemListElement: { "@type": string; position: number; name: string; item: string; }[]; }'.
+client/src/components/StructuredData.tsx(420,15): error TS2345: Argument of type '{ "@context": string; "@type": string; name: string; description: string; provider: { "@id": string; }; areaServed: { "@type": string; name: string; }; serviceType: string; availableChannel: { "@type": string; servicePhone: { ...; }; }; }' is not assignable to parameter of type '{ "@context": string; "@type": string; "@id": string; name: string; legalName: string; alternateName: string; description: string; slogan: string; url: string; telephone: string; email: string; priceRange: string; ... 10 more ...; makesOffer: { ...; }[]; } | { ...; } | { ...; } | { ...; } | { ...; }'.
+  Property '"hasOfferCatalog"' is missing in type '{ "@context": string; "@type": string; name: string; description: string; provider: { "@id": string; }; areaServed: { "@type": string; name: string; }; serviceType: string; availableChannel: { "@type": string; servicePhone: { ...; }; }; }' but required in type '{ "@context": string; "@type": string; serviceType: string; provider: { "@id": string; }; areaServed: { "@type": string; name: string; }[]; hasOfferCatalog: { "@type": string; name: string; itemListElement: { "@type": string; position: number; itemOffered: { ...; }; priceSpecification: { ...; }; }[]; }; availableCha...'.
+client/src/components/Testimonials.tsx(29,28): error TS2339: Property 'contact' does not exist on type 'SiteConfig'.
+client/src/hooks/useAuth.ts(3,33): error TS2307: Cannot find module '@trpc/client' or its corresponding type declarations.
+client/src/hooks/useAuth.ts(26,2): error TS18046: 'error' is of type 'unknown'.
+client/src/lib/trpc.ts(1,33): error TS2307: Cannot find module '@trpc/react-query' or its corresponding type declarations.
+client/src/pages/cidades/AguiarBeira.tsx(146,12): error TS2741: Property 'serviceType' is missing in type '{ cidades: { name: string; slug: string; distance: string; zona: number; }[]; currentCity: string; }' but required in type 'CidadesProximasProps'.
+client/src/pages/cidades/AguiarBeira.tsx(147,12): error TS2741: Property 'currentCitySlug' is missing in type '{ currentCity: string; }' but required in type 'RelatedCitiesProps'.
+client/src/pages/cidades/AlfandegaDaFe.tsx(47,31): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/AlfandegaDaFe.tsx(48,33): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/AlfandegaDaFe.tsx(51,28): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Alijo.tsx(47,31): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Alijo.tsx(48,33): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Alijo.tsx(51,28): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Armamar.tsx(47,31): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Armamar.tsx(48,33): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Armamar.tsx(51,28): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Boticas.tsx(47,31): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Boticas.tsx(48,33): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Boticas.tsx(51,28): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Braganca.tsx(59,31): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Braganca.tsx(60,33): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Braganca.tsx(63,28): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Braganca.tsx(84,16): error TS2448: Block-scoped variable 'faqs' used before its declaration.
+client/src/pages/cidades/Braganca.tsx(84,16): error TS2454: Variable 'faqs' is used before being assigned.
+client/src/pages/cidades/Braganca.tsx(339,20): error TS2304: Cannot find name 'faqs'.
+client/src/pages/cidades/Britiande.tsx(146,12): error TS2741: Property 'serviceType' is missing in type '{ cidades: { name: string; slug: string; distance: string; zona: number; }[]; currentCity: string; }' but required in type 'CidadesProximasProps'.
+client/src/pages/cidades/Britiande.tsx(147,12): error TS2741: Property 'currentCitySlug' is missing in type '{ currentCity: string; }' but required in type 'RelatedCitiesProps'.
+client/src/pages/cidades/Cambres.tsx(146,12): error TS2741: Property 'serviceType' is missing in type '{ cidades: { name: string; slug: string; distance: string; zona: number; }[]; currentCity: string; }' but required in type 'CidadesProximasProps'.
+client/src/pages/cidades/Cambres.tsx(147,12): error TS2741: Property 'currentCitySlug' is missing in type '{ currentCity: string; }' but required in type 'RelatedCitiesProps'.
+client/src/pages/cidades/CarrazedaDeAnsiaes.tsx(47,31): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/CarrazedaDeAnsiaes.tsx(48,33): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/CarrazedaDeAnsiaes.tsx(51,28): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Cedovim.tsx(146,12): error TS2741: Property 'serviceType' is missing in type '{ cidades: { name: string; slug: string; distance: string; zona: number; }[]; currentCity: string; }' but required in type 'CidadesProximasProps'.
+client/src/pages/cidades/Cedovim.tsx(147,12): error TS2741: Property 'currentCitySlug' is missing in type '{ currentCity: string; }' but required in type 'RelatedCitiesProps'.
+client/src/pages/cidades/Cerva.tsx(146,12): error TS2741: Property 'serviceType' is missing in type '{ cidades: { name: string; slug: string; distance: string; zona: number; }[]; currentCity: string; }' but required in type 'CidadesProximasProps'.
+client/src/pages/cidades/Cerva.tsx(147,12): error TS2741: Property 'currentCitySlug' is missing in type '{ currentCity: string; }' but required in type 'RelatedCitiesProps'.
+client/src/pages/cidades/Chaves.tsx(47,31): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Chaves.tsx(48,33): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Chaves.tsx(51,28): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Favaios.tsx(146,12): error TS2741: Property 'serviceType' is missing in type '{ cidades: { name: string; slug: string; distance: string; zona: number; }[]; currentCity: string; }' but required in type 'CidadesProximasProps'.
+client/src/pages/cidades/Favaios.tsx(147,12): error TS2741: Property 'currentCitySlug' is missing in type '{ currentCity: string; }' but required in type 'RelatedCitiesProps'.
+client/src/pages/cidades/FreixoEspadaCinta.tsx(47,31): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/FreixoEspadaCinta.tsx(48,33): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/FreixoEspadaCinta.tsx(51,28): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Lalim.tsx(146,12): error TS2741: Property 'serviceType' is missing in type '{ cidades: { name: string; slug: string; distance: string; zona: number; }[]; currentCity: string; }' but required in type 'CidadesProximasProps'.
+client/src/pages/cidades/Lalim.tsx(147,12): error TS2741: Property 'currentCitySlug' is missing in type '{ currentCity: string; }' but required in type 'RelatedCitiesProps'.
+client/src/pages/cidades/Lamego.tsx(47,31): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Lamego.tsx(48,33): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Lamego.tsx(51,28): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/MesaoFrio.tsx(47,31): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/MesaoFrio.tsx(48,33): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/MesaoFrio.tsx(51,28): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/MirandaDouro.tsx(47,31): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/MirandaDouro.tsx(48,33): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/MirandaDouro.tsx(51,28): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Mogadouro.tsx(47,31): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Mogadouro.tsx(48,33): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Mogadouro.tsx(51,28): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/MondimDeBasto.tsx(47,31): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/MondimDeBasto.tsx(48,33): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/MondimDeBasto.tsx(51,28): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Montalegre.tsx(47,31): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Montalegre.tsx(48,33): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Montalegre.tsx(51,28): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Murca.tsx(47,31): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Murca.tsx(48,33): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Murca.tsx(51,28): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Penedono.tsx(47,31): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Penedono.tsx(48,33): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Penedono.tsx(51,28): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/PesoDaRegua.tsx(47,31): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/PesoDaRegua.tsx(48,33): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/PesoDaRegua.tsx(51,28): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/RibeiraDePena.tsx(47,31): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/RibeiraDePena.tsx(48,33): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/RibeiraDePena.tsx(51,28): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Sabrosa.tsx(47,31): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Sabrosa.tsx(48,33): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Sabrosa.tsx(51,28): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/SantaMartaDePenaguiao.tsx(47,31): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/SantaMartaDePenaguiao.tsx(48,33): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/SantaMartaDePenaguiao.tsx(51,28): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/SaoJoaoDaPesqueira.tsx(47,31): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/SaoJoaoDaPesqueira.tsx(48,33): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/SaoJoaoDaPesqueira.tsx(51,28): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Sernancelhe.tsx(47,31): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Sernancelhe.tsx(48,33): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Sernancelhe.tsx(51,28): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Tabuaco.tsx(47,31): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Tabuaco.tsx(48,33): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Tabuaco.tsx(51,28): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Tarouca.tsx(146,12): error TS2741: Property 'serviceType' is missing in type '{ cidades: { name: string; slug: string; distance: string; zona: number; }[]; currentCity: string; }' but required in type 'CidadesProximasProps'.
+client/src/pages/cidades/Tarouca.tsx(147,12): error TS2741: Property 'currentCitySlug' is missing in type '{ currentCity: string; }' but required in type 'RelatedCitiesProps'.
+client/src/pages/cidades/TorreMoncorvo.tsx(47,31): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/TorreMoncorvo.tsx(48,33): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/TorreMoncorvo.tsx(51,28): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Trevoes.tsx(146,12): error TS2741: Property 'serviceType' is missing in type '{ cidades: { name: string; slug: string; distance: string; zona: number; }[]; currentCity: string; }' but required in type 'CidadesProximasProps'.
+client/src/pages/cidades/Trevoes.tsx(147,12): error TS2741: Property 'currentCitySlug' is missing in type '{ currentCity: string; }' but required in type 'RelatedCitiesProps'.
+client/src/pages/cidades/Valdigem.tsx(146,12): error TS2741: Property 'serviceType' is missing in type '{ cidades: { name: string; slug: string; distance: string; zona: number; }[]; currentCity: string; }' but required in type 'CidadesProximasProps'.
+client/src/pages/cidades/Valdigem.tsx(147,12): error TS2741: Property 'currentCitySlug' is missing in type '{ currentCity: string; }' but required in type 'RelatedCitiesProps'.
+client/src/pages/cidades/Valpacos.tsx(47,31): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Valpacos.tsx(48,33): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Valpacos.tsx(51,28): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/VilaFlor.tsx(47,31): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/VilaFlor.tsx(48,33): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/VilaFlor.tsx(51,28): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/VilaNovaFozCoa.tsx(47,31): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/VilaNovaFozCoa.tsx(48,33): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/VilaNovaFozCoa.tsx(51,28): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/VilaPouca.tsx(47,31): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/VilaPouca.tsx(48,33): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/VilaPouca.tsx(51,28): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/VilaReal.tsx(47,31): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/VilaReal.tsx(48,33): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/VilaReal.tsx(51,28): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Vimioso.tsx(47,31): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Vimioso.tsx(48,33): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Vimioso.tsx(51,28): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Vinhais.tsx(44,70): error TS2339: Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'streetAddress' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Vinhais.tsx(44,116): error TS2339: Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'addressLocality' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/cidades/Vinhais.tsx(44,249): error TS2339: Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; } | { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; addressCountry: string; }'.
+  Property 'postalCode' does not exist on type '{ addressRegion: string; addressCountry: string; }'.
+client/src/pages/CityServicePage.tsx(13,45): error TS2339: Property 'service' does not exist on type 'StringRouteParams<"/:service-:city">'.
+client/src/pages/CityServicePage.tsx(13,61): error TS2339: Property 'city' does not exist on type 'StringRouteParams<"/:service-:city">'.
+client/src/pages/CityServicePage.tsx(40,65): error TS2339: Property 'service' does not exist on type 'StringRouteParams<"/:service-:city">'.
+client/src/pages/CityServicePage.tsx(40,83): error TS2339: Property 'city' does not exist on type 'StringRouteParams<"/:service-:city">'.
+client/src/pages/CityServicePage.tsx(48,49): error TS2339: Property 'service' does not exist on type 'StringRouteParams<"/:service-:city">'.
+client/src/pages/CityServicePage.tsx(48,65): error TS2339: Property 'city' does not exist on type 'StringRouteParams<"/:service-:city">'.
+client/src/pages/CityServicePage.tsx(68,39): error TS2339: Property 'city' does not exist on type 'StringRouteParams<"/:service-:city">'.
+client/src/pages/CityServicePage.tsx(172,38): error TS2339: Property 'city' does not exist on type 'StringRouteParams<"/:service-:city">'.
+client/src/pages/CityServicePage.tsx(173,34): error TS2339: Property 'city' does not exist on type 'StringRouteParams<"/:service-:city">'.
+client/src/pages/CityServicePage.tsx(174,33): error TS2339: Property 'city' does not exist on type 'StringRouteParams<"/:service-:city">'.
+client/src/pages/Desentupimentos.tsx(81,18): error TS2322: Type '{ customSchema: { "@context": string; "@type": string; name: string; description: string; provider: { "@type": string; name: string; telephone: string; address: { "@type": string; addressRegion: string; addressCountry: string; }; }; areaServed: { ...; }[]; hasOfferCatalog: { ...; }; }; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'customSchema' does not exist on type 'IntrinsicAttributes'.
+client/src/pages/DesentupirSanitaUrgente.tsx(16,46): error TS2339: Property 'whatsappNumber' does not exist on type 'SiteConfig'.
+client/src/pages/DesentupirSanitaUrgente.tsx(25,17): error TS2339: Property 'businessName' does not exist on type 'SiteConfig'.
+client/src/pages/FAQ.tsx(116,2): error TS2322: Type '{ title: string; description: string; canonical: string; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'title' does not exist on type 'IntrinsicAttributes'.
+client/src/pages/Galeria.tsx(17,64): error TS7006: Parameter 'p' implicitly has an 'any' type.
+client/src/pages/Galeria.tsx(20,18): error TS7006: Parameter 'p' implicitly has an 'any' type.
+client/src/pages/Galeria.tsx(43,2): error TS2322: Type 'unknown' is not assignable to type 'Key | null | undefined'.
+client/src/pages/Galeria.tsx(44,37): error TS2345: Argument of type 'unknown' is not assignable to parameter of type 'SetStateAction<string>'.
+client/src/pages/Galeria.tsx(51,2): error TS2322: Type 'unknown' is not assignable to type 'ReactNode'.
+client/src/pages/Galeria.tsx(71,23): error TS7006: Parameter 'photo' implicitly has an 'any' type.
+client/src/pages/MinimalHome.tsx(13,10): error TS2322: Type '{ children: string; onclick: string; }' is not assignable to type 'DetailedHTMLProps<ButtonHTMLAttributes<HTMLButtonElement>, HTMLButtonElement>'.
+  Property 'onclick' does not exist on type 'DetailedHTMLProps<ButtonHTMLAttributes<HTMLButtonElement>, HTMLButtonElement>'. Did you mean 'onClick'?
+client/src/pages/QuantoCustaArranjarAguaCastanha.tsx(19,17): error TS2339: Property 'businessName' does not exist on type 'SiteConfig'.
+client/src/pages/QuantoCustaArranjarAguaCastanha.tsx(23,17): error TS2339: Property 'businessName' does not exist on type 'SiteConfig'.
+client/src/pages/QuantoTempoDemoraArranjarFugaAgua.tsx(19,17): error TS2339: Property 'businessName' does not exist on type 'SiteConfig'.
+client/src/pages/QuantoTempoDemoraArranjarFugaAgua.tsx(23,17): error TS2339: Property 'businessName' does not exist on type 'SiteConfig'.
+client/src/pages/QuantoTempoDemoraArranjarFugaAgua.tsx(79,17): error TS2339: Property 'businessName' does not exist on type 'SiteConfig'.
+client/src/pages/QuantoTempoDemoraDesentupirSanita.tsx(19,17): error TS2339: Property 'businessName' does not exist on type 'SiteConfig'.
+client/src/pages/QuantoTempoDemoraDesentupirSanita.tsx(23,17): error TS2339: Property 'businessName' does not exist on type 'SiteConfig'.
+client/src/pages/QuantoTempoDemoraDesentupirSanita.tsx(79,17): error TS2339: Property 'businessName' does not exist on type 'SiteConfig'.
+client/src/pages/QuantoTempoSemAguaQuente.tsx(19,17): error TS2339: Property 'businessName' does not exist on type 'SiteConfig'.
+client/src/pages/QuantoTempoSemAguaQuente.tsx(23,17): error TS2339: Property 'businessName' does not exist on type 'SiteConfig'.
+client/src/pages/QuantoTempoSemAguaQuente.tsx(79,17): error TS2339: Property 'businessName' does not exist on type 'SiteConfig'.
+client/src/pages/Testemunhos.tsx(28,29): error TS2304: Cannot find name 'NORTE_REPAROS_TESTIMONIALS'.
+client/src/pages/Testemunhos.tsx(31,47): error TS7006: Parameter 't' implicitly has an 'any' type.
+client/src/pages/Testemunhos.tsx(70,23): error TS7006: Parameter 'acc' implicitly has an 'any' type.
+client/src/pages/Testemunhos.tsx(70,28): error TS7006: Parameter 'r' implicitly has an 'any' type.
+client/src/pages/TransparencePrix.tsx(119,2): error TS2322: Type '{ title: string; description: string; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'title' does not exist on type 'IntrinsicAttributes'.
+client/src/pages/TransparencePrix.tsx(234,66): error TS2339: Property 'weekend' does not exist on type '{ base: string; majoracao: string; deplacement: string; }'.
+client/src/pages/TransparencePrix.tsx(246,66): error TS2339: Property 'urgent' does not exist on type '{ base: string; majoracao: string; deplacement: string; }'.
+server/db.ts(4,21): error TS2307: Cannot find module './_core/env' or its corresponding type declarations.
+server/emailAutoResponse.ts(39,39): error TS2307: Cannot find module './_core/notification' or its corresponding type declarations.
+server/emailAutoResponse.ts(172,39): error TS2307: Cannot find module './_core/notification' or its corresponding type declarations.
+server/index.ts(5,25): error TS7016: Could not find a declaration file for module 'compression'. '/Users/admin/work/Sites/canalizador-norte-reparos/node_modules/compression/index.js' implicitly has an 'any' type.
+  Try `npm i --save-dev @types/compression` if it exists or add a new declaration (.d.ts) file containing `declare module 'compression';`
+server/index.ts(18,11): error TS7006: Parameter 'req' implicitly has an 'any' type.
+server/index.ts(18,16): error TS7006: Parameter 'res' implicitly has an 'any' type.
+server/routers.ts(2,41): error TS2307: Cannot find module './_core/cookies' or its corresponding type declarations.
+server/routers.ts(3,30): error TS2307: Cannot find module './_core/systemRouter' or its corresponding type declarations.
+server/routers.ts(4,41): error TS2307: Cannot find module './_core/trpc' or its corresponding type declarations.
+server/routers.ts(5,29): error TS2307: Cannot find module './_core/notification' or its corresponding type declarations.
+server/routers.ts(12,28): error TS7006: Parameter 'opts' implicitly has an 'any' type.
+server/routers.ts(13,38): error TS7031: Binding element 'ctx' implicitly has an 'any' type.
+server/routers.ts(25,21): error TS7031: Binding element 'input' implicitly has an 'any' type.
+server/routers.ts(43,21): error TS7031: Binding element 'input' implicitly has an 'any' type.
+server/routers.ts(66,21): error TS7031: Binding element 'input' implicitly has an 'any' type.
+server/routers.ts(106,18): error TS7031: Binding element 'input' implicitly has an 'any' type.
+server/routers.ts(179,21): error TS7031: Binding element 'input' implicitly has an 'any' type.
+server/routers.ts(227,21): error TS7031: Binding element 'input' implicitly has an 'any' type.
+server/routers.ts(273,21): error TS7031: Binding element 'input' implicitly has an 'any' type.
+server/routers.ts(303,21): error TS7031: Binding element 'input' implicitly has an 'any' type.
+server/routers.ts(373,21): error TS7031: Binding element 'input' implicitly has an 'any' type.
+server/storage.ts(4,21): error TS2307: Cannot find module './_core/env' or its corresponding type declarations.

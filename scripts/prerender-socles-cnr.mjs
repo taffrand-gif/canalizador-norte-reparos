@@ -77,6 +77,9 @@ const hubSections = () => [
 ];
 const relatedSection = (links) => section('Onde continuar?', `<ul class="links">${links.map(([href, label]) => `<li><a href="${href}">${label}</a></li>`).join('')}</ul>`);
 
+const HOME_MAILLAGE = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'maillage-home.json'), 'utf8'));
+const homeMaillageSection = () => `<section style="margin:1rem 0;padding:1.5rem 1rem;border-top:1px solid #ffffff33"><h2 style="margin:0 0 1rem;color:#fff;font-size:1.2rem">Explore a Norte Reparos</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem">${HOME_MAILLAGE.groups.map((group) => `<nav aria-label="${esc(group.title)}"><h3 style="margin:0 0 .5rem;color:#fff;font-size:1rem">${esc(group.title)}</h3><ul style="list-style:none;padding:0;margin:0">${group.links.map((link) => `<li style="margin:.35rem 0"><a class="maillage-link" href="${esc(link.href)}">${esc(link.text)}</a></li>`).join('')}</ul></nav>`).join('')}</div></section>`;
+
 const commonRelated = [
   ['/instalacao-esquentadores', 'Instalação de esquentadores'],
   ['/deteccao-fugas', 'Deteção de fugas de água'],
@@ -966,7 +969,7 @@ function render(page, tracking) {
           <p><a href="https://wa.me/${WHATSAPP}">WhatsApp</a></p>
           <p>Seguro de responsabilidade civil profissional até 50.000 €.</p>
         </div>
-      </div>
+      </div>${page.slug === 'home' ? homeMaillageSection() : ''}
       <div class="wrap legal">
         <p>© 2026 Norte Reparos. Conteúdo em português europeu. As condições de cada intervenção são confirmadas por escrito.</p>
       </div>
