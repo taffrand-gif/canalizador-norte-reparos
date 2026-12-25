@@ -37,3 +37,8 @@ blog/*.md
 /client/public/__manus__/
 /client/public/context.json
 /client/public/enrich_pages.sh
+# 2026-12-25 (lot money v2) : archives internes non servies (outputDirectory = dist/public),
+# aucune référence ; elles gardent des traces historiques (« 24h/7 » dans un diff archivé)
+# que le lot money ne doit pas réécrire. Exclues du déploiement et donc de la surface du gate.
+/docs/archive/
+/scripts/archive/
