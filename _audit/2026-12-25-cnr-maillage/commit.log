@@ -1,0 +1,14 @@
+hint: The '/Users/admin/work/Sites/canalizador-norte-reparos/.git/hooks/pre-commit' hook was ignored because it's not set as executable.
+hint: You can disable this warning with `git config set advice.ignoredHook false`.
+[lot/cnr-maillage-20261225 4304585cbc] maillage(CNR): ajouter blog, concelhos et pages racines au footer home
+ 10 files changed, 1077 insertions(+), 2 deletions(-)
+ create mode 100644 _audit/2026-12-25-cnr-maillage/GATES.md
+ create mode 100644 _audit/2026-12-25-cnr-maillage/PREUVES.md
+ create mode 100644 _audit/2026-12-25-cnr-maillage/build.log
+ create mode 100644 _audit/2026-12-25-cnr-maillage/check.log
+ create mode 100644 _audit/2026-12-25-cnr-maillage/graphe-baseline.log
+ create mode 100644 _audit/2026-12-25-cnr-maillage/graphe-local.py
+ create mode 100644 _audit/2026-12-25-cnr-maillage/prerender-socles.log
+ create mode 100644 data/maillage-home.json
+
+Preuve de correction : premier appel natif refusé uniquement pour /blog ; deuxième commit local a émis hook ignoré car non exécutable. chmod +x restauré ; commit local non publié refait via git commit --amend --no-edit pour exécuter le hook actif. Aucun --no-verify, aucun force-push.

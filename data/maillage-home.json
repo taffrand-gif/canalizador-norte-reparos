@@ -1,0 +1,63 @@
+{
+  "groups": [
+    {
+      "title": "Blog e dicas",
+      "links": [
+        { "href": "/blog", "text": "Todos os artigos" },
+        { "href": "/blog/agua-amarela-torneira-causa", "text": "Água amarela na torneira" },
+        { "href": "/blog/agua-calcario-solucoes", "text": "Água calcária: soluções" },
+        { "href": "/blog/canalizacao-piscina-guia", "text": "Canalização de piscina" },
+        { "href": "/blog/chuveiro-pressao-fraca-solucoes", "text": "Chuveiro com pressão fraca" },
+        { "href": "/blog/como-desentupir-banheira", "text": "Como desentupir a banheira" },
+        { "href": "/blog/como-detectar-fuga-contador", "text": "Como detetar uma fuga pelo contador" },
+        { "href": "/blog/como-fechar-agua-casa", "text": "Como fechar a água em casa" },
+        { "href": "/blog/como-instalar-aquecimento-central", "text": "Como instalar aquecimento central" },
+        { "href": "/blog/esgoto-entupido-sinais", "text": "Sinais de esgoto entupido" },
+        { "href": "/blog/infiltracao-parede-origem", "text": "Origem de infiltração na parede" }
+      ]
+    },
+    {
+      "title": "Concelhos",
+      "links": [
+        { "href": "/concelhos/alfandega-da-fe", "text": "Alfândega da Fé" },
+        { "href": "/concelhos/boticas", "text": "Boticas" },
+        { "href": "/concelhos/carrazeda-de-ansiaes", "text": "Carrazeda de Ansiães" },
+        { "href": "/concelhos/freixo-de-espada-a-cinta", "text": "Freixo de Espada à Cinta" },
+        { "href": "/concelhos/mesao-frio", "text": "Mesão Frio" },
+        { "href": "/concelhos/mondim-de-basto", "text": "Mondim de Basto" },
+        { "href": "/concelhos/murca", "text": "Murça" },
+        { "href": "/concelhos/ribeira-de-pena", "text": "Ribeira de Pena" },
+        { "href": "/concelhos/sabrosa", "text": "Sabrosa" },
+        { "href": "/concelhos/santa-marta-de-penaguiao", "text": "Santa Marta de Penaguião" }
+      ]
+    },
+    {
+      "title": "Guias e assistência",
+      "links": [
+        { "href": "/arranjo-fugas-agua", "text": "Arranjo de fugas de água" },
+        { "href": "/aumento-pressao-agua-casa", "text": "Aumentar a pressão da água em casa" },
+        { "href": "/autoclismo-perder-agua", "text": "Autoclismo a perder água" },
+        { "href": "/canalizador-barqueiros", "text": "Canalizador em Barqueiros" },
+        { "href": "/cano-rebentado-o-que-fazer", "text": "Cano rebentado: o que fazer" },
+        { "href": "/cheiro-mau-canalizacao", "text": "Cheiro mau na canalização" },
+        { "href": "/comparacao", "text": "Comparação de serviços" },
+        { "href": "/distritos/douro", "text": "Douro" },
+        { "href": "/distritos/vila-real", "text": "Vila Real" },
+        { "href": "/empresa-canalizacao", "text": "Empresa de canalização" },
+        { "href": "/equipamento-recomendado", "text": "Equipamento recomendado" },
+        { "href": "/esquentador-avariado", "text": "Esquentador avariado" },
+        { "href": "/faq", "text": "Perguntas frequentes" },
+        { "href": "/glossario-canalizacao", "text": "Glossário de canalização" },
+        { "href": "/guia-completo-canalizacao-tras-os-montes", "text": "Guia de canalização em Trás-os-Montes" },
+        { "href": "/tuto/como-desentupir-lava-loica", "text": "Como desentupir o lava-loiça" },
+        { "href": "/tuto/como-desentupir-ralo-duche", "text": "Como desentupir o ralo do duche" },
+        { "href": "/tuto/como-desentupir-sanita", "text": "Como desentupir a sanita" },
+        { "href": "/tuto/como-evitar-canos-congelados", "text": "Como evitar canos congelados" },
+        { "href": "/tuto/como-instalar-maquina-lavar", "text": "Como instalar a máquina de lavar" },
+        { "href": "/tuto/como-manter-esquentador", "text": "Como manter o esquentador" },
+        { "href": "/tuto/como-purgar-radiadores", "text": "Como purgar os radiadores" },
+        { "href": "/assistencia-redes", "text": "Assistência técnica a redes" }
+      ]
+    }
+  ]
+}
