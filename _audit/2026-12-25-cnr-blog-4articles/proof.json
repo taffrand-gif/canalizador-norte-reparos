@@ -1,0 +1,86 @@
+{
+  "base": "308c1dd8e3",
+  "source_head": "a803357ff8",
+  "population": 5148,
+  "files": [
+    "_audit/2026-12-25-cnr-blog-4articles/GATES.md",
+    "_audit/2026-12-25-cnr-blog-4articles/build_articles.py",
+    "_audit/2026-12-25-cnr-blog-4articles/check_articles.py",
+    "_audit/2026-12-25-cnr-blog-4articles/http_check.py",
+    "client/public/blog/desentupir-cano-casa.html",
+    "client/public/blog/deteccao-fugas-sinais-metodos.html",
+    "client/public/blog/index.html",
+    "client/public/blog/pressao-agua-baixa-casa-solucoes.html",
+    "client/public/blog/sanita-entupida-causas-ajuda.html",
+    "public/sitemap.xml",
+    "scripts/sitemap-core-urls.txt"
+  ],
+  "files_sha256": "a5956d51aafd516306453047145b339fda2886c6da4e039d20d6f2f88f2275c5",
+  "articles": [
+    {
+      "file": "client/public/blog/desentupir-cano-casa.html",
+      "title": "Desentupir cano: o que fazer antes de chamar | Norte Reparos",
+      "title_length": 60,
+      "description_length": 135,
+      "jsonld_loaded": 3,
+      "types": [
+        "Article",
+        "FAQPage",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "file": "client/public/blog/sanita-entupida-causas-ajuda.html",
+      "title": "Sanita entupida: causas e quando pedir apoio | Norte Reparos",
+      "title_length": 60,
+      "description_length": 148,
+      "jsonld_loaded": 3,
+      "types": [
+        "Article",
+        "FAQPage",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "file": "client/public/blog/deteccao-fugas-sinais-metodos.html",
+      "title": "Deteção de fugas de água: sinais e métodos | Norte Reparos",
+      "title_length": 58,
+      "description_length": 149,
+      "jsonld_loaded": 3,
+      "types": [
+        "Article",
+        "FAQPage",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "file": "client/public/blog/pressao-agua-baixa-casa-solucoes.html",
+      "title": "Pressão de água baixa em casa: causas | Norte Reparos",
+      "title_length": 53,
+      "description_length": 151,
+      "jsonld_loaded": 3,
+      "types": [
+        "Article",
+        "FAQPage",
+        "BreadcrumbList"
+      ]
+    }
+  ],
+  "build": {
+    "command": "npx vite build",
+    "exit": 0,
+    "built_seconds": 4.35,
+    "static_dist": true
+  },
+  "http": {
+    "command": "python3 _audit/2026-12-25-cnr-blog-4articles/http_check.py --repo .",
+    "status": "BLOCKED",
+    "reason": "PermissionError: [Errno 1] Operation not permitted, bind 127.0.0.1:0",
+    "fallback": "check_articles internal source paths exist, exit 0"
+  },
+  "tsc": {
+    "command": "npm run check",
+    "exit": 2,
+    "status": "NON VÉRIFIÉ, erreurs existantes hors contenu statique"
+  }
+}

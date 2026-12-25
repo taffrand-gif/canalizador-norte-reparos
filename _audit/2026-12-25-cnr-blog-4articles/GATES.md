@@ -1,9 +1,9 @@
 # GATES — CNR, quatre articles blog, 2026-12-25
 
 BASE: 308c1dd8e3
-HEAD: pending
-FILES_SHA256: pending
-POPULATION: 7 (4 articles, index blog, sitemap source, sitemap client)
+HEAD: a803357ff8
+FILES_SHA256: a5956d51aafd516306453047145b339fda2886c6da4e039d20d6f2f88f2275c5
+POPULATION: 5148 HTML de base ; 11 fichiers versionnés modifiés avant EVIDENCE (4 articles, index, sitemap source, curation, GATES, 3 scripts d'audit). Copie client/sitemap.xml ignorée, générée par script.
 BRANCH: lot/cnr-blog-4articles-20261225
 
 ## Objectif mesurable
@@ -35,8 +35,8 @@ Chemins vérifiés dans le worktree AVANT rédaction ; cible `.html` et slash te
 2. `python3 _audit/2026-12-25-cnr-blog-4articles/check_articles.py --repo . --base 308c1dd8e3 --residual` : exit 0 ; aucun défaut du périmètre, 4 entrées blog + 4 entrées sitemap, page de base intacte, autres HTML inchangés, sitemap client = source.
 3. Titles ≤ 60 caractères ET suffixe exact ` | Norte Reparos` ; descriptions 80–155 caractères ; une seule canonical self URL par page. Attendu : 4/4 verts, témoin de mesure des longueurs imprimé.
 4. JSON-LD : `json.loads` natif Python sur chaque script ; types obligatoires présents ; aucune Review/AggregateRating ni prix. FAQ visible et structurée concordante ; aucune promesse de délai, réparation sans travaux, détection systématique ou équipement non autorisé.
-5. Liens internes : test HTTP local sur serveur statique dédié résolvant les routes existantes `.html` sans slash, plus vérification du chemin source. Attendu : tous 200 ; aucun 404. Pas de domaine de production modifié.
-6. `git diff --check` : exit 0. `node --check scripts/check-blog-seo.cjs` et `node --check scripts/sync-client-sitemap.mjs` : exit 0. `npm run check` : exit 0 ou limitation TypeScript documentée sans impact sur contenu statique.
+5. Liens internes : tentative HTTP locale bloquée par `PermissionError: Operation not permitted` sur bind 127.0.0.1. Fallback autorisé : vérification du chemin source de tous les liens, exit 0 ; aucun 404 de source. Pas de domaine de production modifié.
+6. `git diff --check` : exit 0. `node --check scripts/sync-client-sitemap.mjs` et `node --check scripts/curate-core-sitemap.mjs` : exit 0. Syntaxe Python vérifiée par `compile`. `npm run check` : exit 2 sur fichiers préexistants ; intersection des fichiers en erreur et du diff du lot = ensemble vide. TypeScript global NON VÉRIFIÉ, sans impact nouveau sur les articles statiques.
 7. `npx vite build` : exit 0, quatre articles et sitemap présents dans `dist/public`. Aucun script prebuild massif n'est rejoué. Build et HTTP local seulement ; Preview, DOM et Production NON VÉRIFIÉ.
 8. 4 commits de contenu distincts, un par article ; intégration index/sitemap/source de curation et outil de contrôle commitée après le prototype, sans modification hors périmètre. `git diff --name-only 308c1dd8e3..HEAD` permet le manifeste FILES_SHA256. `git diff --quiet 308c1dd8e3 -- client/public/blog/wc-entupido-o-que-fazer.html` : exit 0, témoin négatif.
 9. PR `gh pr create --draft --base main` ; aucun merge, aucun Ready, aucun déploiement ni changement main.
