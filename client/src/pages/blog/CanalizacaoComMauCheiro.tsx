@@ -929,7 +929,7 @@ const CanalizacaoComMauCheiro: React.FC = () => {
  <span className="text-2xl">✅</span>
  <div>
  <p className="font-bold">Intervenção Rápida</p>
- <p className="text-sm text-white/80">Disponível 24h/7 dias</p>
+ <p className="text-sm text-white/80">Disponível 24h/24, 7 dias por semana</p>
  </div>
  </div>
  <div className="flex items-start gap-3">

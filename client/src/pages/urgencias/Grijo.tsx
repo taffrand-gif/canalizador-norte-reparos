@@ -22,7 +22,7 @@ export default function Grijo() {
       metaDescription.setAttribute('name', 'description');
       document.head.appendChild(metaDescription);
     }
-    metaDescription.setAttribute('content', "Canalizador urgente em Grijó (Bragança). Atendimento 24h/7d, orçamento sem compromisso. Ligue: 928 484 451");
+    metaDescription.setAttribute('content', "Canalizador urgente em Grijó (Bragança). Atendimento 24h/24, orçamento por escrito. Ligue: 928 484 451");
 
     let canonical = document.querySelector('link[rel="canonical"]');
     if (!canonical) {
@@ -50,7 +50,7 @@ export default function Grijo() {
     return () => { document.head.removeChild(schema); };
   }, []);
   const faqs = [
-    { question: 'Qual o prazo de chegada em Grijo?', answer: 'Atendimento 24h/7d em Grijo e arredores. Ligue 928 484 451.' },
+    { question: 'Qual o prazo de chegada em Grijo?', answer: 'Atendimento 24h/24 em Grijo e arredores. Ligue 928 484 451.' },
     { question: 'Quanto custa uma urgência em Grijo?', answer: 'O preço é combinado antes da intervenção. Sem surpresas. Fatura com NIF incluída.' },
     { question: 'Trabalham aos fins de semana em Grijo?', answer: 'Sim, atendimento 24 horas, 7 dias por semana, incluindo feriados.' },
     { question: 'Têm equipamento profissional?', answer: 'Sim, câmara termográfica FLIR, máquina de desentupimento Ridgid K9-102.' },
@@ -72,7 +72,7 @@ export default function Grijo() {
     ]} />
               <h1 className="text-4xl md:text-5xl font-bold mb-6">Canalizador Urgente em Grijó</h1>
               <p className="text-xl mb-8">
-                Atendimento 24h/7d em Grijo (Bragança). Orçamento sem compromisso.
+                Atendimento 24h/24 em Grijo (Bragança). Orçamento por escrito.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <a href={`tel:+351${config.phone.replace(/\s/g, "")}`}
@@ -102,7 +102,7 @@ export default function Grijo() {
 
         <section className="py-16 bg-gradient-to-r from-red-600 to-orange-700 text-white text-center">
           <h2 className="text-3xl font-bold mb-6">Urgência em Grijo?</h2>
-          <p className="text-xl mb-8">Ligue agora — atendimento imediato 24h/7d.</p>
+          <p className="text-xl mb-8">Ligue agora — atendimento imediato 24h/24.</p>
           <a href={`tel:+351${config.phone.replace(/\s/g, "")}`} className="bg-white text-red-700 font-bold px-8 py-4 rounded-lg text-lg">📞 {config.phone}</a>
         </section>
 

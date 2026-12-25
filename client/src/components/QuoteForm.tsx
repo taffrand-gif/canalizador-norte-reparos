@@ -68,7 +68,7 @@ function QuoteForm() {
  <CardHeader>
  <CardTitle className="text-2xl " style={{color: gradient.from}}>Pedir estimativa indicativa</CardTitle>
  <CardDescription>
- Preencha o formulário abaixo e receberá um orçamento personalizado sem compromisso.
+ Preencha o formulário abaixo e receberá um orçamento personalizado por escrito.
  </CardDescription>
  </CardHeader>
  <CardContent>

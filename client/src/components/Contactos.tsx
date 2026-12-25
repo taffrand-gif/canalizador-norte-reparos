@@ -165,7 +165,7 @@ export default function Contactos() {
  {config.phone}
  </a>
  <p className="text-sm text-gray-600 mt-1">
- Disponível Atendimento 24h/7d
+ Atendimento 24h/24
  </p>
  </div>
  </div>
@@ -229,7 +229,7 @@ export default function Contactos() {
  <div>
  <h4 className="font-black text-lg mb-2">Horário</h4>
  <p className="text-lg font-bold">
- Atendimento 24h/7d
+ Atendimento 24h/24
  </p>
  <p className="text-sm text-gray-600 mt-1">
  7 dias por semana, incluindo feriados

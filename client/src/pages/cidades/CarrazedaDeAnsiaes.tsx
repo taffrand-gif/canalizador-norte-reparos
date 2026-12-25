@@ -24,7 +24,7 @@ export default function CarrazedaDeAnsiaes() {
  metaDescription.setAttribute('name', 'description');
  document.head.appendChild(metaDescription);
  }
- metaDescription.setAttribute('content', 'Canalizador urgente em Carrazeda de Ansiães. Desentupimentos e arranjos, orçamento sem compromisso. Ligue: 928 484 451');
+ metaDescription.setAttribute('content', 'Canalizador urgente em Carrazeda de Ansiães. Desentupimentos e arranjos, orçamento por escrito. Ligue: 928 484 451');
 
  let canonical = document.querySelector('link[rel="canonical"]');
  if (!canonical) {
@@ -78,7 +78,7 @@ export default function CarrazedaDeAnsiaes() {
  const cidadesProximas = getCidadesProximas('carrazeda-de-ansiaes');
 
  const faqs = [
- { question: "Qual o preço de canalizador em Carrazeda de Ansiães?", answer: "70 €/h + 30 € de deslocação (dias úteis, 09h–18h) e 100 €/h + 50 € de deslocação (noite, fins de semana e feriados), IVA incluído, em Carrazeda de Ansiães. Desentupimentos, arranjo de fugas, instalação sanitários. Orçamento sem compromisso." },
+ { question: "Qual o preço de canalizador em Carrazeda de Ansiães?", answer: "70 €/h + 30 € de deslocação (dias úteis, 09h–18h) e 100 €/h + 50 € de deslocação (noite, fins de semana e feriados), IVA incluído, em Carrazeda de Ansiães. Desentupimentos, arranjo de fugas, instalação sanitários. Orçamento por escrito." },
  { question: "Fazem urgências em Carrazeda de Ansiães?", answer: "Sim, atendimento 24h, 7 dias por semana, em Carrazeda de Ansiães. Ligue +351 928 484 451." },
  { question: "Atendem propriedades rurais?", answer: "Sim, servimos todo o conselho incluindo propriedades rurais e aldeias isoladas." },
  { question: "Têm câmara termográfica para deteção de fugas?", answer: "Sim, utilizamos câmara termográfica FLIR para localização precisa de fugas sem demolição." },
@@ -179,7 +179,7 @@ export default function CarrazedaDeAnsiaes() {
  </div>
  <div className="bg-white p-6 rounded-xl shadow-lg">
  <h3 className="text-xl font-bold text-gray-900 mb-3 flex items-center gap-3">⚡ Rápido e Eficiente</h3>
- <p className="text-gray-600">Disponível 24h/7 dias em Carrazeda de Ansiães. Atendimento 24h para urgências.</p>
+ <p className="text-gray-600">Disponível 24h/24, 7 dias por semana em Carrazeda de Ansiães. Atendimento 24h para urgências.</p>
  </div>
  <div className="bg-white p-6 rounded-xl shadow-lg">
  <h3 className="text-xl font-bold text-gray-900 mb-3 flex items-center gap-3">🔍 Equipamento Profissional</h3>

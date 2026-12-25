@@ -319,8 +319,8 @@ const ComoDesentupirCanalizacaoSozinho: React.FC = () => {
  <p className="font-bold text-cyan-900 mb-2">⚡ Rapidez</p>
  <ul className="text-cyan-800 space-y-1 text-sm">
  <li>• Resolve A confirmar</li>
- <li>• Atendimento 24h/7d/7 dias</li>
- <li>• Chegada Disponível 24h/7 dias</li>
+ <li>• Atendimento 24h/24/7 dias</li>
+ <li>• Chegada Disponível 24h/24, 7 dias por semana</li>
  </ul>
  </div>
  <div>
@@ -370,7 +370,7 @@ const ComoDesentupirCanalizacaoSozinho: React.FC = () => {
  </tbody>
  </table>
  <p className="text-sm text-gray-600 mt-4">
- 💡 <strong>Dica:</strong> Peça sempre sem compromisso antes de autorizar o serviço.
+ 💡 <strong>Dica:</strong> Peça sempre orçamento por escrito antes de autorizar o serviço.
  </p>
  </div>
  </section>
@@ -541,14 +541,14 @@ const ComoDesentupirCanalizacaoSozinho: React.FC = () => {
  <div className="flex items-start gap-3">
  <span className="text-2xl">✅</span>
  <div>
- <p className="font-bold">Chegamos Disponível 24h/7 dias</p>
+ <p className="font-bold">Chegamos ao local. Atendimento 24h/24, 7 dias por semana</p>
  <p className="text-sm text-white/80">Cobertura em Trás-os-Montes</p>
  </div>
  </div>
  <div className="flex items-start gap-3">
  <span className="text-2xl">✅</span>
  <div>
- <p className="font-bold">Atendimento 24h/7d/7 dias</p>
+ <p className="font-bold">Atendimento 24h/24/7 dias</p>
  <p className="text-sm text-white/80">Incluindo feriados</p>
  </div>
  </div>

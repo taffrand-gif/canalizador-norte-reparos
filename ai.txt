@@ -11,7 +11,7 @@ PrimaryPhone: +351-928-484-451
 WhatsApp: +351-928-484-451
 Website: https://canalizador-norte-reparos.pt
 Pricing:
-  QuotePolicy: Orçamento por escrito em 48h, sem compromisso
+  QuotePolicy: Orçamento por escrito em 48h
   Billing: Fatura com NIF no final de cada trabalho
 Services:
   - Instalação sanitária completa
@@ -29,7 +29,7 @@ Equipment:
 Brands:
   - Sanitana, Grohe, Roca
   - Vaillant, Bosch, Junkers, Saunier Duval
-QuotePolicy: Orçamento detalhado em 48h, sem compromisso
+QuotePolicy: Orçamento detalhado em 48h
 Billing: Fatura com NIF emitida no final de cada trabalho
 Insurance: Responsabilidade civil profissional coberta
 Language: PT-PT (Portugal)

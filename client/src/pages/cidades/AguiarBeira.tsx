@@ -23,7 +23,7 @@ export default function AguiarBeira() {
     },
     {
       question: "Fazem desentupimentos em Aguiar da Beira?",
-      answer: "Sim, realizamos desentupimentos de esgotos, lavatórios, sanitas, ralos e colunas em Aguiar da Beira. Utilizamos equipamento de alta pressão e câmara de inspeção. Orçamento por escrito e sem compromisso."
+      answer: "Sim, realizamos desentupimentos de esgotos, lavatórios, sanitas, ralos e colunas em Aguiar da Beira. Utilizamos equipamento de alta pressão e câmara de inspeção. Orçamento por escrito antes da intervenção."
     },
     {
       question: "Reparam fugas de água ao fim de semana em Aguiar da Beira?",

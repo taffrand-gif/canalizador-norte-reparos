@@ -21,7 +21,7 @@
 | | canalizador-norte-reparos.pt | canalizador-urgente.pt |
 |---|---|---|
 | Intent | Installation / remodelação / certificação | Urgence 24h |
-| Disponibilité | Horaire ouvré | 24h/7d |
+| Disponibilité | Horaire ouvré | 24h/24 |
 | Délai | Devis 48h | Intervention immédiate |
 | Garantie | Par écrit | Par écrit |
 

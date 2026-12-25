@@ -15,7 +15,7 @@ export default function CanoRebentado() {
  meta.setAttribute('name', 'description');
  document.head.appendChild(meta);
  }
- meta.setAttribute('content', 'Cano rebentado? Inundação em casa? Paramos a água Atendimento. Atendimento 24h/7d. Arranjo urgente. Ligue +351 928 484 451.');
+ meta.setAttribute('content', 'Cano rebentado? Inundação em casa? Paramos a água Atendimento 24h/24. Arranjo urgente. Ligue +351 928 484 451.');
  }, []);
  const faqSchema = {
  "@context": "https://schema.org",
@@ -47,7 +47,7 @@ export default function CanoRebentado() {
  painPoint="CANO REBENTADO URGENTE"
  headline="Cano Rebentado? Paramos a Inundação AGORA"
  subheadline="Sabemos o desespero que sente. Água a jorrar, casa a inundar, móveis em risco. Não entre em pânico. Estamos a caminho."
- urgencyText="Técnico Atendimento 24h • Paramos a água Disponível 24h/7 dias"
+ urgencyText="Técnico 24h/24 • Paramos a água Disponível 24h/24, 7 dias por semana"
  phone={ACTIVE_CONFIG.phone}
  whatsapp={ACTIVE_CONFIG.whatsappNumber}
  whatsappMessage="Olá! Tenho um cano rebentado! Casa a inundar! Urgente!"
@@ -87,7 +87,7 @@ export default function CanoRebentado() {
  ]}
  />
  <SolutionTimeline
- title="Como Paramos a Inundação Disponível 24h/7 dias"
+ title="Como Paramos a Inundação: 24h/24, 7 dias por semana"
  subtitle="Resposta de emergência. Rápida, eficaz, profissional."
  totalTime="20-alguns minutos"
  steps={[
@@ -125,7 +125,7 @@ export default function CanoRebentado() {
  {
  icon: 'clock',
  title: 'Confirmação por telefone',
- description: 'Em emergências, garantimos Disponível 24h/7 dias. Técnico sai mediante confirmação.'
+ description: 'Em emergências, garantimos atendimento 24h/24, 7 dias por semana. Técnico sai mediante confirmação.'
  },
  {
  icon: 'shield',
@@ -134,8 +134,8 @@ export default function CanoRebentado() {
  },
  {
  icon: 'check',
- title: 'Disponível Atendimento 24h/7d',
- description: 'Atendemos 24h/7d incluindo madrugadas, fins de semana e feriados. Sempre disponíveis.'
+ title: 'Atendimento 24h/24',
+ description: 'Atendemos 24h/24 incluindo madrugadas, fins de semana e feriados. Sempre disponíveis.'
  },
  {
  icon: 'award',
@@ -170,7 +170,7 @@ export default function CanoRebentado() {
  },
  {
  q: 'Atendem mesmo emergências de madrugada?',
- a: 'SIM! Canos rebentados são emergências reais. Atendemos 24h/7d incluindo madrugadas (2h, 3h, 4h...), fins de semana e feriados. Técnico de emergência está sempre de prevenção. Ligue a qualquer hora.'
+ a: 'SIM! Canos rebentados são emergências reais. Atendemos 24h/24 incluindo madrugadas (2h, 3h, 4h...), fins de semana e feriados. Técnico de emergência está sempre de prevenção. Ligue a qualquer hora.'
  },
  {
  q: 'Dão garantia em arranjos de emergência?',

@@ -31,7 +31,7 @@ document.title = "💧 Canalizador Bragança — estimativa indicativa | Orçame
  metaKeywords.setAttribute('name', 'keywords');
  document.head.appendChild(metaKeywords);
  }
- metaKeywords.setAttribute('content', 'canalizador 24h bragança, canalizador Atendimento 24h/7d bragança, canalizador bragança, canalizador profissional bragança, desentupimento bragança, fuga água bragança, arranjo canalização bragança, instalação sanitários bragança, canalizador trás-os-montes');
+ metaKeywords.setAttribute('content', 'canalizador 24h bragança, canalizador 24h/24 bragança, canalizador bragança, canalizador profissional bragança, desentupimento bragança, fuga água bragança, arranjo canalização bragança, instalação sanitários bragança, canalizador trás-os-montes');
 
 
  // Canonical URL
@@ -97,8 +97,8 @@ document.title = "💧 Canalizador Bragança — estimativa indicativa | Orçame
  answer: "A deslocação a Bragança é de 30€. Chegamos em aproximadamente A confirmar. Inclui todo o concelho."
  },
  {
- question: "Fazem urgências Atendimento 24h/7d em Bragança?",
- answer: "Sim, atendemos urgências de canalização Atendimento 24h/7d, 7 dias por semana em Bragança. Ligue +351 928 484 451 para assistência."
+ question: "Fazem urgências 24h/24 em Bragança?",
+ answer: "Sim, atendemos urgências de canalização Atendimento 24h/24, 7 dias por semana em Bragança. Ligue +351 928 484 451 para assistência."
  },
  {
  question: "Fornecem serviço de canalização em Bragança?",

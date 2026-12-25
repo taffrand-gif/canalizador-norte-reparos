@@ -834,7 +834,7 @@ const ComoPrevenirCanosRebentadosInverno: React.FC = () => {
  <li>• <strong>Secador de cabelo:</strong> Variável</li>
  <li>• <strong>Toalhas quentes:</strong> 1-2 horas</li>
  <li>• <strong>Aquecimento ambiente:</strong> 3-6 horas</li>
- <li>• <strong>Temperatura natural:</strong> 6-Atendimento 24h/7d</li>
+ <li>• <strong>Temperatura natural:</strong> 6-Atendimento 24h/24</li>
  </ul>
  <p className="text-yellow-700 font-semibold mt-3">
  ⚠️ Não apresse processo. Descongelamento gradual é mais seguro.
@@ -880,10 +880,10 @@ const ComoPrevenirCanosRebentadosInverno: React.FC = () => {
  <div className="bg-gradient-to-r from-cyan-500 to-cyan-600 text-white p-8 rounded-2xl mb-12">
  <h2 className="text-3xl font-bold mb-4">📞 Canos Rebentados? Ajuda Urgente 24h</h2>
  <p className="text-xl mb-6">
- Emergência de canalização? Disponível 24h/7 dias.
+ Emergência de canalização? Disponível 24h/24, 7 dias por semana.
  </p>
  <div className="bg-white/10 backdrop-blur-sm rounded-xl p-6 mb-6">
- <h3 className="text-2xl font-bold mb-4">Norte Reparos - Emergências 24h/7 dias</h3>
+ <h3 className="text-2xl font-bold mb-4">Norte Reparos - Emergências 24h/24, 7 dias por semana</h3>
  <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
  <div className="flex items-start gap-3">
  <span className="text-2xl">✅</span>

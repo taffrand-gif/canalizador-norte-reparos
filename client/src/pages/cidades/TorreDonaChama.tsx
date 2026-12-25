@@ -187,7 +187,7 @@ export default function TorreDonaChama() {
                   <li>✓ Fugas em paredes e pavimentos</li>
                   <li>✓ Deteção sem destruição</li>
                   <li>✓ Tubagens PEX e PVC</li>
-                  <li>✓ Urgências 24h/7 dias</li>
+                  <li>✓ Urgências 24h/24, 7 dias por semana</li>
                 </ul>
               </div>
               <div className="bg-blue-50 rounded-xl p-6 border border-blue-100">
@@ -256,7 +256,7 @@ export default function TorreDonaChama() {
                   </div>
                   <div className="flex items-center justify-between text-sm">
                     <span className="text-gray-600">Disponibilidade</span>
-                    <span className="font-bold text-blue-700">24h / 7 dias</span>
+                    <span className="font-bold text-blue-700">24h/24, 7 dias por semana</span>
                   </div>
                 </div>
               </div>

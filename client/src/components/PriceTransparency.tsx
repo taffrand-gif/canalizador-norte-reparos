@@ -74,7 +74,7 @@ function PriceTransparency() {
  </h2>
  <p className="text-xl text-gray-600 max-w-3xl mx-auto">
  Saiba exatamente quanto vai pagar ANTES de começarmos.
- Sem compromisso Atendimento por telefone.
+ Orçamento por escrito. Atendimento por telefone.
  </p>
  </div>
  {/* Comparison Grid */}
@@ -129,7 +129,7 @@ function PriceTransparency() {
  Ligue Agora — Saiba o Preço Atendimento
  </h3>
  <p className="text-lg text-gray-600 mb-6 max-w-2xl mx-auto">
- Sem compromisso e sem compromisso. Orçamento por escrito antes de qualquer intervenção antes de começarmos.
+ Orçamento por escrito antes de qualquer intervenção.
  </p>
  <div className="flex flex-col sm:flex-row gap-4 justify-center">
  <a
@@ -143,7 +143,7 @@ function PriceTransparency() {
  Ligar: {config.phone}
  </a>
  <a
- href={`https://wa.me/${config.whatsapp}?text=${encodeURIComponent('Olá! Gostaria de um sem compromisso.')}`}
+ href={`https://wa.me/${config.whatsapp}?text=${encodeURIComponent('Olá! Gostaria de pedir um orçamento.')}`}
  onClick={handleWhatsAppClick}
  target="_blank"
  rel="noopener noreferrer"
@@ -155,7 +155,7 @@ function PriceTransparency() {
  </a>
  </div>
  <p className="text-sm text-gray-500 mt-4">
- ✅ Sem compromisso • ✅ Sem compromisso • ✅ Orçamento por escrito antes de qualquer intervenção
+ ✅ Orçamento por escrito antes de qualquer intervenção
  </p>
  </div>
  {/* Social Proof */}

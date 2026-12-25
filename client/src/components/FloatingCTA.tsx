@@ -95,7 +95,7 @@ export default function FloatingCTA() {
  <CalendlyCTA className="w-full" />
  {/* Pequeno texto com prova social */}
  <p className="text-xs text-gray-600 text-center mt-2 font-semibold">
- ✓ Orçamento por escrito • ✓ Sem compromisso
+ ✓ Orçamento por escrito • ✓ Orçamento por escrito
  </p>
  </div>
  </div>

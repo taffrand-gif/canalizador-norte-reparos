@@ -64,7 +64,7 @@ export default function TransparencePrix() {
  includes: [
  "Chegada A confirmar",
  "Equipamento profissional",
- "Disponível Atendimento 24h/7d",
+ "Atendimento 24h/24",
  "Resolução garantida"
  ]
  },

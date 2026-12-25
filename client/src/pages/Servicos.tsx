@@ -20,7 +20,7 @@ export default function Servicos() {
  metaDescription.setAttribute('name', 'description');
  document.head.appendChild(metaDescription);
  }
- metaDescription.setAttribute('content', 'Serviços completos de canalizador em Trás-os-Montes: desentupimentos, arranjo de fugas, instalação sanitários, aquecimento central. profissionais qualificados, sem compromisso, urgências 24h.');
+ metaDescription.setAttribute('content', 'Serviços completos de canalizador em Trás-os-Montes: desentupimentos, arranjo de fugas, instalação sanitários, aquecimento central. profissionais qualificados, urgências 24h.');
  }, [config]);
  const servicesDetails = [
  {
@@ -198,8 +198,8 @@ export default function Servicos() {
  answer: "Sim: não deite gordura no lava-loiça, use filtros nos ralos, faça limpeza mensal com água quente e bicarbonato, e evite deitar objetos sólidos na sanita."
  },
  {
- question: "O orçamento por escrito antes da intervençãoo e sem compromisso?",
- answer: "Sim, todos os nossos orçamentos por escrito antes da intervençãoos e sem compromisso. Incluem diagnóstico inicial e proposta detalhada por escrito com preços transparentes."
+ question: "O orçamento por escrito antes da intervenção?",
+ answer: "Sim, todos os nossos orçamentos por escrito antes da intervenção. Incluem diagnóstico inicial e proposta detalhada por escrito com preços transparentes."
  }
  ]}
  />
@@ -211,8 +211,8 @@ export default function Servicos() {
  Precisa de um Canalizador em Trás-os-Montes?
  </h2>
  <p className="text-xl mb-8 max-w-2xl mx-auto">
- Contacte-nos agora para um sem compromisso e sem compromisso. 
- Atendemos urgências Atendimento 24h/7d, incluindo fins de semana e feriados.
+ Contacte-nos agora para pedir o seu orçamento por escrito. 
+ Atendemos urgências 24h/24, incluindo fins de semana e feriados.
  </p>
  <div className="flex flex-col sm:flex-row gap-6 justify-center">
  <a

@@ -4,7 +4,7 @@
 // Strategia: criar página dedicada /canalizador-24-horas no motor SPA pilier
 // (mesmo padrão FugaAguaUrgente.tsx / DesentupirSanitaUrgente.tsx), com FAQPage
 // purge 03/08), copy R12 'mediante confirmação por telefone' (sem slogans
-// '24h/7d' garantimos).
+// '24h/24' garantimos).
 import { useEffect } from 'react';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -401,7 +401,7 @@ export default function Canalizador24Horas() {
             </a>
           </div>
           <p className="text-lg opacity-90">
-            ✓ Disponível 24h/7d &nbsp; ✓ Resposta mediante confirmação por
+            ✓ Disponível 24h/24 &nbsp; ✓ Resposta mediante confirmação por
             telefone &nbsp; ✓ Orçamento por escrito
           </p>
         </div>

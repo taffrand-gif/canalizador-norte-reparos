@@ -206,7 +206,7 @@ export default function SinaisFugasAgua() {
  </h2>
  <p className="text-xl mb-8 opacity-90 max-w-2xl mx-auto">
  Temos equipamento de deteção térmica para encontrar fugas sem partir paredes.
- Sem compromisso.
+ Orçamento por escrito.
  </p>
  <div className="flex flex-col sm:flex-row gap-4 justify-center">
  <a href="tel:+351928484451" className="inline-flex items-center justify-center gap-2 bg-white text-blue-600 px-8 py-4 rounded-lg text-xl font-bold hover:bg-gray-100 transition-all shadow-lg">

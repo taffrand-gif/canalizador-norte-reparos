@@ -47,7 +47,7 @@ const serviceFeatures = {
  'Urgências 24h': [
  'Orçamento por escrito em 48h',
  'A nossa equipa com equipamento profissional de diagnóstico',
- 'Sem compromisso no local'
+ 'Orçamento por escrito'
  ]
 };
 const OptimizedServices: React.FC = () => {

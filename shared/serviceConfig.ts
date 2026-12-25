@@ -85,7 +85,7 @@ export const plumberieConfig: ServiceConfig = {
  'fuga tubagem',
  // Termes de recherche plomberie supplémentaires
  'desentupimento urgente',
- 'canalizador Atendimento 24h/7d',
+ 'canalizador 24h/24',
  'fuga água parede',
  'cano entupido',
  'arranjo caldeira',

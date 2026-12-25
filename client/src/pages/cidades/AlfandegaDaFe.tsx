@@ -24,7 +24,7 @@ export default function AlfândegaFé() {
  metaDescription.setAttribute('name', 'description');
  document.head.appendChild(metaDescription);
  }
- metaDescription.setAttribute('content', 'Canalizador urgente em Alfândega da Fé. Desentupimentos e arranjos, orçamento sem compromisso. Ligue: 928 484 451');
+ metaDescription.setAttribute('content', 'Canalizador urgente em Alfândega da Fé. Desentupimentos e arranjos, orçamento por escrito. Ligue: 928 484 451');
 
  let canonical = document.querySelector('link[rel="canonical"]');
  if (!canonical) {
@@ -77,7 +77,7 @@ export default function AlfândegaFé() {
 
  const cidadesProximas = getCidadesProximas('alfandega-da-fe');
 
- const faqs = [{'question': 'Qual o preço de canalizador em Alfândega da Fé?', 'answer': '70 €/h + 30 € de deslocação (dias úteis, 09h–18h) e 100 €/h + 50 € de deslocação (noite, fins de semana e feriados), IVA incluído, em Alfândega da Fé. Desentupimentos, arranjo de fugas, instalação sanitários. Orçamento sem compromisso.'}, {'question': 'Fazem urgências em Alfândega da Fé?', 'answer': 'Sim, atendimento 24h, 7 dias por semana, em Alfândega da Fé. Ligue +351 928 484 451.'}, {'question': 'Quanto tempo demoram a chegar a Alfândega da Fé?', 'answer': 'Tempo de chegada depends da localização exacta. A confirmar para urgências.'}, {'question': 'Que serviços fazem em Alfândega da Fé?', 'answer': 'Desentupimentos, arranjo de fugas, esqquentadores, canalização nova. Serviço completo.'}, {'question': 'Têm garantia?', 'answer': 'Sim, todas as intervenções têm garantia do fabricante nos equipamentos e peças.'}];
+ const faqs = [{'question': 'Qual o preço de canalizador em Alfândega da Fé?', 'answer': '70 €/h + 30 € de deslocação (dias úteis, 09h–18h) e 100 €/h + 50 € de deslocação (noite, fins de semana e feriados), IVA incluído, em Alfândega da Fé. Desentupimentos, arranjo de fugas, instalação sanitários. Orçamento por escrito.'}, {'question': 'Fazem urgências em Alfândega da Fé?', 'answer': 'Sim, atendimento 24h, 7 dias por semana, em Alfândega da Fé. Ligue +351 928 484 451.'}, {'question': 'Quanto tempo demoram a chegar a Alfândega da Fé?', 'answer': 'Tempo de chegada depends da localização exacta. A confirmar para urgências.'}, {'question': 'Que serviços fazem em Alfândega da Fé?', 'answer': 'Desentupimentos, arranjo de fugas, esqquentadores, canalização nova. Serviço completo.'}, {'question': 'Têm garantia?', 'answer': 'Sim, todas as intervenções têm garantia do fabricante nos equipamentos e peças.'}];
 
  return (
  <>
@@ -209,7 +209,7 @@ export default function AlfândegaFé() {
  ⚡ Rápido e Eficiente
  </h3>
  <p className="text-gray-600">
- Disponível 24h/7 dias em Alfândega da Fé. Atendimento 24h para urgências.
+ Disponível 24h/24, 7 dias por semana em Alfândega da Fé. Atendimento 24h para urgências.
  </p>
  </div>
  <div className="bg-white p-6 rounded-xl shadow-lg">
@@ -280,7 +280,7 @@ export default function AlfândegaFé() {
  </h2>
  <p className="text-xl mb-8 max-w-2xl mx-auto">
  Intervenção rápida, preço justo, garantia do fabricante nos equipamentos e peças.
- Ligue agora para um orçamento sem compromisso.
+ Ligue agora para um orçamento por escrito.
  </p>
  <div className="flex flex-col sm:flex-row gap-6 justify-center items-center mb-8">
  <a href={`tel:+351${config.phone.replace(/\s/g, "")}`}

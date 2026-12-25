@@ -50,7 +50,7 @@ export const FAQ_DATA: FAQItem[] = [
  {
  id: 7,
  question: "Esquentador a gás ou elétrico - qual escolher?",
- answer: "A escolha depende das suas necessidades e instalação existente. Esquentador a gás: mais económico no uso diário (60% menos custos energéticos), aquece água instantaneamente, ideal para famílias numerosas, requer ventilação adequada e manutenção anual obrigatória. Esquentador elétrico: instalação mais simples e barata, não requer ventilação especial, manutenção mínima, mas custos de eletricidade mais elevados (especialmente com tarifa simples). Para uma família de 4 pessoas em Bragança, o esquentador a gás amortiza o investimento inicial em 2-3 anos. Analisamos a sua situação específica e recomendamos a melhor opção sem compromisso.",
+ answer: "A escolha depende das suas necessidades e instalação existente. Esquentador a gás: mais económico no uso diário (60% menos custos energéticos), aquece água instantaneamente, ideal para famílias numerosas, requer ventilação adequada e manutenção anual obrigatória. Esquentador elétrico: instalação mais simples e barata, não requer ventilação especial, manutenção mínima, mas custos de eletricidade mais elevados (especialmente com tarifa simples). Para uma família de 4 pessoas em Bragança, o esquentador a gás amortiza o investimento inicial em 2-3 anos. Analisamos a sua situação específica e recomendamos a melhor opção, com orçamento por escrito.",
  category: "Equipamentos"
  },
  {
@@ -149,7 +149,7 @@ export const FAQ_DATA_EXTRA: FAQItem[] = [
  {
  id: 23,
  question: "O que causa entupimentos recorrentes?",
- answer: "Entupimentos recorrentes indicam problemas estruturais: canalizações com diâmetro insuficiente, inclinação inadequada, acumulação de gordura ou calcário, raízes de árvores no esgoto, ou tubos danificados. Soluções: inspeção com câmara para diagnóstico preciso, limpeza profissional com máquina de alta pressão, substituição de troços problemáticos, ou instalação de sistema anti-entupimentos. Em Bragança, muitas casas antigas têm canalizações de ferro com diâmetro reduzido - recomendamos substituição por PPR. Sem compromisso para diagnóstico completo.",
+ answer: "Entupimentos recorrentes indicam problemas estruturais: canalizações com diâmetro insuficiente, inclinação inadequada, acumulação de gordura ou calcário, raízes de árvores no esgoto, ou tubos danificados. Soluções: inspeção com câmara para diagnóstico preciso, limpeza profissional com máquina de alta pressão, substituição de troços problemáticos, ou instalação de sistema anti-entupimentos. Em Bragança, muitas casas antigas têm canalizações de ferro com diâmetro reduzido - recomendamos substituição por PPR. Diagnóstico completo, com orçamento por escrito.",
  category: "Problemas Comuns"
  },
  {
