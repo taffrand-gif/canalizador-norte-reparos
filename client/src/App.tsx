@@ -97,6 +97,8 @@ const PiscinaTanqueAgua = lazy(() => import("@/pages/blog/PiscinaTanqueAgua"));
 const PouparAguaCasa = lazy(() => import("@/pages/blog/PouparAguaCasa"));
 const ProblemasCanalizacaoInverno = lazy(() => import("@/pages/blog/ProblemasCanalizacaoInverno"));
 const SifaoEntupidoComoLimpar = lazy(() => import("@/pages/blog/SifaoEntupidoComoLimpar"));
+const EsgotoEntupidoSinais = lazy(() => import("@/pages/blog/EsgotoEntupidoSinais"));
+const InfiltracaoParedeOrigem = lazy(() => import("@/pages/blog/InfiltracaoParedeOrigem"));
 const TorneiraAPingarComoReparar = lazy(() => import("@/pages/blog/TorneiraAPingarComoReparar"));
 const CanalizacaoComMauCheiro = lazy(() => import("@/pages/blog/CanalizacaoComMauCheiro"));
 const QuantoCustaCanalizadorHoraPortugal = lazy(() => import("@/pages/blog/QuantoCustaCanalizadorHoraPortugal"));
@@ -218,6 +220,8 @@ function Router() {
  <Route path={"/blog/poupar-agua-casa-dicas-praticas"} component={PouparAguaCasa} />
  <Route path={"/blog/problemas-canalizacao-inverno-solucoes"} component={ProblemasCanalizacaoInverno} />
  <Route path={"/blog/sifao-entupido-como-limpar"} component={SifaoEntupidoComoLimpar} />
+<Route path={"/blog/esgoto-entupido-sinais"} component={EsgotoEntupidoSinais} />
+<Route path={"/blog/infiltracao-parede-origem"} component={InfiltracaoParedeOrigem} />
  <Route path={"/blog/torneira-a-pingar-como-reparar"} component={TorneiraAPingarComoReparar} />
  <Route path={"/blog/canalizacao-com-mau-cheiro"} component={CanalizacaoComMauCheiro} />
  <Route path={"/blog/quanto-custa-canalizador-hora-portugal"} component={QuantoCustaCanalizadorHoraPortugal} />

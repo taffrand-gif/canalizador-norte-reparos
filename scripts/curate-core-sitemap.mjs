@@ -63,6 +63,9 @@ for (const block of blocks) {
 const ensure = [
   [`${DOMAIN}/`, '1.0'],
   [`${DOMAIN}/blog/`, '0.8'],
+  // Lot P1 concurrents 2026-12-25 (GO Filipe) : articles blog sans page équivalente (anti-cannibalisation vérifiée).
+  [`${DOMAIN}/blog/infiltracao-parede-origem`, '0.6'],
+  [`${DOMAIN}/blog/esgoto-entupido-sinais`, '0.6'],
 ];
 for (const [url, priority] of ensure) {
   if (!seen.has(url)) {
