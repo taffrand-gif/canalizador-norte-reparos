@@ -1,6 +1,8 @@
 import React from 'react';
 import BlogLayout from '@/components/blog/BlogLayout';
 import { useSEO } from '@/hooks/useSEO';
+import FAQSection from '@/components/FAQSection';
+import faqCatalog from '../../../../data/cnr-faqpage-20261225.json';
 
 // Lot P1 concurrents (GO Filipe 2026-12-25) : blog CNR, requête « esgoto entupido ».
 // Angle distinct des pages existantes (guia-prevencao-esgotos = prévention, guia-desentupir-canos = geste).
@@ -31,11 +33,6 @@ const EsgotoEntupidoSinais: React.FC = () => {
         author: { '@type': 'Organization', name: 'Norte Reparos' },
         publisher: { '@type': 'Organization', name: 'Norte Reparos', logo: { '@type': 'ImageObject', url: 'https://canalizador-norte-reparos.pt/logo.png' } },
         mainEntityOfPage: URL_PAGE,
-      }) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        mainEntity: [{"@type": "Question", "name": "Como sei se o esgoto está entupido ou se é só um ralo?", "acceptedAnswer": {"@type": "Answer", "text": "Se for apenas um ralo, só esse ponto escoa mal. Se o esgoto estiver entupido, os sintomas aparecem em vários pontos: a água volta pelos ralos mais baixos, o autoclismo escoa devagar, os ralos borbulham quando a máquina de lavar despeja e o mau cheiro é geral."}}, {"@type": "Question", "name": "Os ralos borbulham quando a máquina de lavar despeja. É grave?", "acceptedAnswer": {"@type": "Answer", "text": "O borbulhar indica ar a passar por um entupimento parcial: a água tem dificuldade em seguir e empurra o ar pelos ralos. Ainda não é grave, mas tende a piorar. É o momento ideal para chamar um canalizador antes de haver água a voltar."}}, {"@type": "Question", "name": "Posso usar produtos químicos no esgoto?", "acceptedAnswer": {"@type": "Answer", "text": "Não recomendamos. Os produtos químicos não resolvem entupimentos sólidos, podem danificar as tubagens e a junta e complicam o trabalho de quem intervém a seguir. O método certo depende do diagnóstico."}}, {"@type": "Question", "name": "Quanto custa desentupir o esgoto?", "acceptedAnswer": {"@type": "Answer", "text": "A intervenção é cobrada à hora, com deslocação fixa: 70 €/hora + 30 € de deslocação em dias úteis (9h–18h); 100 €/hora + 50 € à noite, aos fins de semana e feriados (valores com IVA). Cada hora iniciada é devida. Recebe sempre orçamento por escrito antes de qualquer intervenção."}}, {"@type": "Question", "name": "Porque é que o esgoto entope sempre no mesmo sítio?", "acceptedAnswer": {"@type": "Answer", "text": "Quando o entupimento se repete, a causa é normalmente mais profunda: gordura acumulada num troço, tubagem com pouco declive, incrustações, raízes ou uma ligação antiga. Nesses casos faz sentido inspecionar a tubagem com câmara endoscópica antes de voltar a desentupir."}}],
       }) }} />
 
       <article className="max-w-4xl mx-auto">
@@ -91,27 +88,7 @@ const EsgotoEntupidoSinais: React.FC = () => {
             a tubagem com câmara endoscópica para perceber a causa e evitar que volte.
           </p>
 
-          <h2>Perguntas frequentes</h2>
-            <div className="mb-6">
-              <h3>Como sei se o esgoto está entupido ou se é só um ralo?</h3>
-              <p>Se for apenas um ralo, só esse ponto escoa mal. Se o esgoto estiver entupido, os sintomas aparecem em vários pontos: a água volta pelos ralos mais baixos, o autoclismo escoa devagar, os ralos borbulham quando a máquina de lavar despeja e o mau cheiro é geral.</p>
-            </div>
-            <div className="mb-6">
-              <h3>Os ralos borbulham quando a máquina de lavar despeja. É grave?</h3>
-              <p>O borbulhar indica ar a passar por um entupimento parcial: a água tem dificuldade em seguir e empurra o ar pelos ralos. Ainda não é grave, mas tende a piorar. É o momento ideal para chamar um canalizador antes de haver água a voltar.</p>
-            </div>
-            <div className="mb-6">
-              <h3>Posso usar produtos químicos no esgoto?</h3>
-              <p>Não recomendamos. Os produtos químicos não resolvem entupimentos sólidos, podem danificar as tubagens e a junta e complicam o trabalho de quem intervém a seguir. O método certo depende do diagnóstico.</p>
-            </div>
-            <div className="mb-6">
-              <h3>Quanto custa desentupir o esgoto?</h3>
-              <p>A intervenção é cobrada à hora, com deslocação fixa: 70 €/hora + 30 € de deslocação em dias úteis (9h–18h); 100 €/hora + 50 € à noite, aos fins de semana e feriados (valores com IVA). Cada hora iniciada é devida. Recebe sempre orçamento por escrito antes de qualquer intervenção.</p>
-            </div>
-            <div className="mb-6">
-              <h3>Porque é que o esgoto entope sempre no mesmo sítio?</h3>
-              <p>Quando o entupimento se repete, a causa é normalmente mais profunda: gordura acumulada num troço, tubagem com pouco declive, incrustações, raízes ou uma ligação antiga. Nesses casos faz sentido inspecionar a tubagem com câmara endoscópica antes de voltar a desentupir.</p>
-            </div>
+          <FAQSection faqs={faqCatalog['blog/esgoto-entupido-sinais'].faqs} title="Perguntas frequentes" showCta={false} />
         </section>
 
         <div className="bg-gradient-to-r from-cyan-600 to-blue-600 text-white rounded-xl p-6 mt-10">

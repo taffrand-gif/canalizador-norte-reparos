@@ -1,6 +1,8 @@
 import React from 'react';
 import BlogLayout from '@/components/blog/BlogLayout';
 import { useSEO } from '@/hooks/useSEO';
+import FAQSection from '@/components/FAQSection';
+import faqCatalog from '../../../../data/cnr-faqpage-20261225.json';
 const EsquentadorNaoAquece: React.FC = () => {
  useSEO({
  title: 'Esquentador Não Aquece: 7 Causas e Soluções [Guia 2026]',
@@ -12,17 +14,6 @@ const EsquentadorNaoAquece: React.FC = () => {
  title="Esquentador Não Aquece: 7 Causas e Soluções [Guia 2026]"
  description="Guia completo para diagnosticar e resolver problemas de esquentador que não aquece água"
  >
- <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
- "@context": "https://schema.org",
- "@type": "FAQPage",
- "url": "https://canalizador-norte-reparos.pt/blog/esquentador-nao-aquece",
- "mainEntity": [
- {"@type": "Question", "name": "Esquentador acende mas apaga logo. O que fazer?", "acceptedAnswer": {"@type": "Answer", "text": "Causa mais provável: termopar avariado. O termopar é um sensor de segurança que deteta a chama — se avariado, corta o gás por segurança. Solução: substituição por técnico com experiência (sob orçamento)."}},
- {"@type": "Question", "name": "Posso reparar esquentador sozinho?", "acceptedAnswer": {"@type": "Answer", "text": "Pode fazer: trocar pilhas, verificar a válvula de gás, limpeza superficial do queimador com experiência. Precisa de técnico: substituição do termopar, reparação da válvula de gás, descalcificação, problemas elétricos."}},
- {"@type": "Question", "name": "Quanto custa reparar um esquentador?", "acceptedAnswer": {"@type": "Answer", "text": "Trocar pilhas (DIY): 3-5€. Limpeza profissional: sob orçamento. Substituição do termopar: sob orçamento. Descalcificação: sob orçamento. Reparação de válvula: sob orçamento."}},
- {"@type": "Question", "name": "Chama do esquentador está amarela. É perigoso?", "acceptedAnswer": {"@type": "Answer", "text": "Sim, pode ser perigoso. Chama amarela indica combustão incompleta, que produz monóxido de carbono — gás tóxico e potencialmente fatal. Ação imediata: desligue o esquentador, abra janelas e contacte um técnico com experiência."}}
- ]
- }) }} />
  <article className="max-w-4xl mx-auto">
  <div className="mb-8">
  <div className="flex flex-wrap items-center gap-4 text-gray-600 mb-4">
@@ -564,122 +555,7 @@ const EsquentadorNaoAquece: React.FC = () => {
  </table>
  </div>
  </section>
- <section id="faq" className="mb-12">
- <h2 className="text-3xl font-bold text-gray-900 mb-6">❓ Perguntas Frequentes</h2>
- <div className="space-y-6">
- <div className="bg-gray-50 p-6 rounded-xl">
- <h3 className="font-bold text-gray-900 mb-3">Porque é que o meu esquentador não aquece água?</h3>
- <p className="text-gray-700 mb-2">
- <strong>Causas mais comuns (por ordem de frequência):</strong>
- </p>
- <ol className="text-gray-600 space-y-1 ml-4 list-decimal">
- <li>Pilhas gastas (40%</li>
- <li>Gás cortado ou válvula fechada (25%</li>
- <li>Termopar avariado (15%</li>
- <li>Queimador sujo (10%</li>
- <li>Pressão de água baixa (5%</li>
- <li>Outros (5%</li>
- </ol>
- <p className="text-cyan-700 font-semibold mt-3">
- 💡 Comece por verificar pilhas e gás - resolve 65% dos casos
- </p>
- </div>
- <div className="bg-gray-50 p-6 rounded-xl">
- <h3 className="font-bold text-gray-900 mb-3">Quanto tempo duram as pilhas do esquentador?</h3>
- <p className="text-gray-700 mb-2">
- <strong>Depende do tipo de pilhas:</strong>
- </p>
- <ul className="text-gray-600 space-y-1 ml-4">
- <li>• Pilhas alcalinas de marca: 6-12 meses</li>
- <li>• Pilhas alcalinas genéricas: 3-6 meses</li>
- <li>• Pilhas salinas (baratas): 1-3 meses</li>
- </ul>
- <p className="text-green-700 font-semibold mt-3">
- ✅ Recomendação: Troque a cada 6 meses preventivamente
- </p>
- </div>
- <div className="bg-gray-50 p-6 rounded-xl">
- <h3 className="font-bold text-gray-900 mb-3">Esquentador acende mas apaga logo. O que fazer?</h3>
- <p className="text-gray-700 mb-2">
- <strong>Causa provável: Termopar avariado</strong>
- </p>
- <p className="text-gray-600 mb-2">
- Termopar é sensor de segurança que deteta chama. Se avariado, corta gás por segurança.
- </p>
- <p className="text-red-700 font-semibold">
- ⚠️ Solução: Substituição por técnico (sob orçamento)
- </p>
- </div>
- <div className="bg-gray-50 p-6 rounded-xl">
- <h3 className="font-bold text-gray-900 mb-3">Posso reparar esquentador sozinho?</h3>
- <p className="text-gray-700 mb-2">
- <strong>Depende do problema:</strong>
- </p>
- <ul className="text-gray-600 space-y-2 ml-4">
- <li>
- <strong>✅ Pode fazer:</strong> Trocar pilhas, abrir válvula gás, limpar queimador (se tiver experiência)
- </li>
- <li>
- <strong>✗ Precisa técnico:</strong> Substituir termopar, reparar válvula gás, descalcificação, problemas elétricos
- </li>
- </ul>
- <p className="text-yellow-700 font-semibold mt-3">
- ⚠️ Se não tem experiência, contacte técnico com experiência
- </p>
- </div>
- <div className="bg-gray-50 p-6 rounded-xl">
- <h3 className="font-bold text-gray-900 mb-3">Quanto custa reparar um esquentador?</h3>
- <p className="text-gray-700 mb-2">Depende da avaria:</p>
- <ul className="text-gray-600 space-y-1 ml-4">
- <li>• Trocar pilhas (DIY): 3-5€</li>
- <li>• Limpeza profissional: sob orçamento</li>
- <li>• Substituir termopar: sob orçamento</li>
- <li>• Descalcificação: sob orçamento</li>
- <li>• Reparação válvula: sob orçamento</li>
- </ul>
- </div>
- <div className="bg-gray-50 p-6 rounded-xl">
- <h3 className="font-bold text-gray-900 mb-3">Chama do esquentador está amarela. É perigoso?</h3>
- <p className="text-gray-700 mb-2">
- <strong>Sim, pode ser perigoso.</strong>
- </p>
- <p className="text-red-800 mb-2">
- Chama amarela indica combustão incompleta, que produz monóxido de carbono (gás tóxico).
- </p>
- <p className="text-red-900 font-semibold">
- 🚨 Ação imediata: Desligue esquentador, abra janelas, contacte técnico
- </p>
- </div>
- <div className="bg-gray-50 p-6 rounded-xl">
- <h3 className="font-bold text-gray-900 mb-3">Com que frequência devo fazer manutenção?</h3>
- <p className="text-gray-700 mb-2">
- <strong>Calendário de manutenção recomendado:</strong>
- </p>
- <ul className="text-gray-600 space-y-1 ml-4">
- <li>• <strong>Mensal:</strong> Inspeção visual (chama, fugas, cheiros</li>
- <li>• <strong>Semestral:</strong> Trocar pilhas</li>
- <li>• <strong>Anual:</strong> Limpeza profissional completa</li>
- <li>• <strong>2-3 anos:</strong> Descalcificação (zonas calcárias</li>
- </ul>
- </div>
- <div className="bg-gray-50 p-6 rounded-xl">
- <h3 className="font-bold text-gray-900 mb-3">Quando devo substituir esquentador por um novo?</h3>
- <p className="text-gray-700 mb-2">
- <strong>Considere substituição se:</strong>
- </p>
- <ul className="text-gray-600 space-y-1 ml-4">
- <li>• Esquentador tem mais de 12-15 anos</li>
- <li>• Avarias frequentes (mais de 2-3 por ano</li>
- <li>• Custo de reparação superior a 50% do preço de novo</li>
- <li>• Consumo excessivo de gás</li>
- <li>• Peças de substituição já não disponíveis</li>
- </ul>
- <p className="text-green-700 font-semibold mt-3">
- 💡 Esquentadores novos são 20-30% mais eficientes
- </p>
- </div>
- </div>
- </section>
+ <FAQSection faqs={faqCatalog['blog/esquentador-nao-aquece'].faqs} title="Perguntas frequentes" showCta={false} />
  <div className="bg-gradient-to-r from-cyan-500 to-cyan-600 text-white p-8 rounded-2xl mb-12">
  <h2 className="text-3xl font-bold mb-4">📞 Esquentador Avariado?</h2>
  <p className="text-xl mb-6">

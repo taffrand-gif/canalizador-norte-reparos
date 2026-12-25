@@ -5,6 +5,8 @@ import EmotionalHero from '@/components/EmotionalHero';
 import PainPointSection from '@/components/PainPointSection';
 import SolutionTimeline from '@/components/SolutionTimeline';
 import GuaranteeBox from '@/components/GuaranteeBox';
+import FAQSection from '@/components/FAQSection';
+import faqCatalog from '../../../data/cnr-faqpage-20261225.json';
 import { ACTIVE_CONFIG } from '@/../../shared/serviceConfig';
 export default function EsquentadorAvariado() {
  useEffect(() => {
@@ -17,32 +19,9 @@ document.title = "Esquentador Avariado? Água Quente | Norte Reparos"
  }
  meta.setAttribute('content', 'Esquentador avariado? Sem água quente? Arranjamos ou substituímos em algumas horas. Atendimento 24h/24. Ligue +351 928 484 451.');
  }, []);
- const faqSchema = {
- "@context": "https://schema.org",
- "@type": "FAQPage",
- "mainEntity": [
- {
- "@type": "Question",
- "name": "Quanto custa arranjar um esquentador avariado?",
- "acceptedAnswer": {
- "@type": "Answer",
- "text": "Sob orçamento por escrito antes de qualquer intervenção: deslocação 30 € e 70 €/h em dias úteis (9h–18h); 50 € e 100 €/h à noite, fins de semana e feriados. O equipamento novo, se for preciso, é orçamentado à parte."
- }
- },
- {
- "@type": "Question",
- "name": "Quanto tempo demora a arranjar um esquentador?",
- "acceptedAnswer": {
- "@type": "Answer",
- "text": "Arranjos simples 1-2 horas. Substituição de peças 2-3 horas. Instalação de esquentador novo 3-4 horas. Água quente no mesmo dia."
- }
- }
- ]
- };
  return (
  <>
  <Header />
- <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
  <EmotionalHero
  painPoint="ESQUENTADOR AVARIADO"
  headline="Sem Água Quente? Chamenos Agora"
@@ -194,46 +173,7 @@ document.title = "Esquentador Avariado? Água Quente | Norte Reparos"
  </div>
  </section>
  {/* FAQ Section */}
- <section className="py-16 px-4 bg-gray-50">
- <div className="max-w-4xl mx-auto">
- <h2 className="text-3xl md:text-5xl font-black text-center mb-12 text-gray-900">
- Perguntas Frequentes
- </h2>
- <div className="space-y-6">
- {[
- {
- q: 'Quanto custa arranjar um esquentador avariado?',
- a: 'Arranjo, substituição de peças (membrana, termostato) ou esquentador novo instalado: sob orçamento por escrito antes de começar. O equipamento depende do modelo escolhido. Só paga se aprovar.'
- },
- {
- q: 'Vale a pena arranjar ou comprar novo?',
- a: 'Depende da idade e estado. Esquentadores com menos de 8 anos: geralmente vale arranjar. Mais de 10 anos com avarias frequentes: melhor substituir. Fazemos diagnóstico honesto e aconselhamos a melhor opção para o seu caso e orçamento.'
- },
- {
- q: 'Quanto tempo demora a arranjar?',
- a: 'Arranjos simples 1-2 horas. Substituição de peças 2-3 horas. Instalação de esquentador novo 3-4 horas. Na maioria dos casos tem água quente no mesmo dia.'
- },
- {
- q: 'Trabalham com todas as marcas?',
- a: 'Sim! Arranjamos todas as marcas: Vulcano, Junkers, Roca, Cointra, Fagor, Ariston, etc. Temos peças das marcas principais em stock. nossa equipa técnica para todas as marcas.'
- },
- {
- q: 'Dão garantia na arranjo?',
- a: 'Nos equipamentos e peças aplica-se a garantia do fabricante, incluindo os esquentadores novos.'
- },
- {
- q: 'O que fazer se o esquentador não acende?',
- a: 'Verifique: 1) Pilhas (trocar por novas). 2) Gás aberto. 3) Água aberta. 4) Pressão de água suficiente. Se continuar sem acender, ligue +351 928 484 451. Pode ser membrana, termostato ou sensor. Diagnosticamos e arranjamos no mesmo dia.'
- }
- ].map((item, i) => (
- <div key={i} className="bg-white p-6 rounded-xl border-2 border-gray-200 hover:border-blue-400 transition-all">
- <h3 className="font-bold text-xl text-gray-900 mb-3">{item.q}</h3>
- <p className="text-gray-700 leading-relaxed">{item.a}</p>
- </div>
-))}
- </div>
- </div>
- </section>
+ <FAQSection faqs={faqCatalog['esquentador-avariado'].faqs} title="Perguntas frequentes" showCta={false} />
  {/* Final CTA */}
  <section className="py-16 px-4 bg-gradient-to-r from-blue-600 to-blue-700 text-white">
  <div className="max-w-4xl mx-auto text-center">

@@ -1,6 +1,8 @@
 import React from 'react';
 import BlogLayout from '@/components/blog/BlogLayout';
 import { useSEO } from '@/hooks/useSEO';
+import FAQSection from '@/components/FAQSection';
+import faqCatalog from '../../../../data/cnr-faqpage-20261225.json';
 
 // Lot P1 concurrents (GO Filipe 2026-12-25) : blog CNR, axe « deteção de fugas / infiltrações » (positionnement CNR).
 // Équipement autorisé CNR (20-BUSINESS-FACTS equipment.plumbing_only) ; relatório escrito = CNR.
@@ -32,11 +34,6 @@ const InfiltracaoParedeOrigem: React.FC = () => {
         author: { '@type': 'Organization', name: 'Norte Reparos' },
         publisher: { '@type': 'Organization', name: 'Norte Reparos', logo: { '@type': 'ImageObject', url: 'https://canalizador-norte-reparos.pt/logo.png' } },
         mainEntityOfPage: URL_PAGE,
-      }) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        mainEntity: [{"@type": "Question", "name": "Infiltração na parede é sempre uma fuga de canalização?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Uma infiltração pode vir da canalização, de um telhado ou cobertura, de juntas de vedação das casas de banho ou do exterior (chuva, humidade do solo). A origem muda completamente a intervenção, e por isso o primeiro passo é o diagnóstico."}}, {"@type": "Question", "name": "Como sei se a mancha é de canalização ou de chuva?", "acceptedAnswer": {"@type": "Answer", "text": "Um bom indicador: se a mancha cresce ou aumenta de humidade depois de usar o duche ou o lava-loiça, a origem provável é a canalização. Se aparece ou piora nos dias de chuva e se cala no verão, é mais provável que venha do telhado, terraço ou fachada. Não é uma regra absoluta: o diagnóstico no local confirma."}}, {"@type": "Question", "name": "É preciso partir a parede para encontrar a fuga?", "acceptedAnswer": {"@type": "Answer", "text": "O objetivo é exatamente o contrário: localizar a fuga antes de abrir. Usamos detetor de humidade, fluoresceína (corante fluorescente), luz UV quando é pertinente e câmara endoscópica. O acesso, quando necessário, é explicado no orçamento escrito antes da intervenção."}}, {"@type": "Question", "name": "Recebo um relatório da deteção?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. A Norte Reparos entrega relatório escrito da deteção, que pode apresentar à sua seguradora."}}, {"@type": "Question", "name": "A Norte Reparos é um serviço de urgência?", "acceptedAnswer": {"@type": "Answer", "text": "A Norte Reparos é especialista em diagnosticar e reparar danos por água e fugas encastradas ou visíveis, com deteção não destrutiva. Para fugas urgentes, com água a correr, contacte-nos: a janela de chegada é confirmada por telefone e depende da situação operacional."}}],
       }) }} />
 
       <article className="max-w-4xl mx-auto">
@@ -107,27 +104,7 @@ const InfiltracaoParedeOrigem: React.FC = () => {
             desligue a eletricidade desse circuito e não mexa.
           </p>
 
-          <h2>Perguntas frequentes</h2>
-            <div className="mb-6">
-              <h3>Infiltração na parede é sempre uma fuga de canalização?</h3>
-              <p>Não. Uma infiltração pode vir da canalização, de um telhado ou cobertura, de juntas de vedação das casas de banho ou do exterior (chuva, humidade do solo). A origem muda completamente a intervenção, e por isso o primeiro passo é o diagnóstico.</p>
-            </div>
-            <div className="mb-6">
-              <h3>Como sei se a mancha é de canalização ou de chuva?</h3>
-              <p>Um bom indicador: se a mancha cresce ou aumenta de humidade depois de usar o duche ou o lava-loiça, a origem provável é a canalização. Se aparece ou piora nos dias de chuva e se cala no verão, é mais provável que venha do telhado, terraço ou fachada. Não é uma regra absoluta: o diagnóstico no local confirma.</p>
-            </div>
-            <div className="mb-6">
-              <h3>É preciso partir a parede para encontrar a fuga?</h3>
-              <p>O objetivo é exatamente o contrário: localizar a fuga antes de abrir. Usamos detetor de humidade, fluoresceína (corante fluorescente), luz UV quando é pertinente e câmara endoscópica. O acesso, quando necessário, é explicado no orçamento escrito antes da intervenção.</p>
-            </div>
-            <div className="mb-6">
-              <h3>Recebo um relatório da deteção?</h3>
-              <p>Sim. A Norte Reparos entrega relatório escrito da deteção, que pode apresentar à sua seguradora.</p>
-            </div>
-            <div className="mb-6">
-              <h3>A Norte Reparos é um serviço de urgência?</h3>
-              <p>A Norte Reparos é especialista em diagnosticar e reparar danos por água e fugas encastradas ou visíveis, com deteção não destrutiva. Para fugas urgentes, com água a correr, contacte-nos: a janela de chegada é confirmada por telefone e depende da situação operacional.</p>
-            </div>
+          <FAQSection faqs={faqCatalog['blog/infiltracao-parede-origem'].faqs} title="Perguntas frequentes" showCta={false} />
         </section>
 
         <div className="bg-gradient-to-r from-cyan-600 to-blue-600 text-white rounded-xl p-6 mt-10">

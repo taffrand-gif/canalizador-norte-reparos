@@ -5,6 +5,8 @@ import EmotionalHero from '@/components/EmotionalHero';
 import PainPointSection from '@/components/PainPointSection';
 import SolutionTimeline from '@/components/SolutionTimeline';
 import GuaranteeBox from '@/components/GuaranteeBox';
+import FAQSection from '@/components/FAQSection';
+import faqCatalog from '../../../data/cnr-faqpage-20261225.json';
 import { ACTIVE_CONFIG } from '@/../../shared/serviceConfig';
 export default function CheiroMauCanalizacao() {
  useEffect(() => {
@@ -17,32 +19,9 @@ export default function CheiroMauCanalizacao() {
  }
  meta.setAttribute('content', 'Cheiro mau na canalização? Identificamos e tratamos a origem. Ligue +351 928 484 451.');
  }, []);
- const faqSchema = {
- "@context": "https://schema.org",
- "@type": "FAQPage",
- "mainEntity": [
- {
- "@type": "Question",
- "name": "Como eliminar cheiro mau na canalização?",
- "acceptedAnswer": {
- "@type": "Answer",
- "text": "Identificamos a origem (sifão seco, entupimento, falta de ventilação). Limpamos, desentupimos ou arranjamos. Tratamos a causa do cheiro. Ligue +351 928 484 451."
- }
- },
- {
- "@type": "Question",
- "name": "Quanto custa eliminar cheiro mau na canalização?",
- "acceptedAnswer": {
- "@type": "Answer",
- "text": "Sob orçamento por escrito antes de qualquer intervenção: deslocação 30 € e 70 €/h em dias úteis (9h–18h); 50 € e 100 €/h à noite, fins de semana e feriados."
- }
- }
- ]
- };
  return (
  <>
  <Header />
- <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
  <EmotionalHero
  painPoint="CHEIRO MAU CANALIZAÇÃO"
  headline="Cheiro Mau Insuportável? Eliminamos a Origem"
@@ -196,46 +175,7 @@ export default function CheiroMauCanalizacao() {
  </div>
  </section>
  {/* FAQ Section */}
- <section className="py-16 px-4 bg-gray-50">
- <div className="max-w-4xl mx-auto">
- <h2 className="text-3xl md:text-5xl font-black text-center mb-12 text-gray-900">
- Perguntas Frequentes
- </h2>
- <div className="space-y-6">
- {[
- {
- q: 'Como eliminar cheiro mau na canalização?',
- a: 'A solução correta depende da causa. Não use apenas produtos químicos - eles mascaram temporariamente. Ligue +351 928 484 451. Identificamos a origem (sifão seco, entupimento, falta ventilação) e eliminamos definitivamente. Solução em 1-2 horas.'
- },
- {
- q: 'Quanto custa eliminar o cheiro?',
- a: 'Cada solução (encher o sifão, limpeza com máquina, substituir o sifão, instalar ventilação) é sob orçamento por escrito antes de começar: deslocação 30 € e 70 €/h em dias úteis.'
- },
- {
- q: 'Porque é que o cheiro volta sempre?',
- a: 'Porque a causa não foi eliminada, apenas mascarada. Produtos químicos e ambientadores não resolvem. É preciso identificar a origem: sifão seco, entupimento, falta ventilação, sifão partido. Nós identificamos e resolvemos definitivamente.'
- },
- {
- q: 'Cheiro a esgoto é perigoso?',
- a: 'Sim, pode ser. Gases de esgoto contêm metano e sulfeto de hidrogênio (tóxicos). Podem causar dores de cabeça, náuseas, problemas respiratórios. Não ignore. Ligue para identificarmos e eliminarmos a origem.'
- },
- {
- q: 'Produtos caseiros funcionam?',
- a: 'Bicarbonato, vinagre, água quente podem ajudar temporariamente em casos simples. Mas se o cheiro persiste, a causa é mais profunda. Precisamos identificar e resolver a origem. Não perca tempo e dinheiro com soluções temporárias.'
- },
- {
- q: 'Dão garantia na eliminação do cheiro?',
- a: 'Nos equipamentos e peças aplica-se a garantia do fabricante. Orçamento por escrito antes de qualquer intervenção.'
- }
- ].map((item, i) => (
- <div key={i} className="bg-white p-6 rounded-xl border-2 border-gray-200 hover:border-blue-400 transition-all">
- <h3 className="font-bold text-xl text-gray-900 mb-3">{item.q}</h3>
- <p className="text-gray-700 leading-relaxed">{item.a}</p>
- </div>
-))}
- </div>
- </div>
- </section>
+ <FAQSection faqs={faqCatalog['cheiro-mau-canalizacao'].faqs} title="Perguntas frequentes" showCta={false} />
  {/* Final CTA */}
  <section className="py-16 px-4 bg-gradient-to-r from-green-600 to-green-700 text-white">
  <div className="max-w-4xl mx-auto text-center">

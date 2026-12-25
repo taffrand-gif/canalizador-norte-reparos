@@ -8,11 +8,13 @@ interface FAQSectionProps {
  faqs: FAQItem[];
  title?: string;
  className?: string;
+ showCta?: boolean;
 }
 const FAQSection: React.FC<FAQSectionProps> = ({ 
  faqs, 
  title = "Perguntas Frequentes (FAQ)",
- className = ""
+ className = "",
+ showCta = true
 }) => {
  // Generate JSON-LD Schema
  const jsonLd = {
@@ -78,6 +80,8 @@ const FAQSection: React.FC<FAQSectionProps> = ({
  </div>
  ))}
  </div>
+ {showCta && (
+ <>
  {/* CTA */}
  <div className="mt-12 text-center">
  <p className="text-xl text-gray-700 mb-6">
@@ -100,6 +104,8 @@ const FAQSection: React.FC<FAQSectionProps> = ({
  </a>
  </div>
  </div>
+ </>
+ )}
  </div>
  </section>
  );
