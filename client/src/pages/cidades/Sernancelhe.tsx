@@ -24,7 +24,7 @@ export default function Sernancelhe() {
  metaDescription.setAttribute('name', 'description');
  document.head.appendChild(metaDescription);
  }
- metaDescription.setAttribute('content', 'Canalizador urgente em Sernancelhe. Desentupimentos e arranjos, orçamento sem compromisso. Ligue: 928 484 451');
+ metaDescription.setAttribute('content', 'Canalizador urgente em Sernancelhe. Desentupimentos e arranjos, orçamento por escrito. Ligue: 928 484 451');
 
  let canonical = document.querySelector('link[rel="canonical"]');
  if (!canonical) {
@@ -77,7 +77,7 @@ export default function Sernancelhe() {
 
  const cidadesProximas = getCidadesProximas('sernancelhe');
 
- const faqs = [{'question': 'Qual o preço de canalizador em Sernancelhe?', 'answer': '70 €/h + 30 € de deslocação (dias úteis, 09h–18h) e 100 €/h + 50 € de deslocação (noite, fins de semana e feriados), IVA incluído, em Sernancelhe. Desentupimentos, arranjo de fugas, instalação sanitários. Orçamento sem compromisso.'}, {'question': 'Fazem urgências em Sernancelhe?', 'answer': 'Sim, atendimento 24h, 7 dias por semana, em Sernancelhe. Ligue +351 928 484 451.'}, {'question': 'Atendem a zona do Douro Superior?', 'answer': 'Sim, servimos toda a região incluindo quintas vinícolas e propriedades rurais.'}, {'question': 'Que equipamento usam?', 'answer': 'Ridgid K9-102 para desentupimentos, câmara termográfica FLIR para deteção de fugas.'}, {'question': 'Fornecem factura com NIF?', 'answer': 'Sim, todas as intervenções incluem factura com NIF para efeitos fiscais e de seguro.'}];
+ const faqs = [{'question': 'Qual o preço de canalizador em Sernancelhe?', 'answer': '70 €/h + 30 € de deslocação (dias úteis, 09h–18h) e 100 €/h + 50 € de deslocação (noite, fins de semana e feriados), IVA incluído, em Sernancelhe. Desentupimentos, arranjo de fugas, instalação sanitários. Orçamento por escrito.'}, {'question': 'Fazem urgências em Sernancelhe?', 'answer': 'Sim, atendimento 24h, 7 dias por semana, em Sernancelhe. Ligue +351 928 484 451.'}, {'question': 'Atendem a zona do Douro Superior?', 'answer': 'Sim, servimos toda a região incluindo quintas vinícolas e propriedades rurais.'}, {'question': 'Que equipamento usam?', 'answer': 'Ridgid K9-102 para desentupimentos, câmara termográfica FLIR para deteção de fugas.'}, {'question': 'Fornecem factura com NIF?', 'answer': 'Sim, todas as intervenções incluem factura com NIF para efeitos fiscais e de seguro.'}];
 
  return (
  <>
@@ -203,7 +203,7 @@ export default function Sernancelhe() {
  ⚡ Rápido e Eficiente
  </h3>
  <p className="text-gray-600">
- Disponível 24h/7 dias em Sernancelhe. Atendimento 24h para urgências.
+ Disponível 24h/24, 7 dias por semana em Sernancelhe. Atendimento 24h para urgências.
  </p>
  </div>
  <div className="bg-white p-6 rounded-xl shadow-lg">
@@ -274,7 +274,7 @@ export default function Sernancelhe() {
  </h2>
  <p className="text-xl mb-8 max-w-2xl mx-auto">
  Intervenção rápida, preço justo, garantia do fabricante nos equipamentos e peças.
- Ligue agora para um orçamento sem compromisso.
+ Ligue agora para um orçamento por escrito.
  </p>
  <div className="flex flex-col sm:flex-row gap-6 justify-center items-center mb-8">
  <a href={`tel:+351${config.phone.replace(/\s/g, "")}`}

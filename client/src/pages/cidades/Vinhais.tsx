@@ -23,7 +23,7 @@ export default function Vinhais() {
  metaDescription.setAttribute('name', 'description');
  document.head.appendChild(metaDescription);
  }
- metaDescription.setAttribute('content', 'Canalizador urgente em Vinhais. Desentupimentos e arranjos, orçamento sem compromisso. Ligue: 928 484 451');
+ metaDescription.setAttribute('content', 'Canalizador urgente em Vinhais. Desentupimentos e arranjos, orçamento por escrito. Ligue: 928 484 451');
 
  let canonical = document.querySelector('link[rel="canonical"]');
  if (!canonical) {
@@ -61,7 +61,7 @@ export default function Vinhais() {
 
  const cidadesProximas = getCidadesProximas('vinhais');
  const faqs = [
- { question: "Qual o preço de canalizador em Vinhais?", answer: "70 €/h + 30 € de deslocação (dias úteis, 09h–18h) e 100 €/h + 50 € de deslocação (noite, fins de semana e feriados), IVA incluído, em Vinhais. Desentupimentos, arranjo de fugas, instalação sanitários. Orçamento sem compromisso." },
+ { question: "Qual o preço de canalizador em Vinhais?", answer: "70 €/h + 30 € de deslocação (dias úteis, 09h–18h) e 100 €/h + 50 € de deslocação (noite, fins de semana e feriados), IVA incluído, em Vinhais. Desentupimentos, arranjo de fugas, instalação sanitários. Orçamento por escrito." },
  { question: "Fazem urgências em Vinhais?", answer: "Sim, atendimento 24h, 7 dias por semana, em Vinhais. Ligue +351 928 484 451." },
  { question: "Atendem aldeias rurais de Vinhais?", answer: "Sim, servimos todo o conselho incluindo aldeias de montanha e propriedades isoladas." },
  { question: "Têm câmara termográfica?", answer: "Sim, utilizamos FLIR para deteção precisa de fugas sem demolição." },
@@ -151,7 +151,7 @@ export default function Vinhais() {
  </div>
  <div className="bg-white p-6 rounded-xl shadow-lg">
  <h3 className="text-xl font-bold text-gray-900 mb-3 flex items-center gap-3">⚡ Rápido e Eficiente</h3>
- <p className="text-gray-600">Disponível 24h/7 dias em Vinhais. Atendimento 24h para urgências.</p>
+ <p className="text-gray-600">Disponível 24h/24, 7 dias por semana em Vinhais. Atendimento 24h para urgências.</p>
  </div>
  <div className="bg-white p-6 rounded-xl shadow-lg">
  <h3 className="text-xl font-bold text-gray-900 mb-3 flex items-center gap-3">🔍 Equipamento Profissional</h3>

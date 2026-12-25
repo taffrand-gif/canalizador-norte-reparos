@@ -243,7 +243,7 @@ export default function CheiroMauCanalizacao() {
  Recupere o Conforto da Sua Casa
  </h2>
  <p className="text-xl md:text-2xl mb-8 font-semibold">
- Técnico Atendimento 24h. Identificamos a origem. Eliminamos definitivamente.
+ Técnico 24h/24. Identificamos a origem. Eliminamos definitivamente.
  </p>
  <div className="flex flex-col sm:flex-row gap-4 justify-center mb-6">
  <a

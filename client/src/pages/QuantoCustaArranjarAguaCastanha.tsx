@@ -284,7 +284,7 @@ export default function QuantoCustaArranjarAguaCastanha() {
  </h2>
  <p className="text-xl mb-8 max-w-2xl mx-auto">
  Orçamento por escrito antes de qualquer intervenção. Atendimento 24h.
- Disponível 24h/7 dias.
+ Disponível 24h/24, 7 dias por semana.
  </p>
  <a
  href={`tel:${config.phone.replace(/\s/g, "")}`}

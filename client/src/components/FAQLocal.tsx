@@ -17,7 +17,7 @@ function FAQLocal() {
  answer: 'Sim, a Norte Reparos faz instalação e remodelação de canalização em Mirandela e em todo o distrito de Bragança, ao domicílio. Orçamento por escrito antes de qualquer intervenção.'},
  {
  question: 'Quanto custa um canalizador em Bragança para desentupimento?',
- answer: 'Desentupimento com câmara de inspeção: 220€. Incluímos deslocação e diagnóstico no preço. Sem compromisso por telefone.'},
+ answer: 'Desentupimento com câmara de inspeção: 220€. Incluímos deslocação e diagnóstico no preço. Orçamento por telefone.'},
  {
  question: 'Fazem arranjo de fugas de água?',
  answer: 'Sim, estamos disponíveis em toda a região de Trás-os-Montes. Arranjamos todo o tipo de fugas de água: torneiras, autoclismos, canalizações enterradas e tubagens visíveis. Preço sob orçamento, por escrito antes de qualquer intervenção.'},

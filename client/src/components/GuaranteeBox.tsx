@@ -76,7 +76,7 @@ function GuaranteeBox({
  {/* Trust Badges */}
  <div className="grid grid-cols-2 gap-4 mb-12">
  <div className="bg-white p-4 rounded-lg border-2 border-gray-200 text-center">
- <div className="text-3xl font-black text-blue-600 mb-1">Atendimento 24h/7d</div>
+ <div className="text-3xl font-black text-blue-600 mb-1">Atendimento telefónico 24h/24, 7 dias por semana</div>
  <div className="text-sm text-gray-700 font-semibold">Disponibilidade</div>
  </div>
  <div className="bg-white p-4 rounded-lg border-2 border-gray-200 text-center">

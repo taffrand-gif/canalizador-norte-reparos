@@ -65,7 +65,7 @@ export default function QuantoTempoSemAguaQuente() {
  "name": "Atendem urgências 24h em Trás-os-Montes?",
  "acceptedAnswer": {
  "@type": "Answer",
- "text": "Sim, 24h/7 dias em todo o distrito de Bragança, Vila Real e zonas envolventes. Fuga de gás ou família sem água quente no Inverno têm prioridade na deslocação."
+ "text": "Sim, 24h/24, 7 dias por semana em todo o distrito de Bragança, Vila Real e zonas envolventes. Fuga de gás ou família sem água quente no Inverno têm prioridade na deslocação."
  }
  }
  ]
@@ -160,7 +160,7 @@ export default function QuantoTempoSemAguaQuente() {
  },
  {
  question: "Atendem urgências 24h em Trás-os-Montes?",
- answer: "Sim, 24h/7 dias em todo o distrito de Bragança, Vila Real e zonas envolventes. Fuga de gás ou família sem água quente no Inverno têm prioridade na deslocação. Ligue 928 484 451 ou envie WhatsApp."
+ answer: "Sim, 24h/24, 7 dias por semana em todo o distrito de Bragança, Vila Real e zonas envolventes. Fuga de gás ou família sem água quente no Inverno têm prioridade na deslocação. Ligue 928 484 451 ou envie WhatsApp."
  }
  ];
  return (
@@ -196,7 +196,7 @@ export default function QuantoTempoSemAguaQuente() {
  Não existe um tempo único. Depende do tipo de avaria, da peça necessária e da idade do equipamento.
  </p>
  <p className="text-lg mb-8 opacity-95">
- A Norte Reparos avalia o seu esquentador no local, indica o tempo estimado por escrito no orçamento, e só avança depois do seu OK. Filipe Bragança — 24h/7 dias em Trás-os-Montes.
+ A Norte Reparos avalia o seu esquentador no local, indica o tempo estimado por escrito no orçamento, e só avança depois do seu OK. Filipe Bragança — 24h/24, 7 dias por semana em Trás-os-Montes.
  </p>
  <div className="flex flex-col sm:flex-row gap-4 justify-center">
  <a
@@ -358,7 +358,7 @@ export default function QuantoTempoSemAguaQuente() {
  </h2>
  <div className="max-w-4xl mx-auto space-y-4">
  {[
- { step: '1', title: 'Atendimento 24h/7d', desc: 'Atendemos a chamada ou WhatsApp. Em caso de cheiro a gás, indicamos como arejar a casa e cortar o gás em segurança antes da nossa chegada.' },
+ { step: '1', title: 'Atendimento telefónico 24h/24, 7 dias por semana', desc: 'Atendemos a chamada ou WhatsApp. Em caso de cheiro a gás, indicamos como arejar a casa e cortar o gás em segurança antes da nossa chegada.' },
  { step: '2', title: 'Diagnóstico no local', desc: 'Avaliamos o esquentador: chama, pressão, temperatura, ventilação, tubagem. Sem partir nada — inspeção visual + instrumentação (FLIR, manómetro, câmara 70 m).' },
  { step: '3', title: 'Orçamento por escrito', desc: 'Explicamos o problema, indicamos a solução (arranjar ou substituir), discriminamos mão de obra e peças, dizemos quanto tempo vai demorar. Por escrito.' },
  { step: '4', title: 'Intervenção profissional', desc: 'Trabalhamos com peças de qualidade. Em caso de fuga de gás, testamos a estanquidade antes de sair. Em conformidade com a (registo em curso).' },
@@ -407,7 +407,7 @@ export default function QuantoTempoSemAguaQuente() {
  </div>
  <div className="flex items-start gap-2">
  <CheckCircle className="w-5 h-5 text-[#1E5F8C] flex-shrink-0 mt-0.5" />
- <span>24h/7 dias · Trás-os-Montes</span>
+ <span>24h/24, 7 dias por semana · Trás-os-Montes</span>
  </div>
  </div>
  </div>
@@ -453,7 +453,7 @@ export default function QuantoTempoSemAguaQuente() {
  Esquentador avariado? Ligue, avaliamos e orçamentamos por escrito
  </h2>
  <p className="text-xl mb-8 max-w-2xl mx-auto">
- Atendimento 24h/7 dias em Trás-os-Montes · Orçamento por escrito antes de qualquer trabalho · Diagnóstico honesto (arranjar ou substituir).
+ Atendimento 24h/24, 7 dias por semana em Trás-os-Montes · Orçamento por escrito antes de qualquer trabalho · Diagnóstico honesto (arranjar ou substituir).
  </p>
  <div className="flex flex-col sm:flex-row gap-4 justify-center">
  <a

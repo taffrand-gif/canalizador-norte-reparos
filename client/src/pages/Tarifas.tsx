@@ -75,8 +75,8 @@ function Tarifas() {
  <div className="grid md:grid-cols-3 gap-6 mb-8">
  <div className="bg-white/10 backdrop-blur-sm rounded-xl p-6">
  <div className="text-4xl mb-3">⚡</div>
- <h3 className="font-bold mb-2">Disponível 24h/7 dias</h3>
- <p className="text-sm text-gray-300">Atendemos Disponível 24h/7 dias garantida</p>
+ <h3 className="font-bold mb-2">Disponível 24h/24, 7 dias por semana</h3>
+ <p className="text-sm text-gray-300">Atendemos 24h/24, 7 dias por semana garantida</p>
  </div>
  <div className="bg-white/10 backdrop-blur-sm rounded-xl p-6">
  <div className="text-4xl mb-3">✅</div>

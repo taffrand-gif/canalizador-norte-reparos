@@ -35,7 +35,7 @@ export default function CityServicePage() {
  ? `${localContext.answerFirst} Ligue ${ACTIVE_CONFIG.phone}`
  : isPlumber
  ? `${service.name} em ${city.name}. Atendimento telefónico humano disponível 24/7; a disponibilidade real da intervenção e a janela de deslocação são confirmadas por telefone. Ligue ${ACTIVE_CONFIG.phone}`
- : `${service.name} em ${city.name}. Serviço profissional 24h. Sem compromisso. Ligue ${ACTIVE_CONFIG.phone}`);
+ : `${service.name} em ${city.name}. Serviço profissional 24h. Orçamento por escrito. Ligue ${ACTIVE_CONFIG.phone}`);
  // Canonical URL
  const canonicalUrl = `https://${ACTIVE_CONFIG.domain}/${params.service}-${params.city}`;
  let canonical = document.querySelector('link[rel="canonical"]');
@@ -93,7 +93,7 @@ export default function CityServicePage() {
  ? localContext.heroSubtitle
  : isPlumber
  ? `${service.description}. Atendimento telefónico humano disponível 24/7; a disponibilidade real da intervenção e a janela de deslocação são confirmadas por telefone.`
- : `${service.description}. Serviço profissional 24h/7d em ${city.name}.`}
+ : `${service.description}. Serviço profissional 24h/24 em ${city.name}.`}
  </p>
  <div className="flex flex-col sm:flex-row gap-4 justify-center">
  <a
@@ -178,7 +178,7 @@ export default function CityServicePage() {
  className="block w-full text-center text-white font-bold text-lg py-4 rounded-xl shadow-lg hover:shadow-xl transition-all"
  style={{ backgroundColor: '#15803d' }}
  >
- 💬 estimativa indicativa A confirmar → Sem Compromisso
+ 💬 Estimativa indicativa antes da intervenção
  </a>
  </div>
  </div>
@@ -206,7 +206,7 @@ export default function CityServicePage() {
  Precisa de {service.name} em {city.name}?
  </h2>
  <p className="text-xl mb-8">
- Contacte-nos agora. Sem compromisso e sem compromisso.
+ Contacte-nos agora. Orçamento por escrito.
  </p>
  <div className="flex flex-col sm:flex-row gap-4 justify-center">
  <a
@@ -237,13 +237,13 @@ function generateFAQs(service: any, city: any, isPlumber: boolean, localContext:
  question: `Quanto custa ${service.name.toLowerCase()} em ${city.name}?`,
  answer: isPlumber
  ? `Tarifas TTC para ${service.name.toLowerCase()} em ${city.name}: dias úteis, 09h–18h, 70 €/h + 30 € de deslocação; noite (18h–09h), fins de semana e feriados, 100 €/h + 50 € de deslocação. A hora começada é devida. A disponibilidade da intervenção e a janela de deslocação são confirmadas por telefone.`
- : `O preço base para ${service.name.toLowerCase()} em ${city.name} é desde ${service.basePrice}€. O orçamento final depende da complexidade do trabalho e materiais necessários. Fazemos sem compromisso no local.`
+ : `O preço base para ${service.name.toLowerCase()} em ${city.name} é desde ${service.basePrice}€. O orçamento final depende da complexidade do trabalho e materiais necessários. Fazemos orçamento por escrito no local.`
  },
  {
  question: `Atendem em ${city.name} ao fim de semana?`,
  answer: isPlumber
  ? `O atendimento telefónico humano está disponível 24/7. A disponibilidade real da intervenção em ${city.name} e a janela de deslocação são confirmadas por telefone; não é anunciado um prazo de chegada. Ao fim de semana e nos feriados aplicam-se as tarifas TTC de 100 €/h + 50 € de deslocação; a hora começada é devida.`
- : `Sim, estamos disponíveis Atendimento 24h/7d, 7 dias por semana, incluindo fins de semana e feriados em ${city.name}. Para urgências, a disponibilidade é confirmada por telefone antes de qualquer deslocação. Orçamento por escrito antes de qualquer intervenção.`
+ : `Sim, estamos disponíveis Atendimento 24h/24, 7 dias por semana, incluindo fins de semana e feriados em ${city.name}. Para urgências, a disponibilidade é confirmada por telefone antes de qualquer deslocação. Orçamento por escrito antes de qualquer intervenção.`
  },
  {
  question: `Quanto tempo demora a chegar a ${city.name}?`,

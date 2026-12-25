@@ -764,14 +764,14 @@ const SifaoEntupidoComoLimpar: React.FC = () => {
  <span className="text-2xl">✅</span>
  <div>
  <p className="font-bold">Intervenção Rápida</p>
- <p className="text-sm text-white/80">Disponível 24h/7 dias</p>
+ <p className="text-sm text-white/80">Disponível 24h/24, 7 dias por semana</p>
  </div>
  </div>
  <div className="flex items-start gap-3">
  <span className="text-2xl">✅</span>
  <div>
  <p className="font-bold">Preço Justo</p>
- <p className="text-sm text-white/80">Sem compromisso sem compromisso</p>
+ <p className="text-sm text-white/80">Orçamento por escrito</p>
  </div>
  </div>
  <div className="flex items-start gap-3">

@@ -894,7 +894,7 @@ const QuantoCustaCanalizadorPortugal: React.FC = () => {
  <div className="bg-gradient-to-r from-cyan-500 to-cyan-600 text-white p-8 rounded-2xl mb-12">
  <h2 className="text-3xl font-bold mb-4">📞 Precisa de um Canalizador?</h2>
  <p className="text-xl mb-6">
- Sem compromisso e transparente. Sem surpresas no preço final.
+ Orçamento por escrito e transparente. Sem surpresas no preço final.
  </p>
  <div className="bg-white/10 backdrop-blur-sm rounded-xl p-6 mb-6">
  <h3 className="text-2xl font-bold mb-4">Norte Reparos - Preços Justos Garantidos</h3>
@@ -923,7 +923,7 @@ const QuantoCustaCanalizadorPortugal: React.FC = () => {
  <div className="flex items-start gap-3">
  <span className="text-2xl">✅</span>
  <div>
- <p className="font-bold">Atendimento 24h/7d/7 dias</p>
+ <p className="font-bold">Atendimento 24h/24/7 dias</p>
  <p className="text-sm text-white/80">Urgências atendidas</p>
  </div>
  </div>

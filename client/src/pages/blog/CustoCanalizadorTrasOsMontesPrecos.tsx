@@ -360,7 +360,7 @@ const CustoCanalizadorTrasOsMontesPrecos: React.FC = () => {
  </a>
  </div>
  <p className="text-sm text-gray-600 mt-4">
- Orçamentos por escrito e sem compromisso para toda a região de Trás-os-Montes
+ Orçamentos por escrito para toda a região de Trás-os-Montes
  </p>
  </div>
  </div>

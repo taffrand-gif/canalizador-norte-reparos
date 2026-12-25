@@ -79,7 +79,7 @@ export default function AutomacaoResidencialGuia() {
  {
  titulo: "Segurança e Vigilância",
  descricao: "Câmaras, sensores de movimento, fechaduras inteligentes e alarmes conectados.",
- beneficios: ["Monitorização Atendimento 24h/7d", "Alertas em tempo real", "Gravação na nuvem"],
+ beneficios: ["Monitorização Atendimento 24h/24", "Alertas em tempo real", "Gravação na nuvem"],
  custo: "300€ - 1.500€"
  }
  ];
@@ -291,7 +291,7 @@ export default function AutomacaoResidencialGuia() {
  </tbody>
  </table>
  <p className="text-xs text-gray-600 mt-4">
- * Valores incluem equipamento e instalação. Orçamento personalizado sem compromisso.
+ * Valores incluem equipamento e instalação. Orçamento personalizado por escrito.
  </p>
  </div>
  </div>
@@ -304,7 +304,7 @@ export default function AutomacaoResidencialGuia() {
  Pronto Para Uma Casa Inteligente?
  </h2>
  <p className="text-xl mb-8 opacity-90 max-w-2xl mx-auto">
- Peça um sem compromisso e descubra como podemos automatizar a sua casa em Trás-os-Montes.
+ Peça um orçamento por escrito e descubra como podemos automatizar a sua casa em Trás-os-Montes.
  </p>
  <div className="flex flex-col sm:flex-row gap-4 justify-center">
  <a href="tel:+351928484451" className="inline-flex items-center justify-center gap-2 bg-white text-orange-500 px-8 py-4 rounded-lg text-xl font-bold hover:bg-gray-100 transition-all shadow-lg">

@@ -99,7 +99,7 @@ export default function Salzedas() {
             <h2 className="text-3xl font-bold text-gray-900 mb-10 text-center">Serviços em <span className="text-blue-600">Salzedas</span></h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               <div className="bg-blue-50 rounded-xl p-6 border border-blue-100"><div className="text-3xl mb-4">🚰</div><h3 className="text-xl font-bold text-gray-900 mb-3">Desentupimentos</h3><p className="text-gray-600 mb-4">Especialistas em casas de xisto e granito com canalizações antigas e sistemas de drenagem em zona de Douro Sul.</p><ul className="space-y-1 text-sm text-gray-500"><li>✓ Esgotos interiores e exteriores</li><li>✓ Sanitas e lavatórios</li><li>✓ Alta pressão e sonda mecânica</li><li>✓ Fossas sépticas</li></ul></div>
-              <div className="bg-blue-50 rounded-xl p-6 border border-blue-100"><div className="text-3xl mb-4">💧</div><h3 className="text-xl font-bold text-gray-900 mb-3">Fugas de Água 24h</h3><p className="text-gray-600 mb-4">Deteção sem destruição desnecessária.</p><ul className="space-y-1 text-sm text-gray-500"><li>✓ Fugas em paredes e pavimentos</li><li>✓ Tubagens PEX e PVC</li><li>✓ Urgências 24h/7 dias</li><li>✓ Garantia do fabricante nos equipamentos e peças</li></ul></div>
+              <div className="bg-blue-50 rounded-xl p-6 border border-blue-100"><div className="text-3xl mb-4">💧</div><h3 className="text-xl font-bold text-gray-900 mb-3">Fugas de Água 24h</h3><p className="text-gray-600 mb-4">Deteção sem destruição desnecessária.</p><ul className="space-y-1 text-sm text-gray-500"><li>✓ Fugas em paredes e pavimentos</li><li>✓ Tubagens PEX e PVC</li><li>✓ Urgências 24h/24, 7 dias por semana</li><li>✓ Garantia do fabricante nos equipamentos e peças</li></ul></div>
               <div className="bg-blue-50 rounded-xl p-6 border border-blue-100"><div className="text-3xl mb-4">🏡</div><h3 className="text-xl font-bold text-gray-900 mb-3">Instalações Sanitárias</h3><p className="text-gray-600 mb-4">Casas de banho, cozinhas e esquentadores.</p><ul className="space-y-1 text-sm text-gray-500"><li>✓ Substituição de tubagens antigas</li><li>✓ Esquentadores e termoacumuladores</li><li>✓ Orçamento por escrito</li><li>✓ Garantia do fabricante nos equipamentos e peças</li></ul></div>
             </div>
           </div>
@@ -124,7 +124,7 @@ export default function Salzedas() {
               <div className="bg-blue-50 p-4 rounded-xl border border-blue-200">
                 <div className="flex items-center justify-between text-sm mb-2"><span className="text-gray-600">Distância da base</span><span className="font-bold text-blue-700">~85 km</span></div>
                 <div className="flex items-center justify-between text-sm mb-2"><span className="text-gray-600">Deslocação</span><span className="font-bold text-blue-700">30€</span></div>
-                <div className="flex items-center justify-between text-sm"><span className="text-gray-600">Disponibilidade</span><span className="font-bold text-blue-700">24h / 7 dias</span></div>
+                <div className="flex items-center justify-between text-sm"><span className="text-gray-600">Disponibilidade</span><span className="font-bold text-blue-700">24h/24, 7 dias por semana</span></div>
               </div>
             </div>
           </div></div>

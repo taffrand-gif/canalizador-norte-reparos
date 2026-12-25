@@ -634,7 +634,7 @@ const TorneiraAPingarComoReparar: React.FC = () => {
  <div className="flex items-start gap-3">
  <span className="text-2xl">✅</span>
  <div>
- <p className="font-bold">Atendimento 24h/7d/7 dias</p>
+ <p className="font-bold">Atendimento 24h/24/7 dias</p>
  <p className="text-sm text-white/80">Sempre disponíveis</p>
  </div>
  </div>

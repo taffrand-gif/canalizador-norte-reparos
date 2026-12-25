@@ -242,7 +242,7 @@ export default function FugaAguaEscondidaSinais() {
  <Droplets className="w-16 h-16 mx-auto mb-4 opacity-90" />
  <h3 className="text-2xl font-bold mb-4">Confirmou uma Fuga de Água?</h3>
  <p className="text-lg mb-6 opacity-90">
- Detetamos fugas com câmara térmica sem partir paredes. Sem compromisso.
+ Detetamos fugas com câmara térmica sem partir paredes. Orçamento por escrito.
  </p>
  <div className="flex flex-col sm:flex-row gap-4 justify-center">
  <a
@@ -335,7 +335,7 @@ export default function FugaAguaEscondidaSinais() {
  </a>
  </div>
  <p className="text-sm opacity-75">
- Disponível 24h/7 dias • Deteção sob orçamento
+ Disponível 24h/24, 7 dias por semana • Deteção sob orçamento
  </p>
  </div>
  </article>

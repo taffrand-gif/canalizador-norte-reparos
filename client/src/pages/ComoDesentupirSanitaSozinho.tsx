@@ -283,7 +283,7 @@ export default function ComoDesentupirSanitaSozinho() {
  <div className="mt-8 text-center">
  <p className="text-gray-600 mb-4">
  ✅ Atendimento 24h em Trás-os-Montes<br />
- ✅ Disponível 24h/7 dias<br />
+ ✅ Disponível 24h/24, 7 dias por semana<br />
  ✅ Orçamento por escrito antes de qualquer intervenção
  </p>
  <a

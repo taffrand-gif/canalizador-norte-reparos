@@ -393,7 +393,7 @@ export default function DesentupirSanitaMetodosEficazes() {
  <h3 className="text-3xl font-bold mb-4">Precisa de Ajuda Profissional?</h3>
  <p className="text-lg mb-6 opacity-90 max-w-2xl mx-auto">
  canalizadores com experiência em Bragança, Mirandela, Chaves e toda a região de Trás-os-Montes.
- Atendimento 24h/7d para urgências.
+ Atendimento 24h/24 para urgências.
  </p>
  <div className="flex flex-col sm:flex-row gap-4 justify-center mb-6">
  <a
@@ -412,7 +412,7 @@ export default function DesentupirSanitaMetodosEficazes() {
  </a>
  </div>
  <p className="text-sm opacity-75">
- Disponível 24h/7 dias garantida • Sem compromisso • Garantia no trabalho
+ Disponível 24h/24, 7 dias por semana • Orçamento por escrito • Garantia no trabalho
  </p>
  </div>
  </article>

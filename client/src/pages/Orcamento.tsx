@@ -6,8 +6,8 @@ export default function Orcamento() {
 
  useSEO({
  title: `Pedir estimativa indicativa | ${businessName}`,
- description: `Peça um sem compromisso e sem compromisso. Disponível 24h/7 dias e preços competitivos. Contacte-nos: ${phone}`,
- keywords: "sem compromisso, pedir orçamento, orçamento sem compromisso, preços competitivos"});
+ description: `Peça o seu orçamento por escrito. Disponível 24h/24, 7 dias por semana e preços competitivos. Contacte-nos: ${phone}`,
+ keywords: "orçamento por escrito, pedir orçamento, preços transparentes"});
  return (
  <div className="min-h-screen bg-gray-50">
  {/* Hero Section */}
@@ -18,7 +18,7 @@ export default function Orcamento() {
  Pedir Orçamento por Escrito
  </h1>
  <p className="text-xl sm:text-2xl mb-6">
- Disponível 24h/7 dias e sem compromisso
+ Atendimento 24h/24, 7 dias por semana. Orçamento por escrito.
  </p>
  <p className="text-lg opacity-90">
  Preencha o formulário abaixo e receberá um orçamento personalizado em poucas horas.
@@ -41,16 +41,16 @@ export default function Orcamento() {
  <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
  <div className="text-center">
  <div className="text-5xl mb-4">⚡</div>
- <h3 className="text-xl font-bold mb-2">Disponível 24h/7 dias</h3>
+ <h3 className="text-xl font-bold mb-2">Disponível 24h/24, 7 dias por semana</h3>
  <p className="text-gray-600">
  Orçamento enviado em poucas horas
  </p>
  </div>
  <div className="text-center">
  <div className="text-5xl mb-4">💰</div>
- <h3 className="text-xl font-bold mb-2">Sem Compromisso</h3>
+ <h3 className="text-xl font-bold mb-2">Orçamento por Escrito</h3>
  <p className="text-gray-600">
- Sem compromisso e transparente
+ Orçamento por escrito e transparente
  </p>
  </div>
  <div className="text-center">
@@ -70,7 +70,7 @@ export default function Orcamento() {
  <div className="max-w-3xl mx-auto text-center">
  <h2 className="text-3xl font-bold mb-4">Prefere Falar Connosco?</h2>
  <p className="text-xl text-gray-600 mb-8">
- Estamos disponíveis Atendimento 24h/7d, 7 dias por semana
+ Estamos disponíveis 24h/24, 7 dias por semana
  </p>
  <a
  href={`tel:${phone}`}

@@ -15,7 +15,7 @@ document.title = "Esquentador Avariado? Água Quente | Norte Reparos"
  meta.setAttribute('name', 'description');
  document.head.appendChild(meta);
  }
- meta.setAttribute('content', 'Esquentador avariado? Sem água quente? Arranjamos ou substituímos em algumas horas. Atendimento 24h/7d. Ligue +351 928 484 451.');
+ meta.setAttribute('content', 'Esquentador avariado? Sem água quente? Arranjamos ou substituímos em algumas horas. Atendimento 24h/24. Ligue +351 928 484 451.');
  }, []);
  const faqSchema = {
  "@context": "https://schema.org",
@@ -47,7 +47,7 @@ document.title = "Esquentador Avariado? Água Quente | Norte Reparos"
  painPoint="ESQUENTADOR AVARIADO"
  headline="Sem Água Quente? Chamenos Agora"
  subheadline="Sabemos o desconforto que sente. Banhos frios no inverno, louça por lavar, família a reclamar. Devolvemos o conforto hoje."
- urgencyText="Disponível 24h/7 dias"
+ urgencyText="Disponível 24h/24, 7 dias por semana"
  phone={ACTIVE_CONFIG.phone}
  whatsapp={ACTIVE_CONFIG.whatsappNumber}
  whatsappMessage="Olá! O meu esquentador avariou. Preciso de arranjo urgente!"
@@ -58,7 +58,7 @@ document.title = "Esquentador Avariado? Água Quente | Norte Reparos"
  <PainPointSection
  title="Sabemos o Desconforto Que Está a Passar"
  subtitle="Viver sem água quente não é apenas inconveniente. É desconforto diário e stress familiar."
- empathyStatement="Já reparámos milhares de esquentadores em Trás-os-Montes. Sabemos que precisa de água quente HOJE. Chegamos Disponível 24h/7 dias, arranjamos em algumas horas."
+ empathyStatement="Já reparámos milhares de esquentadores em Trás-os-Montes. Sabemos que precisa de água quente HOJE. Chegamos ao local. Atendimento 24h/24, 7 dias por semana; arranjamos em algumas horas."
  painPoints={[
  {
  icon: 'alert',

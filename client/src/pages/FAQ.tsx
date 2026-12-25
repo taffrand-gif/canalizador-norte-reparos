@@ -21,7 +21,7 @@ export default function FAQPage() {
  answer: "Tarifas TTC: dias úteis, 09h–18h, 70 €/h + 30 € de deslocação; noite (18h–09h), fins de semana e feriados, 100 €/h + 50 € de deslocação. A hora começada é devida. A disponibilidade da intervenção e a janela de deslocação são confirmadas por telefone."
  },
  {
- question: "Como funciona o sem compromisso?",
+ question: "Como funciona o orçamento por escrito?",
  answer: "Basta contactar-nos por telefone, WhatsApp ou formulário online. Com uma descrição e fotografias damos uma estimativa indicativa; no local (deslocação cobrada) apresentamos um orçamento detalhado e só avançamos com o trabalho após sua aprovação. Sem custos ocultos."
  },
  {
@@ -238,7 +238,7 @@ export default function FAQPage() {
  Ainda tem dúvidas? Fale connosco!
  </h3>
  <p className="mb-6 text-blue-100">
- Estamos disponíveis Atendimento 24h/7d para esclarecer todas as suas questões sobre canalização
+ Estamos disponíveis 24h/24 para esclarecer todas as suas questões sobre canalização
  </p>
  <div className="flex flex-col sm:flex-row gap-4 justify-center">
  <a
@@ -259,7 +259,7 @@ export default function FAQPage() {
  </a>
  </div>
  <p className="mt-6 text-sm text-blue-200">
- Disponível 24h/7 dias garantida durante o dia • Urgências Atendimento 24h/7d
+ Disponível 24h/24, 7 dias por semana durante o dia • Urgências 24h/24
  </p>
  </div>
  </div>
