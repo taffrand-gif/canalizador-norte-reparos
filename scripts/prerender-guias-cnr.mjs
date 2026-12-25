@@ -248,6 +248,22 @@ function extractAllJsonStringify(block) {
   return out;
 }
 
+// ====== Header BlogLayout (h1 statique) ======
+// BlogLayout (client/src/components/blog/BlogLayout.tsx) rend le H1 depuis la prop
+// title. L'extracteur statique ne voit que les children → les articles écrits avec
+// BlogLayout sortaient sans h1. On préfixe le header littéral identique au rendu React.
+function blogLayoutHeader(tsxContent) {
+  if (!tsxContent.includes('<BlogLayout')) return null;
+  const open = tsxContent.match(/<BlogLayout[^>]*>/);
+  if (!open) return null;
+  const title = open[0].match(/\stitle="([^"]+)"/);
+  const desc = open[0].match(/\sdescription="([^"]+)"/);
+  if (!title) return null;
+  return `<header class="bg-gradient-to-r from-blue-600 to-blue-800 text-white py-12"><div class="container mx-auto px-4"><h1 class="text-4xl md:text-5xl font-bold mb-4">${title[1]}</h1>`
+    + (desc ? `<p class="text-xl text-blue-100 max-w-3xl">${desc[1]}</p>` : '')
+    + '</div></header>';
+}
+
 // ====== Extracteur description fallback (pattern C, description souvent absente) ======
 // Stratégie : si la meta description manque, on extrait le premier paragraphe <p>...</p>
 // après le H1 (qui contient typiquement l'intro factuelle de la page). C'est du contenu
@@ -495,12 +511,16 @@ function processRoute(route) {
   }
 
   // Body
-  const bodyJsx = extractBody(tsxContent);
+  let bodyJsx = extractBody(tsxContent);
   if (!bodyJsx) {
     return {
       ...route, status: 'SKIP_NO_BODY', pattern,
       title, description,
     };
+  }
+  if (!/<h1[\s>]/.test(bodyJsx)) {
+    const hdr = blogLayoutHeader(tsxContent);
+    if (hdr) bodyJsx = hdr + '\n' + bodyJsx;
   }
   const bodyHtml = jsxToHtml(bodyJsx);
   // jsxToHtml only converts literal markup. Components (<Icon />, <Link>), expressions
