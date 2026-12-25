@@ -70,6 +70,8 @@ const ROUTES = [
   { slug: 'blog/poupar-agua-casa-dicas-praticas',         file: 'PouparAguaCasa.tsx',                       dir: 'blog', canonical: `${BASE_URL}/blog/poupar-agua-casa-dicas-praticas` },
   { slug: 'blog/problemas-canalizacao-inverno-solucoes',  file: 'ProblemasCanalizacaoInverno.tsx',          dir: 'blog', canonical: `${BASE_URL}/blog/problemas-canalizacao-inverno-solucoes` },
   { slug: 'blog/sifao-entupido-como-limpar',               file: 'SifaoEntupidoComoLimpar.tsx',              dir: 'blog', canonical: `${BASE_URL}/blog/sifao-entupido-como-limpar` },
+  { slug: 'blog/infiltracao-parede-origem', file: 'InfiltracaoParedeOrigem.tsx', dir: 'blog', canonical: `${BASE_URL}/blog/infiltracao-parede-origem` },
+  { slug: 'blog/esgoto-entupido-sinais', file: 'EsgotoEntupidoSinais.tsx', dir: 'blog', canonical: `${BASE_URL}/blog/esgoto-entupido-sinais` },
   { slug: 'blog/sistema-aquecimento-agua-melhor-opcao',   file: 'SistemaAquecimentoAgua.tsx',               dir: 'blog', canonical: `${BASE_URL}/blog/sistema-aquecimento-agua-melhor-opcao` },
 
   // --- Blog commercial-intent (R12 prix verrouillés) ---
