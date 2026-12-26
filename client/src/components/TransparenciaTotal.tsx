@@ -136,7 +136,7 @@ function TransparenciaTotal({ className = '' }: TransparenciaTotalProps) {
  </li>
  <li className="flex items-start gap-2">
  <span className="text-red-500">❌</span>
- <span>Não ter preços fixos (improvisa)</span>
+ <span>Não ter preços publicados (improvisa)</span>
  </li>
  </ul>
  </div>

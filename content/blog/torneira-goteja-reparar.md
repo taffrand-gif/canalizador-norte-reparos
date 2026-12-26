@@ -489,7 +489,7 @@ R: Trocar anilha €40-80, trocar cartucho €60-120, substituir torneira €100
 - ✅ Arranjar torneira que goteja €40-80
 - ✅ Trocar cartucho monocomando €60-120
 - ✅ Substituir torneira completa €100-300
-- ✅ Garantia 12 meses
+- ✅ garantia do fabricante
 - ✅ Serviço rápido e limpo
 
 💬 **WhatsApp:** [Clique para ajuda](https://wa.me/351928484451?text=Olá,%20tenho%20torneira%20que%20goteja)

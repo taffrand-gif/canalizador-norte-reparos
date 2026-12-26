@@ -35,7 +35,7 @@ function PriceTransparency() {
  items: [
  'Preço fixo ANTES de sair',
  'Orçamento por escrito A confirmar telefone',
- 'Garantia do serviço escrita',
+ 'A garantia dos equipamentos e peças é a do fabricante. escrita',
  'Sem surpresas garantido',
  'Preço = Preço combinado'
  ],

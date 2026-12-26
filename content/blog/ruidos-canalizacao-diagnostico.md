@@ -401,7 +401,7 @@ Use a tabela acima para identificar o tipo de ruído.
 - Amortecedores qualidade
 - Válvulas redutoras Honeywell
 - Fixações profissionais
-- Garantia 12 meses
+- garantia do fabricante
 
 ### Experiência Comprovada
 - 10+ anos experiência
@@ -409,7 +409,7 @@ Use a tabela acima para identificar o tipo de ruído.
 - 4.9/5 estrelas
 - Especialistas em casas antigas
 
-### Resposta Rápida
+### em resumo
 - **30-60 minutos** em Bragança, Mirandela, Macedo
 - 24h/7d incluindo feriados
 - Estimativa sem custo
@@ -428,7 +428,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 📞 **+351 928 484 451**
 💬 **[WhatsApp](https://wa.me/351928484451?text=Ruídos%20canalização%20diagnóstico)**
 
-**Resposta rápida garantida. Orçamento sem compromisso.**
+**em resumo garantida. Orçamento sem compromisso.**
 
 ---
 

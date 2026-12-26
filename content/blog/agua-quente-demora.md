@@ -411,7 +411,7 @@ Sim, alguns sistemas usam tubagem de água fria como retorno. Economiza instala�
 ✅ Soluções personalizadas (recirculação, isolamento, aquecedores) 
 ✅ Instalação profissional 
 ✅ Materiais de qualidade 
-✅ Garantia 1 ano no serviço 
+✅ garantia do fabricante no serviço
 ✅ Estimativa sem custo sem compromisso 
 ✅ Cobrimos Bragança, Mirandela, Trás-os-Montes e toda a região
 

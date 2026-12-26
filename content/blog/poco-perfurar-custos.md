@@ -507,7 +507,7 @@ keywords: ["poço perfurar", "furo água", "água própria", "custos poço", "Tr
 - Quadro elétrico certificado
 - Tubagem
 - Tratamento água
-- Garantia 12 meses
+- garantia do fabricante
 
 ### Consultoria Completa
 
@@ -549,7 +549,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 📞 **+351 928 484 451**
 💬 **[WhatsApp](https://wa.me/351928484451?text=Poço%20perfurar%20custos)**
 
-**Resposta rápida garantida. Análise viabilidade + orçamento sem compromisso.**
+**em resumo garantida. Análise viabilidade + orçamento sem compromisso.**
 
 ---
 

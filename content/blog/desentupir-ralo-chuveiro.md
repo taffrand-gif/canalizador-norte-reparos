@@ -319,7 +319,7 @@ O ralo do chuveiro entupido é um problema comum mas **facilmente resolvível** 
 ✅ Atendimento 24h/7d (urgências) 
 ✅ Estimativa sem custo sem compromisso 
 ✅ Técnico em sua casa em 30-45 minutos 
-✅ Garantia de 12 meses no serviço 
+✅ garantia do fabricante no serviço
 ✅ Cobrimos Bragança, Mirandela, Trás-os-Montes e toda a região
 
 **Não deixe o problema piorar!** Um entupimento simples hoje pode tornar-se numa arranjo cara amanhã. Contacte-nos já.

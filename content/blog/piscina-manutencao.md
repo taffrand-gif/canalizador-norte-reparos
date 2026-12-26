@@ -572,7 +572,7 @@ keywords: ["manutenção piscina", "água verde", "pH piscina", "cloro piscina",
 - Mensal: €120-200/visita
 - Época completa: €400-800/mês
 
-### Resposta Rápida
+### em resumo
 
 - **30-60 minutos** em Bragança, Mirandela, Macedo
 - Urgências prioritárias
@@ -593,7 +593,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 📞 **+351 928 484 451**
 💬 **[WhatsApp](https://wa.me/351928484451?text=Manutenção%20piscina)**
 
-**Resposta rápida garantida. Orçamento sem compromisso.**
+**em resumo garantida. Orçamento sem compromisso.**
 
 ---
 

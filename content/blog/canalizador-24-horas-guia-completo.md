@@ -340,7 +340,7 @@ Precisa de um canalizador urgente a qualquer hora? Este guia completo explica co
 
 **Receber:**
 - Fatura detalhada
-- Garantia 12 meses por escrito
+- garantia do fabricante por escrito
 - Contacto follow-up
 - Conselhos prevenção
 
@@ -427,7 +427,7 @@ Precisa de um canalizador urgente a qualquer hora? Este guia completo explica co
 **Raro (95% resolvido 1ª visita).** Se não resolver: não paga mão obra, apenas deslocação. Se precisar voltar com material especial: 2ª deslocação grátis.
 
 ### 7. Dão garantia em urgências?
-**Sim, mesma garantia.** 12 meses mão obra, garantia fabricante material. Urgência não reduz garantia.
+**Sim. A garantia dos equipamentos e peças é a do fabricante.** 12 meses mão obra, garantia fabricante material. A garantia dos equipamentos e peças é a do fabricante.
 
 ### 8. Preciso estar em casa?
 **Sim, ou alguém adulto.** Precisa aprovar orçamento, mostrar problema, pagar. Se não puder: deixar chaves vizinho (avisar antes).
@@ -479,11 +479,11 @@ Precisa de um canalizador urgente a qualquer hora? Este guia completo explica co
 **Ligue IMEDIATAMENTE: 928 484 451**
 
 ✅ Atendimento <3 toques
-✅ Resposta rápida garantida-90 minutos
+✅ em resumo garantida-90 minutos
 ✅ Atendimento 24h/7d/7 dias/365 dias
 ✅ Viatura equipada completa
 ✅ Orçamento antes arranjar
-✅ Garantia 12 meses
+✅ garantia do fabricante
 ✅ 95% resolvido 1ª visita
 
 **WhatsApp:** [Urgência AGORA](https://wa.me/351928484451?text=URGÊNCIA CANALIZAÇÃO! Preciso canalizador imediato)

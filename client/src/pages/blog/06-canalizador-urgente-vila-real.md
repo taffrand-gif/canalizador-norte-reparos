@@ -78,7 +78,7 @@ Investimos em tecnologia de ponta para resolver problemas sem danos colaterais:
 **Resposta:** Confirmamos a janela de chegada por telefone antes da deslocação; não publicamos promessas de minutos.
 
 ### Trabalham com materiais de qualidade?
-**Resposta:** Utilizamos apenas materiais certificados (marças como Viega, Geberit, Uponor) com garantia de 5 anos contra defeitos de fabrico.
+**Resposta:** Utilizamos apenas materiais certificados (marças como Viega, Geberit, Uponor) com garantia do fabricante contra defeitos de fabrico.
 
 ### Fazem serviços preventivos para evitar emergências?
 **Resposta:** Sim, oferecemos pacotes de manutenção preventiva que incluem inspeção por câmara e limpeza profissional, reduzindo em 80% o risco de emergências.

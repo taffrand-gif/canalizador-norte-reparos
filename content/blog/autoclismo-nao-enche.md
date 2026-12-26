@@ -13,7 +13,7 @@ priority: "HIGH DEMAND"
 
 **O autoclismo não enche ou demora muito tempo a encher?** Este é um problema comum mas irritante que geralmente tem solução simples. Neste guia completo, vou mostrar-lhe **as 6 causas principais** de autoclismos que não enchem e **como arranjar cada uma**.
 
-> ⚠️ **Precisa de ajuda profissional?** Picheleiro certificado em Bragança: **[928 484 451](tel:+351928484451)** — Arranjo rápida Atendimento prioritário, garantia incluída.
+> ⚠️ **Precisa de ajuda profissional?** Picheleiro certificado em Bragança: **[928 484 451](tel:+351928484451)** — Arranjo rápida Atendimento prioritário, A garantia dos equipamentos e peças é a do fabricante.
 
 ## 🔍 Como Funciona um Autoclismo?
 
@@ -269,7 +269,7 @@ Tubo flexível que liga a válvula de corte ao autoclismo está dobrado, esmagad
 | Arranjar fuga | €50-100 |
 | Urgência 24h | +€30-50 |
 
-> 💡 **Precisa de picheleiro?** Certificado em Bragança: **[928 484 451](tel:+351928484451)** — Arranjo rápida, peças em stock, garantia incluída.
+> 💡 **Precisa de picheleiro?** Certificado em Bragança: **[928 484 451](tel:+351928484451)** — Arranjo rápida, peças em stock, A garantia dos equipamentos e peças é a do fabricante.
 
 ## 🔍 Diagnóstico Rápido
 
@@ -389,7 +389,7 @@ Na maioria dos casos, autoclismo que não enche tem **solução fácil e barata*
 - Não tem ferramentas ou experiência
 - Problema persiste após tentativas DIY
 - Precisa substituir mecanismo completo
-- Quer garantia profissional
+- Quer A garantia dos equipamentos e peças é a do fabricante.
 
 **Manutenção:** Limpar filtro a cada 6 meses = evita 80% dos problemas.
 
@@ -403,7 +403,7 @@ Na maioria dos casos, autoclismo que não enche tem **solução fácil e barata*
 ✅ Arranjo rápida (30-45 minutos) 
 ✅ Peças de substituição em stock 
 ✅ Diagnóstico grátis 
-✅ Garantia 1 ano no serviço 
+✅ garantia do fabricante no serviço
 ✅ Preços transparentes 
 ✅ Técnico em sua casa em 30-45 minutos 
 ✅ Cobrimos Bragança, Mirandela, Trás-os-Montes e toda a região

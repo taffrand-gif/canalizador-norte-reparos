@@ -501,7 +501,7 @@ keywords: ["caldeira antiga", "trocar caldeira", "caldeira condensação", "bomb
 - Materiais qualidade
 - Teste completo
 - Profissional
-- Garantia 12 meses
+- garantia do fabricante
 
 ### Marcas Qualidade
 
@@ -509,7 +509,7 @@ keywords: ["caldeira antiga", "trocar caldeira", "caldeira condensação", "bomb
 - Junkers/Bosch
 - Saunier Duval
 - Ariston
-- Garantia 2-5 anos
+- garantia do fabricante
 
 ### Serviço Completo
 
@@ -533,7 +533,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 📞 **+351 928 484 451**
 💬 **[WhatsApp](https://wa.me/351928484451?text=Trocar%20caldeira)**
 
-**Resposta rápida garantida. Orçamento detalhado + cálculo poupança.**
+**em resumo garantida. Orçamento detalhado + cálculo poupança.**
 
 ---
 

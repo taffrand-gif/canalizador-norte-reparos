@@ -352,7 +352,7 @@ Teste: feche todas as torneiras e veja se o contador continua a rodar. Se sim, h
 - Preços tabelados por zona
 - Equipamento profissional (Ridgid, FLIR, endoscópios)
 - Fatura + relatório sempre
-- Garantia de 1 ano em todos os trabalhos
+- garantia do fabricante em todos os trabalhos
 
 ## Conclusão - Checklist final
 

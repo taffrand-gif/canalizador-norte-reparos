@@ -397,7 +397,7 @@ Não espere manutenção anual se:
 - Prioridade avarias
 - Descontos peças
 
-### Resposta Rápida
+### em resumo
 
 - **30-60 minutos** em Bragança, Mirandela, Macedo
 - 24h/7d incluindo feriados
@@ -417,7 +417,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 📞 **+351 928 484 451**
 💬 **[WhatsApp](https://wa.me/351928484451?text=Manutenção%20aquecimento%20central)**
 
-**Resposta rápida garantida. Agendamento flexível.**
+**em resumo garantida. Agendamento flexível.**
 
 ---
 

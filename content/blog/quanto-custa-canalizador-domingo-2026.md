@@ -164,7 +164,7 @@ Chamar um canalizador ao domingo custa mais por várias razões legítimas:
 ✅ Diagnóstico profissional
 ✅ Tempo de trabalho efetivo
 ✅ Conhecimento técnico com experiência
-✅ Garantia 12 meses no arranjo
+✅ garantia do fabricante no arranjo
 ✅ Limpeza após intervenção
 
 ### Deslocação Inclui:
@@ -196,7 +196,7 @@ Chamar um canalizador ao domingo custa mais por várias razões legítimas:
 **Sim, 365 dias/ano.** Feriados têm o mesmo preço que domingos (90€/h horário normal, 135€/h noturno).
 
 ### 6. Dão garantia nos arranjos ao domingo?
-**Sim, 12 meses.** Mesma garantia que dias úteis. Se problema voltar, arranjamos gratuitamente.
+**Sim, 12 meses.** A garantia dos equipamentos e peças é a do fabricante. que dias úteis. Se problema voltar, arranjamos gratuitamente.
 
 ### 7. Posso agendar para domingo de manhã?
 **Sim.** Pode ligar sábado à noite ou domingo de manhã cedo para agendar hora específica.
@@ -217,9 +217,9 @@ Chamar um canalizador ao domingo custa mais por várias razões legítimas:
 
 ✅ Atendimento imediato Atendimento 24h/7d
 ✅ Estimativa sem custo por telefone
-✅ Resposta rápida garantida-90 minutos
+✅ em resumo garantida-90 minutos
 ✅ Preços transparentes sem surpresas
-✅ Garantia 12 meses
+✅ garantia do fabricante
 
 **WhatsApp:** [Clique para enviar mensagem](https://wa.me/351928484451?text=Olá, preciso de canalizador urgente ao domingo)
 

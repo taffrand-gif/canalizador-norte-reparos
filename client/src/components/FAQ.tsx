@@ -30,14 +30,14 @@ function FAQ() {
  question: 'Como detetar uma fuga de água escondida?',
  answer: 'Sinais de fuga escondida: 1) Conta de água inexplicavelmente alta, 2) Manchas húmidas em paredes ou teto, 3) Cheiro a mofo persistente, 4) Som de água correndo quando tudo está fechado, 5) Medidor de água girando com tudo fechado. Para deteção profissional com câmera térmica, ligue 928 484 451.'},
  {
- question: 'Qual a garantia do trabalho de canalizador?',
+ question: 'Qual a A garantia dos equipamentos e peças é a do fabricante. de canalizador?',
  answer: 'Nos equipamentos e peças aplica-se a garantia do fabricante, de arranjos a instalações novas.'},
  {
  question: 'O que está incluído no serviço de canalizador?',
- answer: 'O serviço inclui: diagnóstico do problema, mão de obra especializada, materiais básicos (juntas, vedantes), limpeza após intervenção, garantia do trabalho realizado. Não incluído: peças de substituição caras (esquentadores, caldeiras), obras de alvenaria. Orçamento detalhado antes de iniciar.'},
+ answer: 'O serviço inclui: diagnóstico do problema, mão de obra especializada, materiais básicos (juntas, vedantes), limpeza após intervenção, A garantia dos equipamentos e peças é a do fabricante. Não incluído: peças de substituição caras (esquentadores, caldeiras), obras de alvenaria. Orçamento detalhado antes de iniciar.'},
  {
  question: 'Aceitam pagamento com cartão e MB WAY?',
- answer: 'Sim, aceitamos pagamento por multibanco, MB WAY, transferência bancária, e dinheiro. Pagamento apenas após conclusão do serviço e sua total satisfação. Fatura fornecida. Valores TTC, IVA incluído.'},
+ answer: 'Sim, aceitamos pagamento por Multibanco, MB WAY, transferência bancária, e dinheiro. Pagamento apenas após conclusão do serviço e sua total satisfação. Fatura fornecida. Valores TTC, IVA incluído.'},
  ], []);
  // Inject FAQPage Schema
  useEffect(() => {

@@ -7,7 +7,7 @@ category: "Guias"
 excerpt: "Guia completo escolher canalizador Bragança: critérios essenciais, red flags evitar, perguntas fazer, comparar orçamentos. Evite fraudes."
 image: "/images-optimized/blog/blog-escolher-canalizador.webp"
 metaTitle: "Melhores Canalizadores Bragança 2026 | Como Escolher"
-metaDescription: "Como escolher canalizador Bragança: certificação obrigatória, seguro RC, orçamento escrito, garantia 12 meses. 10 critérios essenciais. Ligue 928 484 451!"
+metaDescription: "Como escolher canalizador Bragança: certificação obrigatória, seguro RC, orçamento escrito, garantia do fabricante. 10 critérios essenciais. Ligue 928 484 451!"
 keywords: ["melhores canalizadores bragança", "como escolher canalizador", "canalizador com experiência", "canalizador confiável"]
 ---
 
@@ -91,7 +91,7 @@ Seguro que cobre danos causados durante trabalho (fugas, inundações, danos est
 **Pergunta fazer:**
 "Pode dar orçamento escrito detalhado antes começar?"
 
-### 4. Garantia Por Escrito ✅ ESSENCIAL
+### 4. a garantia dos equipamentos e peças é a do fabricante. ✅ ESSENCIAL
 
 **Mínimo aceitável:**
 - 12 meses mão obra
@@ -589,7 +589,7 @@ Não escolher automaticamente mais barato. Avaliar conjunto (qualidade + preço 
 - [ ] Certificação profissional verificada
 - [ ] Seguro RC válido verificado
 - [ ] Orçamento escrito detalhado recebido
-- [ ] Garantia por escrito confirmada
+- [ ] a garantia dos equipamentos e peças é a do fabricante. confirmada
 - [ ] Contrato assinado (se trabalho grande)
 
 ### Verificações ✅
@@ -670,7 +670,7 @@ Não escolher automaticamente mais barato. Avaliar conjunto (qualidade + preço 
 **Sim, mas com cuidado.** Negociar 5-10% ok. Mais que isso: risco qualidade. Melhor negociar condições (pagamento, prazos) que preço.
 
 ### 5. E se trabalho ficar mal feito?
-**Com garantia escrita:** Exigir refazer grátis. **Sem garantia:** Difícil recurso. Por isso garantia essencial.
+**Com a garantia dos equipamentos e peças é a do fabricante.:** Exigir refazer grátis. **Sem garantia:** Difícil recurso. Por isso garantia essencial.
 
 ### 6. Quanto tempo tenho decidir?
 **Orçamentos válidos 15-30 dias** geralmente. Não deixar pressionar, mas não demorar meses (preços mudam).
@@ -685,7 +685,7 @@ Não escolher automaticamente mais barato. Avaliar conjunto (qualidade + preço 
 ✅ Certificação profissional válida
 ✅ Seguro RC 500.000€
 ✅ Estimativa escrita detalhadao
-✅ Garantia 12 meses por escrito
+✅ garantia do fabricante por escrito
 ✅ 15+ anos experiência
 ✅ 100+ reviews positivas
 ✅ Preços transparentes

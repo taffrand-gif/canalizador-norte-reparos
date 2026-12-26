@@ -44,7 +44,7 @@ export default function Servicos() {
  'Arranjo sem quebra quando possível',
  'Substituição de torneiras e válvulas',
  'Correção de pressão na rede',
- 'Garantia na arranjo'
+ 'A garantia dos equipamentos e peças é a do fabricante.'
  ],
  image: '/images-optimized/services/service-desentupimentos.jpg',
  priceRange: 'A partir de €80'
@@ -186,7 +186,7 @@ export default function Servicos() {
  answer: "Utilizamos deteção acústica, câmara endoscópica, detetor de humidade e, quando pertinente, fluoresceína com luz UV. A intervenção é definida após o diagnóstico, conforme a localização e a situação operacional."
  },
  {
- question: "Oferecem garantia nos serviços?",
+ question: "Oferecem A garantia dos equipamentos e peças é a do fabricante.?",
  answer: "Sim. Nos equipamentos e peças aplica-se a garantia do fabricante."
  },
  {

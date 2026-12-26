@@ -468,7 +468,7 @@ Instalar uma banheira é um **investimento em conforto e valorização do imóve
 - Picheleiros certificados com 20 anos de experiência
 - Instalação profissional (nivelamento perfeito)
 - Teste completo de fugas
-- Garantia de 1 ano no trabalho
+- garantia do fabricante no trabalho
 - Orçamento transparente sem surpresas
 
 **Transforme a sua casa de banho. Instalação profissional garante durabilidade e sem fugas.**

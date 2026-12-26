@@ -421,10 +421,9 @@ keywords: ["certificação gás", "certificado gás", "instalação gás", "cana
 
 - Estimativa sem custo
 - Sem surpresas
-- Garantia trabalhos
 - Pagamento após certificado
 
-### Resposta Rápida
+### em resumo
 
 - **30-60 minutos** em Bragança, Mirandela, Macedo
 - Serviço expresso disponível
@@ -444,7 +443,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 📞 **+351 928 484 451**
 💬 **[WhatsApp](https://wa.me/351928484451?text=Certificação%20gás%20orçamento)**
 
-**Resposta rápida garantida. Orçamento sem compromisso.**
+**em resumo garantida. Orçamento sem compromisso.**
 
 ---
 

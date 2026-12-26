@@ -300,7 +300,7 @@ Canalizador usa **manómetro digital** que mede:
 - Não fazemos "remendos"
 - Resolvemos a causa raiz
 - Materiais de qualidade
-- Garantia 12 meses
+- garantia do fabricante
 
 ### Especialização em Grupos Hidropressores
 - Instalação 200+ sistemas
@@ -308,7 +308,7 @@ Canalizador usa **manómetro digital** que mede:
 - Dimensionamento correto
 - Manutenção e assistência
 
-### Resposta Rápida
+### em resumo
 - **30-60 minutos** em Bragança, Mirandela, Macedo
 - 24h/7d incluindo feriados
 - Estimativa sem custo

@@ -13,7 +13,7 @@ priority: "HIGH DEMAND"
 
 **A torneira da cozinha está a pingar, partida ou desatualizada?** Substituir uma torneira de cozinha é um trabalho relativamente simples que pode fazer sozinho ou com ajuda profissional. Neste guia completo, vou mostrar-lhe **como substituir torneira de cozinha em 8 passos**, com todos os detalhes sobre tipos, custos e ferramentas necessárias.
 
-> ⚠️ **Precisa de ajuda profissional?** Picheleiro certificado em Bragança: **[928 484 451](tel:+351928484451)** — Instalação rápida em 30-45 minutos, garantia incluída.
+> ⚠️ **Precisa de ajuda profissional?** Picheleiro certificado em Bragança: **[928 484 451](tel:+351928484451)** — Instalação rápida em 30-45 minutos, A garantia dos equipamentos e peças é a do fabricante.
 
 ## 🔍 Tipos de Torneiras de Cozinha
 
@@ -280,7 +280,7 @@ priority: "HIGH DEMAND"
 **Desvantagens:**
 ❌ Demora mais tempo 
 ❌ Risco de erros (fugas) 
-❌ Sem garantia profissional
+❌ Sem A garantia dos equipamentos e peças é a do fabricante.
 
 ### Opção Profissional
 
@@ -297,13 +297,13 @@ priority: "HIGH DEMAND"
 **Incluído no serviço profissional:**
 ✅ Mão de obra especializada 
 ✅ Materiais de qualidade (opcional) 
-✅ Garantia 1-2 anos 
+✅ garantia do fabricante
 ✅ Limpeza após trabalho 
 ✅ Teste completo de funcionamento
 
 **Tempo de instalação:** 30-45 minutos
 
-> 💡 **Quer instalação profissional?** Picheleiro em Bragança: **[928 484 451](tel:+351928484451)** — Estimativa sem custo, garantia incluída.
+> 💡 **Quer instalação profissional?** Picheleiro em Bragança: **[928 484 451](tel:+351928484451)** — Estimativa sem custo, A garantia dos equipamentos e peças é a do fabricante.
 
 ## ⚠️ Problemas Comuns e Soluções
 
@@ -452,7 +452,7 @@ Substituir uma torneira de cozinha é um trabalho **relativamente simples** que 
 💬 **WhatsApp: [Clique aqui](https://wa.me/351928484451?text=Olá%2C%20preciso%20de%20substituir%20a%20torneira%20da%20cozinha.%20Pode%20ajudar%3F)**
 
 ✅ Instalação rápida (30-45 minutos) 
-✅ Garantia 1-2 anos no serviço 
+✅ garantia do fabricante no serviço
 ✅ Fornecemos torneiras de qualidade 
 ✅ Estimativa sem custo sem compromisso 
 ✅ Técnico em sua casa em 30-45 minutos 

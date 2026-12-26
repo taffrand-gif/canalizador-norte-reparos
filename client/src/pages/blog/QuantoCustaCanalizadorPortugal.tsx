@@ -23,7 +23,7 @@ const QuantoCustaCanalizadorPortugal: React.FC = () => {
  {"@type":"Question","name":'Devo pedir orçamento antes de chamar canalizador?',"acceptedAnswer":{"@type":"Answer","text":'Sim, sempre. O orçamento deve incluir: descrição detalhada do trabalho, custo de mão de obra, custo de materiais especificados, prazo de execução, garantia oferecida e forma de pagamento. Nunca aceite orçamento apenas verbal.'}},
  {"@type":"Question","name":'Os materiais estão incluídos no preço do canalizador?',"acceptedAnswer":{"@type":"Answer","text":'Normalmente não. Existem 3 modelos: preço separado (mão de obra + materiais à parte, mais comum); tudo incluído (preço único com materiais); cliente compra materiais e o canalizador cobra só mão de obra. Esclareça sempre o que está incluído no orçamento.'}},
  {"@type":"Question","name":'Quanto custa desentupir uma sanita em Portugal?',"acceptedAnswer":{"@type":"Answer","text":'O desentupimento é sob orçamento por escrito antes de qualquer intervenção: deslocação 30 € e 70 €/h em dias úteis (9h–18h); 50 € e 100 €/h à noite, fins de semana e feriados.'}},
- {"@type":"Question","name":'O canalizador dá garantia do trabalho?',"acceptedAnswer":{"@type":"Answer","text":'Peça orçamento por escrito e fatura com NIF; nos equipamentos e peças aplica-se a garantia do fabricante.'}},
+ {"@type":"Question","name":'O canalizador dá A garantia dos equipamentos e peças é a do fabricante.?',"acceptedAnswer":{"@type":"Answer","text":'Peça orçamento por escrito e fatura com NIF; nos equipamentos e peças aplica-se a garantia do fabricante.'}},
  {"@type":"Question","name":'Quanto custa reparar uma fuga de água com canalizador?',"acceptedAnswer":{"@type":"Answer","text":'Depende da localização e gravidade: cada caso é orçamentado por escrito antes de qualquer intervenção (deslocação 30 € e 70 €/h em dias úteis, 9h–18h; 50 € e 100 €/h à noite, fins de semana e feriados).'}}
  ]
  }) }}
@@ -625,9 +625,9 @@ const QuantoCustaCanalizadorPortugal: React.FC = () => {
  Equipamentos novos podem ter garantia do fabricante.
  </p>
  <ul className="text-gray-600 text-sm space-y-1">
- <li>• Esquentadores: 2-5 anos garantia</li>
+ <li>• Esquentadores: garantia do fabricante (2-5 anos)</li>
  <li>• Torneiras de marca: 2-10 anos</li>
- <li>• Autoclismos: 2-5 anos</li>
+ <li>• Autoclismos: garantia do fabricante (2-5 anos)</li>
  </ul>
  </div>
  <div className="bg-white p-6 rounded-xl border-2 border-gray-200 hover:border-green-500 transition-colors">
@@ -854,7 +854,7 @@ const QuantoCustaCanalizadorPortugal: React.FC = () => {
  </ul>
  </div>
  <div className="bg-gray-50 p-6 rounded-xl">
- <h3 className="font-bold text-gray-900 mb-3">Canalizador dá garantia do trabalho?</h3>
+ <h3 className="font-bold text-gray-900 mb-3">Canalizador dá A garantia dos equipamentos e peças é a do fabricante.?</h3>
  <p className="text-gray-700 mb-2">
  Nos equipamentos e peças aplica-se a garantia do fabricante. Pergunte antes da intervenção o que está coberto.
  </p>

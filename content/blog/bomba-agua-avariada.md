@@ -427,8 +427,8 @@ keywords: ["bomba água avariada", "bomba poço", "sem água", "picheleiro urgen
 
 - Orçamento antes começar
 - Sem surpresas
-- Garantia 1 ano arranjos
-- Garantia 12 meses bombas novas
+- garantia do fabricante arranjos
+- garantia do fabricante bombas novas
 
 ## 🌍 Cobertura
 
@@ -446,7 +446,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 📞 **+351 928 484 451**
 💬 **[WhatsApp Urgente](https://wa.me/351928484451?text=Bomba%20água%20avariada%20URGENTE)**
 
-**Sem água = Emergência. Resposta rápida garantida. Chegada 30-60 minutos.**
+**Sem água = Emergência. em resumo garantida. Chegada 30-60 minutos.**
 
 ---
 
@@ -472,6 +472,6 @@ Atendemos **86 cidades** em Trás-os-Montes:
 
 ---
 
-**Sem água = Emergência. Picheleiro urgente 24h. Resposta rápida garantida-60 minutos.**
+**Sem água = Emergência. Picheleiro urgente 24h. em resumo garantida-60 minutos.**
 
 📞 +351 928 484 451 | 💬 WhatsApp 24h | 🌐 canalizador-norte-reparos.pt

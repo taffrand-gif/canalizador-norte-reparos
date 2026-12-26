@@ -341,7 +341,7 @@ keywords: ["entupimento grave", "desentupir canalização", "canalizador urgente
 ### Preços Transparentes
 - Orçamento antes de começar
 - Sem surpresas
-- Garantia 12 meses
+- garantia do fabricante
 
 ### Limpeza Garantida
 - Proteção do espaço
@@ -362,7 +362,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 📞 **+351 928 484 451**
 💬 **[WhatsApp Urgente](https://wa.me/351928484451?text=Entupimento%20grave%20urgente)**
 
-**Resposta rápida garantida. Chegada em 30-60 minutos.**
+**em resumo garantida. Chegada em 30-60 minutos.**
 
 ---
 

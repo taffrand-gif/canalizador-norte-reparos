@@ -407,9 +407,9 @@ keywords: ["contador água disparado", "conta água alta", "fuga água escondida
 - Arranjo
 - Teste contador (apoio)
 - Reclamação empresa (apoio)
-- Garantia 1 ano
+- garantia do fabricante
 
-### Resposta Rápida
+### em resumo
 
 - **30-60 minutos** em Bragança, Mirandela, Macedo
 - 24h/7d incluindo feriados
@@ -430,7 +430,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 📞 **+351 928 484 451**
 💬 **[WhatsApp](https://wa.me/351928484451?text=Contador%20água%20disparado)**
 
-**Resposta rápida garantida. Câmara térmica disponível. Chegada 30-60 minutos.**
+**em resumo garantida. Câmara térmica disponível. Chegada 30-60 minutos.**
 
 ---
 

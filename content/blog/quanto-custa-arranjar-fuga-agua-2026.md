@@ -433,17 +433,17 @@ Fuga de água pode custar sob orçamento (vedante torneira) até 500€+ (rotura
 **Económico:**
 - Marcas genéricas
 - Qualidade aceitável
-- Garantia 1-2 anos
+- garantia do fabricante
 
 **Médio:**
 - Marcas conhecidas (Roca, Sanindusa)
 - Boa qualidade
-- Garantia 3-5 anos
+- garantia do fabricante
 
 **Premium:**
 - Marcas top (Grohe, Hansgrohe)
 - Qualidade superior
-- Garantia 5-10 anos
+- garantia do fabricante
 - Preço +50-100%
 
 ## Quando Chamar Canalizador vs DIY
@@ -591,8 +591,8 @@ Fuga de água pode custar sob orçamento (vedante torneira) até 500€+ (rotura
 ✅ Estimativa sem custo por telefone
 ✅ Diagnóstico profissional
 ✅ Preços transparentes sem surpresas
-✅ Resposta rápida garantida-90 minutos
-✅ Garantia 12 meses
+✅ em resumo garantida-90 minutos
+✅ garantia do fabricante
 ✅ Atendimento 24h/7d urgências
 
 **WhatsApp:** [Orçamento fuga água](https://wa.me/351928484451?text=Preciso orçamento arranjar fuga água)

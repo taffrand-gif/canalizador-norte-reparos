@@ -98,7 +98,7 @@ export default function TransparencePrix() {
  },
  {
  question: "Posso pagar em prestações?",
- answer: "Para intervenções acima de 200€, aceitamos pagamento em 2x sem juros (50% no início, 50% no final). Para projetos acima de 500€ (ex: casa de banho completa), podemos negociar planos de pagamento personalizados. Aceitamos multibanco, MB WAY, transferência e dinheiro."
+ answer: "Para intervenções acima de 200€, aceitamos pagamento em 2x sem juros (50% no início, 50% no final). Para projetos acima de 500€ (ex: casa de banho completa), podemos negociar planos de pagamento personalizados. Aceitamos Multibanco, MB WAY, transferência e dinheiro."
  },
  {
  question: "A deslocação está incluída no preço?",
@@ -110,7 +110,7 @@ export default function TransparencePrix() {
  },
  {
  question: "Porque devo escolher-vos em vez de um canalizador mais barato?",
- answer: "Porque valorizamos a sua segurança e paz de espírito. Um canalizador barato pode: usar materiais de baixa qualidade que falham rapidamente, não ter seguro (se causar danos por infiltração, o problema é seu), não ter equipamento adequado (desentupimentos 'à sorte'), desaparecer quando há problemas. Nós somos uma empresa estabelecida há 15 anos, com clientes em Trás-os-Montes, seguro de responsabilidade civil, e garantia real. O barato sai caro."
+ answer: "Porque valorizamos a sua segurança e paz de espírito. Um canalizador barato pode: usar materiais de baixa qualidade que falham rapidamente, não ter seguro (se causar danos por infiltração, o problema é seu), não ter equipamento adequado (desentupimentos 'à sorte'), desaparecer quando há problemas. Nós somos uma empresa estabelecida há 15 anos, com clientes em Trás-os-Montes, seguro de responsabilidade civil, e A garantia dos equipamentos e peças é a do fabricante. O barato sai caro."
  }
  ];
  return (
@@ -144,7 +144,7 @@ export default function TransparencePrix() {
  <div className="flex flex-wrap justify-center gap-4 mb-12">
  <div className="flex items-center gap-2 bg-white/10 px-6 py-3 rounded-lg backdrop-blur-sm">
  <Check className="w-5 h-5 text-green-400" />
- <span className="font-semibold">Preços Fixos</span>
+ <span className="font-semibold">preços publicados</span>
  </div>
  <div className="flex items-center gap-2 bg-white/10 px-6 py-3 rounded-lg backdrop-blur-sm">
  <Check className="w-5 h-5 text-green-400" />

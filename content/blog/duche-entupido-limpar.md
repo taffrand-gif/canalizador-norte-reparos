@@ -415,7 +415,7 @@ R: Use apenas como último recurso. Nunca misture produtos. Ventile bem. Prefira
 - ✅ Atendimento 24h/7d (urgências)
 - ✅ Técnico chega em 30-60 minutos
 - ✅ Estimativa sem custo sem compromisso
-- ✅ Garantia 12 meses em todos os serviços
+- ✅ garantia do fabricante em todos os serviços
 - ✅ Equipamento profissional (mola elétrica, alta pressão)
 
 💬 **WhatsApp:** [Clique para falar connosco](https://wa.me/351928484451?text=Olá,%20tenho%20o%20duche%20entupido%20e%20preciso%20de%20ajuda)

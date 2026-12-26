@@ -395,7 +395,7 @@ keywords: ["instalação gás", "certificação gás", "normas gás", "seguranç
 - Materiais qualidade
 - Teste estanquidade
 - Profissional
-- Garantia 12 meses
+- garantia do fabricante
 
 ### Todas as Situações
 
@@ -434,7 +434,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 📞 **+351 928 484 451**
 💬 **[WhatsApp](https://wa.me/351928484451?text=Instalação%20gás%20certificada)**
 
-**Resposta rápida garantida. Orçamento + certificação garantida.**
+**em resumo garantida. Orçamento + certificação garantida.**
 
 ---
 

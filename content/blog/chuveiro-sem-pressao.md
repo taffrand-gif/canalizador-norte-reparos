@@ -396,7 +396,7 @@ keywords: ["chuveiro sem pressão", "duche fraco", "aumentar pressão chuveiro",
 - Não fazemos "remendos"
 - Resolvemos causa raiz
 - Materiais qualidade
-- Garantia 12 meses
+- garantia do fabricante
 
 ### Especialização Grupos Hidropressores
 
@@ -412,7 +412,7 @@ keywords: ["chuveiro sem pressão", "duche fraco", "aumentar pressão chuveiro",
 - 4.9/5 estrelas (500+ avaliações)
 - Conhecimento casas antigas
 
-### Resposta Rápida
+### em resumo
 
 - **30-60 minutos** em Bragança, Mirandela, Macedo
 - 24h/7d incluindo feriados
@@ -432,7 +432,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 📞 **+351 928 484 451**
 💬 **[WhatsApp](https://wa.me/351928484451?text=Chuveiro%20sem%20pressão%20diagnóstico)**
 
-**Resposta rápida garantida. Orçamento sem compromisso.**
+**em resumo garantida. Orçamento sem compromisso.**
 
 ---
 
