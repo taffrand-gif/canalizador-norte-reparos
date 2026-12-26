@@ -432,7 +432,7 @@ Mudar canalização antiga custa entre 2.500€ (T1) e 8.500€+ (T4+) em 2026. 
 **2. Documentação (15 min)**
 - Certificado instalação
 - Termo responsabilidade
-- Garantia por escrito
+- a garantia dos equipamentos e peças é a do fabricante.
 - Fatura
 
 **3. Instruções (15 min)**
@@ -627,7 +627,7 @@ Mudar canalização antiga custa entre 2.500€ (T1) e 8.500€+ (T4+) em 2026. 
 ✅ Visita técnica incluída
 ✅ Materiais certificados
 ✅ Equipa experiente
-✅ Garantia 12 meses
+✅ garantia do fabricante
 ✅ Certificação incluída
 ✅ Pagamento faseado disponível
 

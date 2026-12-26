@@ -330,7 +330,7 @@ Pressão muito alta (>4 bar) não é apenas incómoda - **danifica torneiras, ca
 ### Durabilidade
 
 **Vida útil aumenta:**
-- Torneiras: 5 anos → 15 anos
+- Torneiras: garantia do fabricante (5 anos) → 15 anos
 - Válvulas: 3 anos → 10 anos
 - Mangueiras: 2 anos → 8 anos
 - Esquentador: 8 anos → 12 anos
@@ -388,7 +388,7 @@ Pressão muito alta (>4 bar) não é apenas incómoda - **danifica torneiras, ca
 ✅ Instalação de redutores de pressão 
 ✅ Regulação de bombas pressurizadoras 
 ✅ Estimativa sem custo sem compromisso 
-✅ Garantia 12 meses 
+✅ garantia do fabricante
 
 **📞 Ligue Agora:** [928 484 451](tel:+351928484451) 
 **💬 WhatsApp:** [Clique aqui](https://wa.me/351928484451?text=Olá%2C%20tenho%20pressão%20de%20água%20muito%20alta%20e%20preciso%20de%20ajuda!) 

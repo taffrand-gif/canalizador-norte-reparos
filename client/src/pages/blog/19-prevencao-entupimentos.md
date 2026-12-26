@@ -10,7 +10,7 @@ tags: ['prevenção entupimentos', 'dicas', 'práticas', 'canalizações', 'manu
 
 # Prevenção Entupimentos - Dicas Práticas e Eficazes
 
-**Problemas com prevenção entupimentos em Trás-os-Montes?** Neste guia completo para 2026, apresentamos soluções profissionais, preços atualizados e processos otimizados para a região. Com 💧 **Canalizador Profissional**, tem garantia de qualidade e Disponível 24h/7 dias.
+**Problemas com prevenção entupimentos em Trás-os-Montes?** Neste guia completo para 2026, apresentamos soluções profissionais, preços atualizados e processos otimizados para a região. Com 💧 **Canalizador Profissional**, tem A garantia dos equipamentos e peças é a do fabricante. e Disponível 24h/7 dias.
 
 ## Dicas Práticas para Prevenir Entupimentos
 
@@ -83,7 +83,7 @@ Investir em serviços profissionais de prevenção entupimentos não é apenas u
 - **WhatsApp:** [Enviar mensagem](https://wa.me/351928484451)
 - **Email:** descreva o problema para análise preliminar
 
-**estimativa sem custo no local. Resposta em 1h para emergências. Garantia de 12-36 meses conforme serviço.**
+**estimativa sem custo no local. Resposta em 1h para emergências. garantia do fabricante conforme serviço.**
 
 ---
 

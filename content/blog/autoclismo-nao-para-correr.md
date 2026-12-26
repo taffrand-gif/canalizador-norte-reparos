@@ -354,7 +354,7 @@ keywords: ["autoclismo não para", "autoclismo corre", "arranjar autoclismo", "p
 
 - Orçamento antes de começar
 - Sem surpresas
-- Garantia 1 ano
+- garantia do fabricante
 
 ### Experiência Comprovada
 
@@ -366,7 +366,7 @@ keywords: ["autoclismo não para", "autoclismo corre", "arranjar autoclismo", "p
 
 - Autoclismos dupla descarga
 - Instalação profissional
-- Garantia 12 meses
+- garantia do fabricante
 - Poupança água garantida
 
 ## 🌍 Cobertura
@@ -383,7 +383,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 📞 **+351 928 484 451**
 💬 **[WhatsApp](https://wa.me/351928484451?text=Autoclismo%20não%20para%20correr)**
 
-**Resposta rápida garantida. Sem compromisso.**
+**em resumo garantida. Sem compromisso.**
 
 ---
 

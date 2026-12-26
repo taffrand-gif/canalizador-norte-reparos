@@ -13,7 +13,7 @@ priority: "HIGH DEMAND"
 
 **Comprou uma máquina de lavar loiça e quer instalar?** A instalação requer ligações de água, esgoto e eletricidade. Neste guia completo, vou mostrar-lhe **como instalar em 8 passos**, requisitos necessários, custos e erros comuns a evitar.
 
-> ⚠️ **Precisa de instalação profissional?** Picheleiro + eletricista em Bragança: **[928 484 451](tel:+351928484451)** — Instalação completa em 2-3 horas, garantia incluída.
+> ⚠️ **Precisa de instalação profissional?** Picheleiro + eletricista em Bragança: **[928 484 451](tel:+351928484451)** — Instalação completa em 2-3 horas, A garantia dos equipamentos e peças é a do fabricante.
 
 ## 🔍 Requisitos Antes de Instalar
 
@@ -262,7 +262,7 @@ priority: "HIGH DEMAND"
 **Desvantagens:**
 ❌ Demora mais tempo 
 ❌ Risco de fugas (se mal feito) 
-❌ Sem garantia profissional
+❌ Sem A garantia dos equipamentos e peças é a do fabricante.
 
 ### Opção Profissional
 
@@ -282,12 +282,12 @@ priority: "HIGH DEMAND"
 ✅ Nivelamento 
 ✅ Teste completo 
 ✅ Materiais necessários 
-✅ Garantia 1 ano 
+✅ garantia do fabricante
 ✅ Limpeza após trabalho
 
 **Tempo de instalação:** 1,5-3 horas
 
-> 💡 **Quer instalação profissional?** Picheleiro em Bragança: **[928 484 451](tel:+351928484451)** — Instalação completa, garantia incluída.
+> 💡 **Quer instalação profissional?** Picheleiro em Bragança: **[928 484 451](tel:+351928484451)** — Instalação completa, A garantia dos equipamentos e peças é a do fabricante.
 
 ## ⚠️ Erros Comuns a Evitar
 
@@ -444,7 +444,7 @@ Instalar máquina de lavar loiça é **relativamente simples** se ligações est
 ✅ Instalação de torneiras e sifões se necessário 
 ✅ Nivelamento profissional 
 ✅ Primeiro ciclo de teste 
-✅ Garantia 1 ano no serviço 
+✅ garantia do fabricante no serviço
 ✅ Materiais incluídos 
 ✅ Técnico em sua casa em 30-45 minutos 
 ✅ Cobrimos Bragança, Mirandela, Trás-os-Montes e toda a região

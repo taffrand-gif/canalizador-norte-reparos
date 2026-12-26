@@ -231,7 +231,7 @@ export default function Desentupimentos() {
  },
  {
  question: "Quanto tempo demora um desentupimento?",
- answer: "Na maioria dos casos, resolvemos em 1-2 horas. Situações complexas podem demorar até 4 horas. Em casos urgentes, garantimos resposta prioritária mediante confirmação."
+ answer: "Na maioria dos casos, resolvemos em 1-2 horas. Situações complexas podem demorar até 4 horas. Em casos urgentes, A janela de chegada é confirmada por telefone e depende da situação operacional."
  },
  {
  question: "O equipamento de alta pressão danifica os canos?",

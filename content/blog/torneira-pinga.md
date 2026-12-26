@@ -13,7 +13,7 @@ priority: "HIGH DEMAND"
 
 **A torneira está a pingar constantemente?** Uma torneira que pinga pode desperdiçar **30-50 litros de água por dia** (€10-15/mês na conta da água). Neste guia completo, vou mostrar-lhe **as 5 causas principais** de torneiras que pingam e **como arranjar cada uma facilmente**.
 
-> ⚠️ **Torneira pinga muito?** Picheleiro certificado em Bragança: **[928 484 451](tel:+351928484451)** — Arranjo rápida Atendimento prioritário, garantia incluída.
+> ⚠️ **Torneira pinga muito?** Picheleiro certificado em Bragança: **[928 484 451](tel:+351928484451)** — Arranjo rápida Atendimento prioritário, A garantia dos equipamentos e peças é a do fabricante.
 
 ## 🔍 Tipos de Torneiras e Como Funcionam
 
@@ -331,7 +331,7 @@ Se descalcificação não resolver, substitua (ver Causa 1 ou 2).
 | Substituir torneira completa | €130-350 |
 | Urgência 24h | +€30-50 |
 
-> 💡 **Torneira pinga muito?** Picheleiro em Bragança: **[928 484 451](tel:+351928484451)** — Arranjo rápida, peças em stock, garantia incluída.
+> 💡 **Torneira pinga muito?** Picheleiro em Bragança: **[928 484 451](tel:+351928484451)** — Arranjo rápida, peças em stock, A garantia dos equipamentos e peças é a do fabricante.
 
 ## 💧 Quanto Desperdiça uma Torneira Que Pinga?
 
@@ -455,7 +455,7 @@ Torneira que pinga é **problema simples de resolver** na maioria dos casos:
 - Não consegue identificar o tipo de torneira
 - Não tem ferramentas adequadas
 - Arranjo DIY não resolveu
-- Quer garantia profissional
+- Quer A garantia dos equipamentos e peças é a do fabricante.
 - Precisa substituir torneira completa
 
 ### 🚨 Torneira Pinga? Arranjo Rápida em Trás-os-Montes
@@ -468,7 +468,7 @@ Torneira que pinga é **problema simples de resolver** na maioria dos casos:
 ✅ Arranjo rápida (30 minutos) 
 ✅ Peças de substituição em stock 
 ✅ Diagnóstico grátis 
-✅ Garantia 1 ano no serviço 
+✅ garantia do fabricante no serviço
 ✅ Preços transparentes 
 ✅ Técnico em sua casa em 30-45 minutos 
 ✅ Cobrimos Bragança, Mirandela, Trás-os-Montes e toda a região

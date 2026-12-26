@@ -456,14 +456,14 @@ keywords: ["canalização velha", "substituir canos", "renovar canalização", "
 - PEX certificado
 - PPR marca
 - Ligações qualidade
-- Garantia 5 anos material
+- garantia do fabricante material
 
 ### Instalação Certificada
 
 - Picheleiros certificados
 - Teste pressão obrigatório
 - Certificado instalação
-- Garantia 12 meses mão obra
+- garantia do fabricante mão obra
 
 ### Mínimo Transtorno
 
@@ -493,7 +493,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 📞 **+351 928 484 451**
 💬 **[WhatsApp](https://wa.me/351928484451?text=Substituir%20canalização)**
 
-**Resposta rápida garantida. Orçamento detalhado sem compromisso.**
+**em resumo garantida. Orçamento detalhado sem compromisso.**
 
 ---
 
@@ -515,7 +515,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 **Sim** se >30 anos. Evita: fugas €200-600 cada, água contaminada, avarias constantes, danos casa. Valoriza 3-5%. Tranquilidade 50 anos. ROI positivo.
 
 ### Posso renovar só parte?
-**Sim**, mas não recomendado. Resto continua velho, vai avariar. Se renovar, fazer completo. Investimento único, resolve tudo, garantia total.
+**Sim**, mas não recomendado. Resto continua velho, vai avariar. Se renovar, fazer completo. Investimento único, resolve tudo, A garantia dos equipamentos e peças é a do fabricante.
 
 ---
 

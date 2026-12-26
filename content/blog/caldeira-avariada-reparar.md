@@ -342,7 +342,7 @@ Caldeira aquece água que circula pelos radiadores (aquecimento central) e/ou fo
 **Vantagens caldeira nova:**
 - Economia 30% no gás
 - Mais segura
-- Garantia 2-5 anos
+- garantia do fabricante
 - Eficiência classe A
 
 ## Como Purgar Radiadores (DIY)
@@ -504,7 +504,7 @@ R: Diagnóstico €60-120, manutenção €80-150, arranjos €80-350. Urgente 2
 - ✅ técnico com experiência gás chega em 30-60 minutos
 - ✅ Manutenção anual obrigatória €80-150
 - ✅ Arranjos todas as marcas
-- ✅ Garantia 12 meses
+- ✅ garantia do fabricante
 - ✅ Certificado de manutenção incluído
 
 💬 **WhatsApp:** [Emergência caldeira](https://wa.me/351928484451?text=URGENTE:%20Caldeira%20avariada,%20sem%20aquecimento!)

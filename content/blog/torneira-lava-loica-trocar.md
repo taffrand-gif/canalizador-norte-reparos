@@ -130,7 +130,7 @@ priority: "HIGH DEMAND"
 
 **Certificação:**
 - Verifique marcação CE
-- Garantia mínima 2 anos
+- A garantia dos equipamentos e peças é a do fabricante.
 - Marcas: Grohe, Hansgrohe, Roca, Bristan
 
 ### Orçamento Recomendado:
@@ -476,7 +476,7 @@ R: Instalação €80-150 (normal) ou €150-250 (urgente). Fornecimento + insta
 📞 **Ligue Agora: 928 484 451**
 - ✅ Instalação de torneira €80-150
 - ✅ Fornecimento + instalação €130-350
-- ✅ Garantia 12 meses
+- ✅ garantia do fabricante
 - ✅ Trabalho limpo e profissional
 - ✅ Aconselhamento na escolha da torneira
 
@@ -488,4 +488,4 @@ R: Instalação €80-150 (normal) ou €150-250 (urgente). Fornecimento + insta
 
 ---
 
-**Faça você mesmo e poupe, ou chame profissional para garantia total!**
+**Faça você mesmo e poupe, ou chame profissional para A garantia dos equipamentos e peças é a do fabricante.!**

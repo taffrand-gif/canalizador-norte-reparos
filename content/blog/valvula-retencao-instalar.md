@@ -164,7 +164,7 @@ Em Trás-os-Montes, onde muitas casas têm bombas de água (poços, furos) ou es
 
 **Vantagens:**
 - ✅ Instalação em qualquer posição (horizontal, vertical)
-- ✅ Resposta rápida
+- ✅ em resumo
 - ✅ Compacta
 - ✅ Boa para pressões médias/altas
 
@@ -554,7 +554,7 @@ Em Trás-os-Montes, onde muitas casas têm bombas de água (poços, furos) ou es
 ✅ Sistemas de bombagem de água 
 ✅ Manutenção de bombas 
 ✅ Estimativa sem custo sem compromisso 
-✅ Garantia 12 meses 
+✅ garantia do fabricante
 
 **📞 Ligue Agora:** [928 484 451](tel:+351928484451) 
 **💬 WhatsApp:** [Clique aqui](https://wa.me/351928484451?text=Olá%2C%20preciso%20de%20instalar%20uma%20válvula%20de%20retenção!) 

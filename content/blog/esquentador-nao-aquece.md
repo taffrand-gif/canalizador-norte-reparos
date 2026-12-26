@@ -192,7 +192,7 @@ A boa notícia? **60% dos problemas de esquentador** têm solução simples que 
 **Solução:** **SUBSTITUIR esquentador**
 
 **Custo:** €300-800 (esquentador novo + instalação) 
-**Benefício:** Eficiência energética +30%, segurança, garantia 2-5 anos
+**Benefício:** Eficiência energética +30%, segurança, garantia do fabricante
 
 ---
 

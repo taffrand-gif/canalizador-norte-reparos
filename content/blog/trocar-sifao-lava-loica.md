@@ -520,7 +520,7 @@ Trocar o sifão do lava-loiça é uma das **arranjos mais simples** que pode faz
 
 **Ligue JÁ: [928 484 451](tel:+351928484451)**
 
-**Picheleiro certificado • Intervenção rápida • Estimativa sem custo • Garantia de qualidade**
+**Picheleiro certificado • Intervenção rápida • Estimativa sem custo • A garantia dos equipamentos e peças é a do fabricante.**
 
 ---
 

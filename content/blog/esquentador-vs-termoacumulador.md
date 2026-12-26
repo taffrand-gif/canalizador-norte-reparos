@@ -383,7 +383,7 @@ keywords: ["esquentador", "termoacumulador", "água quente", "gás vs elétrico"
 - eletricistas com experiência
 - Materiais qualidade
 - Experiência profissional
-- Garantia 12 meses
+- garantia do fabricante
 
 ### Manutenção
 
@@ -414,7 +414,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 📞 **+351 928 484 451**
 💬 **[WhatsApp](https://wa.me/351928484451?text=Esquentador%20vs%20termoacumulador)**
 
-**Resposta rápida garantida. Recomendação personalizada + orçamento.**
+**em resumo garantida. Recomendação personalizada + orçamento.**
 
 ---
 

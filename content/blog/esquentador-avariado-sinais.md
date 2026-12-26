@@ -240,7 +240,7 @@ keywords: ["esquentador avariado", "esquentador não aquece", "canalizador urgen
 - Peças originais em stock
 - Fichas eletrotécnicas assinadas por técnico Profissional
 
-### Resposta Rápida
+### em resumo
 - **30-60 minutos** em Bragança, Mirandela, Macedo
 - 24h/7d incluindo feriados
 - Emergências são prioridade
@@ -248,7 +248,7 @@ keywords: ["esquentador avariado", "esquentador não aquece", "canalizador urgen
 ### Preços Transparentes
 - Orçamento antes de começar
 - Sem surpresas
-- Garantia 12 meses
+- garantia do fabricante
 
 ### Equipamento Profissional
 - Analisador combustão
@@ -270,7 +270,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 📞 **+351 928 484 451**
 💬 **[WhatsApp Urgente](https://wa.me/351928484451?text=Esquentador%20avariado%20urgente)**
 
-**Resposta rápida garantida. Chegada em 30-60 minutos.**
+**em resumo garantida. Chegada em 30-60 minutos.**
 
 ---
 

@@ -334,7 +334,7 @@ const ComoDesentupirCanalizacaoSozinho: React.FC = () => {
  <div>
  <p className="font-bold text-cyan-900 mb-2">🛡️ Garantia</p>
  <ul className="text-cyan-800 space-y-1 text-sm">
- <li>• Serviço garantido 12 meses</li>
+
  <li>• Certificado profissional</li>
  <li>• Seguro responsabilidade civil</li>
  </ul>

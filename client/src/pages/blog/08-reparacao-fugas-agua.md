@@ -157,7 +157,7 @@ tags: [arranjo fugas, água, técnicas, profissional, fugas]
 **Resposta:** O diagnóstico pode demorar 2-4 horas e a arranjo 4-8 horas. Casos complexos podem exigir 1-2 dias.
 
 ### A arranjo é garantida?
-**Resposta:** Sim, oferecemos garantia de 24 meses para arranjos básicas e 36-60 meses para intervenções completas com substituição de materiais.
+**Resposta:** Sim, oferecemos garantia do fabricante para arranjos básicas e 36-60 meses para intervenções completas com substituição de materiais.
 
 ### Preciso de quebrar paredes?
 **Resposta:** Em 70% dos casos conseguimos arranjar sem quebrar, usando técnicas de acesso mínimo. Só quebramos como último recurso.
@@ -176,7 +176,7 @@ Uma fuga de água mal arranjada ou ignorada pode custar **10-20 vezes mais** a l
 - **WhatsApp:** [Enviar fotos da fuga](https://wa.me/351928484451)
 - **Online:** Descreva os sintomas para orientação preliminar
 
-**Diagnóstico com georadar: €150 (normal €250). Garantia de 24 meses em todas as arranjos.**
+**Diagnóstico com georadar: €150 (normal €250). garantia do fabricante em todas as arranjos.**
 
 ---
 

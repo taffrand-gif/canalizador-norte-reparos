@@ -66,7 +66,7 @@ export default function FAQPage() {
  },
  {
  question: "Quais métodos de pagamento aceitam?",
- answer: "Aceitamos dinheiro, multibanco, transferência bancária, MB WAY e cheque. Para serviços superiores a 500€, podemos acordar pagamento faseado. Emitimos fatura-recibo com IVA à taxa legal."
+ answer: "Aceitamos dinheiro, Multibanco, transferência bancária, MB WAY e cheque. Para serviços superiores a 500€, podemos acordar pagamento faseado. Emitimos fatura-recibo com IVA à taxa legal."
  },
  {
  question: "Fazem manutenção preventiva de canalização?",

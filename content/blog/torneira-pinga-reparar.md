@@ -336,7 +336,7 @@ keywords: ["torneira pinga", "arranjar torneira", "junta torneira", "picheleiro"
 **Investir**:
 - Marcas fiáveis (Grohe, Hansgrohe, Roca)
 - Cartucho cerâmico
-- Garantia 5-10 anos
+- garantia do fabricante
 - **Duram mais**
 
 **Custo**: €50-200 (vs €20-50 básicas)
@@ -376,7 +376,7 @@ keywords: ["torneira pinga", "arranjar torneira", "junta torneira", "picheleiro"
 - Diagnóstico imediato
 - Peças stock (juntas, cartuchos)
 - Arranjo 15-30 minutos
-- Garantia 12 meses
+- garantia do fabricante
 
 ### Todas Marcas
 
@@ -399,7 +399,7 @@ keywords: ["torneira pinga", "arranjar torneira", "junta torneira", "picheleiro"
 - Casas antigas
 - Soluções adaptadas
 
-### Resposta Rápida
+### em resumo
 
 - **30-60 minutos** em Bragança, Mirandela, Macedo
 - 24h/7d incluindo feriados
@@ -420,7 +420,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 📞 **+351 928 484 451**
 💬 **[WhatsApp](https://wa.me/351928484451?text=Torneira%20pinga)**
 
-**Resposta rápida garantida. Arranjo rápida e garantida.**
+**em resumo garantida. Arranjo rápida e garantida.**
 
 ---
 

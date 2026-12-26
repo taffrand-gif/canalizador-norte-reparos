@@ -399,7 +399,7 @@ keywords: ["infiltrações parede", "humidade parede", "bolor parede", "pichelei
 - Resolvemos causa raiz
 - Não tapamos problema
 - Materiais adequados
-- Garantia 12 meses
+- garantia do fabricante
 
 ### Experiência Casas Antigas
 
@@ -415,7 +415,7 @@ keywords: ["infiltrações parede", "humidade parede", "bolor parede", "pichelei
 - Tratamento parede
 - Acabamento final
 
-### Resposta Rápida
+### em resumo
 
 - **30-60 minutos** em Bragança, Mirandela, Macedo
 - 24h/7d incluindo feriados
@@ -435,7 +435,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 📞 **+351 928 484 451**
 💬 **[WhatsApp](https://wa.me/351928484451?text=Infiltração%20parede%20ajuda)**
 
-**Resposta rápida garantida. Câmara térmica disponível.**
+**em resumo garantida. Câmara térmica disponível.**
 
 ---
 

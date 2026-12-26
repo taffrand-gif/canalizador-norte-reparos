@@ -514,7 +514,7 @@ const CanalizacaoComMauCheiro: React.FC = () => {
  <li>Limpeza com máquina alta pressão</li>
  <li>Reparação de canos rachados</li>
  <li>Instalação/reparação de ventilação</li>
- <li>Garantia do trabalho realizado</li>
+ <li>A garantia dos equipamentos e peças é a do fabricante.</li>
  </ul>
  <div className="bg-yellow-50 p-4 rounded-lg">
  <p className="text-yellow-900 text-sm">
@@ -740,7 +740,7 @@ const CanalizacaoComMauCheiro: React.FC = () => {
  <ul className="text-cyan-800 space-y-2">
  <li>• Diagnóstico preciso com equipamento especializado</li>
  <li>• Solução definitiva (não temporária</li>
- <li>• Garantia do trabalho realizado</li>
+ <li>• A garantia dos equipamentos e peças é a do fabricante.</li>
  <li>• Previne agravamento do problema</li>
  </ul>
  <ul className="text-cyan-800 space-y-2">

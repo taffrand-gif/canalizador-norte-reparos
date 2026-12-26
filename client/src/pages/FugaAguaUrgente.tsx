@@ -181,7 +181,7 @@ export default function FugaAguaUrgente() {
  a: 'Sim! Usamos câmaras térmicas, detetores acústicos e equipamento de inspeção CCTV para encontrar fugas escondidas em paredes, tetos e chão sem destruir tudo.'
  },
  {
- q: 'Dão garantia na arranjo?',
+ q: 'Dão A garantia dos equipamentos e peças é a do fabricante.?',
  a: 'Sim! Todas as arranjos têm Garantia do fabricante nos equipamentos e peças. % satisfação ou .'
  }
  ].map((item, i) => (

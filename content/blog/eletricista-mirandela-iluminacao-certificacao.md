@@ -20,11 +20,11 @@ Uma das melhores melhorias que pode fazer é trocar todas as lâmpadas halógena
 
 ## Certificação para venda ou arrendamento
 
-Se vai colocar a sua casa em Mirandela no mercado de arrendamento, é obrigatório ter certificado de eficiência energética. E se fizer obras elétricas, vai precisar de certificado de exploração. Emitimos ambos — preços fixos, documentação entregue em 48h.
+Se vai colocar a sua casa em Mirandela no mercado de arrendamento, é obrigatório ter certificado de eficiência energética. E se fizer obras elétricas, vai precisar de certificado de exploração. Emitimos ambos — preços publicados, documentação entregue em 48h.
 
 ## Cobertura e preços
 
-Mirandela fica na nossa Zona 1, com deslocação a 25€ e hora a 80€. Estamos lá Atendimento prioritário. Para emergências, Resposta rápida garantida.
+Mirandela fica na nossa Zona 1, com deslocação a 25€ e hora a 80€. Estamos lá Atendimento prioritário. Para emergências, em resumo garantida.
 
 
 
@@ -32,4 +32,4 @@ Mirandela fica na nossa Zona 1, com deslocação a 25€ e hora a 80€. Estamos
 
 **Norte Reparos** — Serviço profissional no distrito de Bragança. Atendimento 24h, 7 dias por semana. Orçamentos por telefone ou WhatsApp: **+351 932 321 892**
 
-Servimos Mirandela e todas as freguesias envolventes. Ligue já — Resposta rápida garantida.
+Servimos Mirandela e todas as freguesias envolventes. Ligue já — em resumo garantida.

@@ -479,7 +479,7 @@ keywords: ["isolamento térmico", "poupar energia", "isolamento casa", "eficiên
 - Equipas especializadas
 - Materiais certificados
 - Instalação profissional
-- Garantia 5 anos
+- garantia do fabricante
 - Certificado energético após
 
 ### Serviço Completo
@@ -490,7 +490,7 @@ keywords: ["isolamento térmico", "poupar energia", "isolamento casa", "eficiên
 - Certificado energético depois
 - Candidatura incentivos
 
-### Resposta Rápida
+### em resumo
 
 - **30-60 minutos** em Bragança, Mirandela, Macedo
 - Orçamento 24-48h
@@ -511,7 +511,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 📞 **+351 928 484 451**
 💬 **[WhatsApp](https://wa.me/351928484451?text=Isolamento%20térmico)**
 
-**Resposta rápida garantida. Orçamento detalhado sem compromisso.**
+**em resumo garantida. Orçamento detalhado sem compromisso.**
 
 ---
 

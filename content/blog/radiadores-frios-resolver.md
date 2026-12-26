@@ -469,7 +469,7 @@ R: Purgar radiadores €60-100, substituir bomba €250-550, limpeza química �
 - ✅ Limpeza química sistema €150-300
 - ✅ Equilibrar sistema €80-150
 - ✅ Manutenção caldeira €80-150
-- ✅ Garantia 12 meses
+- ✅ garantia do fabricante
 
 💬 **WhatsApp:** [Emergência aquecimento](https://wa.me/351928484451?text=URGENTE:%20Radiadores%20frios,%20sem%20aquecimento!)
 

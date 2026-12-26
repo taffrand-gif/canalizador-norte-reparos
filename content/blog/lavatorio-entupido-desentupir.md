@@ -462,7 +462,7 @@ R: Desentupir €60-100 (normal) ou €100-150 (urgente). Alta pressão €120-2
 - ✅ Desentupir lavatório €60-100
 - ✅ Limpeza alta pressão €120-250
 - ✅ Substituir sifão €60-120
-- ✅ Garantia 12 meses
+- ✅ garantia do fabricante
 - ✅ Serviço rápido e limpo
 
 💬 **WhatsApp:** [Clique para ajuda](https://wa.me/351928484451?text=Olá,%20tenho%20lavatório%20entupido)

@@ -436,7 +436,7 @@ Mau cheiro no ralo tem **causas identificáveis e soluções eficazes**:
 ✅ Solução definitiva (não provisória) 
 ✅ Limpeza profunda de sifões e tubagem 
 ✅ Instalação de ventilação se necessário 
-✅ Garantia 1 ano no serviço 
+✅ garantia do fabricante no serviço
 ✅ Técnico em sua casa em 30-45 minutos 
 ✅ Cobrimos Bragança, Mirandela, Trás-os-Montes e toda a região
 

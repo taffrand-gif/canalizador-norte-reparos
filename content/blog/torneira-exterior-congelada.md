@@ -409,7 +409,7 @@ priority: "SEASONAL"
 ✅ Instalação torneiras anti-congelamento 
 ✅ Isolamento profissional de canos 
 ✅ Estimativa sem custo sem compromisso 
-✅ Garantia 12 meses 
+✅ garantia do fabricante
 
 **📞 Ligue Agora:** [928 484 451](tel:+351928484451) 
 **💬 WhatsApp:** [Clique aqui](https://wa.me/351928484451?text=Olá%2C%20preciso%20de%20ajuda%20com%20torneira%20congelada!) 

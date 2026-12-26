@@ -389,7 +389,7 @@ keywords: ["fossa séptica", "manutenção fossa", "esvaziar fossa", "picheleiro
 - Conhece solos região
 - Soluções adaptadas
 
-### Resposta Rápida
+### em resumo
 
 - **30-60 minutos** em Bragança, Mirandela, Macedo
 - 24h/7d incluindo feriados
@@ -412,7 +412,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 📞 **+351 928 484 451**
 💬 **[WhatsApp](https://wa.me/351928484451?text=Esvaziar%20fossa%20séptica)**
 
-**Resposta rápida garantida. Serviço rápido e profissional.**
+**em resumo garantida. Serviço rápido e profissional.**
 
 ---
 

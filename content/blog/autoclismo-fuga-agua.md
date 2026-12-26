@@ -527,7 +527,7 @@ R: Arranjar fuga €40-80, substituir mecanismo €60-120, instalar autoclismo n
 - ✅ Arranjar fuga autoclismo €40-80
 - ✅ Substituir mecanismo completo €60-120
 - ✅ Instalar autoclismo novo €150-350
-- ✅ Garantia 12 meses
+- ✅ garantia do fabricante
 - ✅ Serviço rápido e limpo
 
 💬 **WhatsApp:** [Clique para orçamento](https://wa.me/351928484451?text=Olá,%20tenho%20fuga%20no%20autoclismo)
@@ -538,4 +538,4 @@ R: Arranjar fuga €40-80, substituir mecanismo €60-120, instalar autoclismo n
 
 ---
 
-**Faça DIY e poupe €40-80, ou chame profissional para garantia total!**
+**Faça DIY e poupe €40-80, ou chame profissional para A garantia dos equipamentos e peças é a do fabricante.!**

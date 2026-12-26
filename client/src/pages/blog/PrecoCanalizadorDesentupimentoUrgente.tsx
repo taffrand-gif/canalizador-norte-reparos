@@ -69,7 +69,7 @@ export default function PrecoCanalizadorDesentupimentoUrgente() {
                 "name": "Como funciona o pagamento?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Após o trabalho, a nossa equipa emite fatura com NIF (multibanco, MBWAY, numerário ou transferência). Só se cobra depois do trabalho estar feito e o orçamento aprovado — nunca se cobra sinal adiantado."
+                  "text": "Após o trabalho, a nossa equipa emite fatura com NIF (Multibanco, MB Way, numerário ou transferência). Só se cobra depois do trabalho estar feito e o orçamento aprovado — nunca se cobra sinal adiantado."
                 }
               },
               {
@@ -207,7 +207,7 @@ export default function PrecoCanalizadorDesentupimentoUrgente() {
               <p className="text-gray-700">Dias úteis (9h–18h): mão de obra 70 €/hora e deslocação 30 €. Noite (18h–9h), fins de semana e feriados: 100 €/hora e deslocação 50 €.</p>
             </div>
             <div>
-              <h3 className="font-bold text-gray-900 mb-2 text-xl">Há garantia do trabalho?</h3>
+              <h3 className="font-bold text-gray-900 mb-2 text-xl">Há A garantia dos equipamentos e peças é a do fabricante.?</h3>
               <p className="text-gray-700">Nos equipamentos e peças aplica-se a garantia do fabricante. Se o problema voltar, ligue-nos: orçamento por escrito antes de qualquer intervenção.</p>
             </div>
             <div>

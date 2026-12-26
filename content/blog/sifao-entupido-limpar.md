@@ -366,13 +366,12 @@ keywords: ["sifão entupido", "limpar sifão", "mau cheiro lavatório", "água n
 - Equipamento especializado
 - Limpeza completa tubagem
 - Inspeção CCTV (se necessário)
-- Garantia trabalho
 
 ### Substituição Sifões
 
 - Sifões qualidade (PVC, anti-odor)
 - Instalação profissional
-- Garantia 12 meses
+- garantia do fabricante
 - Preços transparentes
 
 ### Experiência Comprovada
@@ -381,7 +380,7 @@ keywords: ["sifão entupido", "limpar sifão", "mau cheiro lavatório", "água n
 - 1000+ sifões limpos/substituídos
 - 4.9/5 estrelas (500+ avaliações)
 
-### Resposta Rápida
+### em resumo
 
 - **30-60 minutos** em Bragança, Mirandela, Macedo
 - 24h/7d incluindo feriados
@@ -401,7 +400,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 📞 **+351 928 484 451**
 💬 **[WhatsApp](https://wa.me/351928484451?text=Sifão%20entupido%20ajuda)**
 
-**Resposta rápida garantida. Sem compromisso.**
+**em resumo garantida. Sem compromisso.**
 
 ---
 

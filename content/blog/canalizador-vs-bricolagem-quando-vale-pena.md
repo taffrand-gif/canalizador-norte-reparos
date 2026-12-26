@@ -454,7 +454,7 @@ Nem tudo precisa canalizador, mas alguns trabalhos DIY saem muito caros. Este gu
 - Esquentador: Risco vida, obrigatório certificação ❌
 - Renovação: Risco 5000€+ refazer, precisa projeto ❌
 
-**Vantagem adicional:** Garantia 12 meses, trabalho certificado
+**Vantagem adicional:** garantia do fabricante, trabalho certificado
 
 ## Ferramentas Básicas DIY Canalização
 
@@ -638,7 +638,7 @@ Se fizer 3+ reparações/ano, kit paga-se.
 ✅ Estimativa sem custo
 ✅ Conselho se DIY viável
 ✅ Reparação profissional se necessário
-✅ Garantia 12 meses
+✅ garantia do fabricante
 ✅ Preços justos
 ✅ Atendimento 24h/7d urgências
 

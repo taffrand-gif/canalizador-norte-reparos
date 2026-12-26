@@ -451,7 +451,7 @@ O **sifão** é aquele tubo em forma de "U" ou "S" debaixo do lavatório, banhei
 **Norte Reparos** - Picheleiro Certificado em Trás-os-Montes 
 ✅ Diagnóstico grátis por telefone 
 ✅ Orçamento sem compromisso 
-✅ Garantia até 2 anos 
+✅ A garantia dos equipamentos e peças é a do fabricante.
 ✅ Serviço 24h para emergências 
 
 **📞 Ligue Agora:** [928 484 451](tel:+351928484451) 

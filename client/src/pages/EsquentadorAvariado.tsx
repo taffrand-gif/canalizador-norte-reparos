@@ -153,7 +153,7 @@ document.title = "Esquentador Avariado? Água Quente | Norte Reparos"
  <li>✓ Membrana</li>
  <li>✓ Termostato</li>
  <li>✓ Válvulas</li>
- <li>✓ Garantia do serviço</li>
+ <li>✓ A garantia dos equipamentos e peças é a do fabricante.</li>
  </ul>
  </div>
  <div className="bg-orange-50 p-8 rounded-xl border-2 border-orange-200 text-center">
@@ -163,7 +163,7 @@ document.title = "Esquentador Avariado? Água Quente | Norte Reparos"
  <li>✓ Esquentador novo</li>
  <li>✓ Instalação completa</li>
  <li>✓ Remoção do antigo</li>
- <li>✓ Garantia do serviço</li>
+ <li>✓ A garantia dos equipamentos e peças é a do fabricante.</li>
  </ul>
  </div>
  </div>

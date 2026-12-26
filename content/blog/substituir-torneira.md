@@ -485,10 +485,10 @@ Neste guia completo, vamos explicar **como escolher a torneira adequada**, insta
 - ❌ Tubagem antiga (precisa adaptar)
 - ❌ Acesso muito difícil
 - ❌ Não se sente confortável
-- ❌ Quer garantia profissional
+- ❌ Quer A garantia dos equipamentos e peças é a do fabricante.
 
 **Vantagens:**
-- Garantia (1-2 anos)
+- A garantia dos equipamentos e peças é a do fabricante.
 - Rapidez (30-60 minutos)
 - Sem risco de danos
 - Resolve problemas imprevistos
@@ -545,7 +545,7 @@ Substituir uma torneira é uma tarefa **acessível para DIY** se tiver ferrament
 - Instalação de registos
 - Adaptação de tubagem
 - Arranjo de danos
-- Garantia de 1 ano
+- garantia do fabricante
 
 **Cobertura:**
 - Bragança e arredores (30 minutos)
@@ -559,7 +559,7 @@ Substituir uma torneira é uma tarefa **acessível para DIY** se tiver ferrament
 - Instalação rápida (30-60 minutos)
 - Teste completo de fugas
 - Limpeza após trabalho
-- Garantia de 1 ano no trabalho
+- garantia do fabricante no trabalho
 - Orçamento transparente sem surpresas
 
 **Renove com confiança. Instalação profissional garante durabilidade e sem fugas.**

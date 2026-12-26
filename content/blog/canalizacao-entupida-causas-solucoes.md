@@ -710,10 +710,10 @@ Canalização entupida é um dos problemas mais comuns em casa. Este guia comple
 **Ligue agora: 928 484 451**
 
 ✅ Atendimento imediato 24h
-✅ Resposta rápida garantida-90 minutos
+✅ em resumo garantida-90 minutos
 ✅ Equipamento completo (mola elétrica, câmara)
 ✅ Orçamento antes começar
-✅ Garantia 12 meses
+✅ garantia do fabricante
 ✅ Limpeza após intervenção
 
 **WhatsApp:** [Desentupir urgente](https://wa.me/351928484451?text=Preciso desentupir urgente!)

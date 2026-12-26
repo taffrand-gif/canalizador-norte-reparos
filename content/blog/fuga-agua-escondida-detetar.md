@@ -111,7 +111,7 @@ Para fugas em canalização enterrada:
 - 4.9/5 estrelas (500+ avaliações)
 - Fichas eletrotécnicas assinadas por técnico Profissional
 
-### Resposta Rápida
+### em resumo
 - **30-60 minutos** em Bragança, Mirandela, Macedo
 - 24h/7d incluindo feriados
 - Estimativa sem custo
@@ -136,7 +136,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 💬 **[WhatsApp Urgente](https://wa.me/351928484451?text=Preciso%20detetar%20fuga%20água%20escondida)**
 
 ### Estimativa sem custo
-Resposta rápida garantida. Sem compromisso.
+em resumo garantida. Sem compromisso.
 
 ---
 

@@ -455,7 +455,7 @@ Pressão de água baixa tem **múltiplas causas**, desde simples (filtro entupid
 ✅ Soluções definitivas (não provisórias) 
 ✅ Instalação de bombas pressurizadoras 
 ✅ Deteção de fugas com equipamento profissional 
-✅ Garantia 1 ano no serviço 
+✅ garantia do fabricante no serviço
 ✅ Estimativa sem custo sem compromisso 
 ✅ Cobrimos Bragança, Mirandela, Trás-os-Montes e toda a região
 
