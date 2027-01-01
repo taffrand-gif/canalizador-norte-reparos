@@ -6,25 +6,41 @@ on:
   pull_request:
     branches: [ main ]
 
+permissions:
+  contents: read
+
 jobs:
   build:
     runs-on: ubuntu-latest
-    
+    timeout-minutes: 25
+
     steps:
     - uses: actions/checkout@v4
 
-    - uses: actions/setup-node@v4
+    - name: Setup Node.js
+      uses: actions/setup-node@v4
       with:
         node-version: '20'
-
-    - run: node --version
-    - run: npm --version
+        cache: 'npm'
 
     - name: Install dependencies
-      run: npm install --legacy-peer-deps 2>&1 | tail -10
+      run: npm ci --legacy-peer-deps
+
+    # Served static pages (client/public): script balance, no text left in <head>,
+    # no empty <h1>, every JSON parses. Known issues: scripts/ci/static-baseline.json.
+    - name: Static guard
+      run: npm run ci:static
+
+    # tsc --noEmit + eslint (client/src, shared). Ceiling per file|code in
+    # scripts/ci/quality-baseline.json: known debt passes, any new error fails.
+    - name: Quality gate (types + lint)
+      run: npm run ci:quality
+
+    - name: Unit tests
+      run: npm test
 
     - name: Build
-      run: npm run build 2>&1 | tail -5
+      run: npm run build
 
     # P0 leaks (base, distance, radius, JSON-LD coordinates) in the build output, JS bundles included.
     - name: P0 leak guard (dist/public)
