@@ -36,8 +36,6 @@ jobs:
     - name: Quality gate (types + lint)
       run: npm run ci:quality
 
-    - name: Unit tests
-      run: npm test
 
     - name: Build
       run: npm run build

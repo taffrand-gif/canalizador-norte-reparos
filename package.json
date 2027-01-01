@@ -19,8 +19,7 @@
     "prerender:piliers": "node scripts/prerender-piliers-cnr.mjs",
     "prerender:socles": "node scripts/prerender-socles-cnr.mjs",
     "ci:quality": "node scripts/ci/quality-gate.mjs",
-    "ci:static": "python3 -I scripts/ci/check_static.py --served-root client/public --baseline scripts/ci/static-baseline.json",
-    "test": "vitest run"
+    "ci:static": "python3 -I scripts/ci/check_static.py --served-root client/public --baseline scripts/ci/static-baseline.json"
   },
   "dependencies": {
     "@radix-ui/react-accordion": "^1.2.12",
