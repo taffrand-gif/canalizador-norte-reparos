@@ -57,4 +57,6 @@ b.innerHTML='<div style="flex:1;min-width:220px"><strong>Cookies e análise de u
 document.body.appendChild(b);['#rgpd-accept-cnr','#rgpd-reject-cnr'].forEach(function(sel,i){var x=b.querySelector(sel);x.style.cssText='background:#1E5F8C;color:#fff;border:0;padding:10px 18px;border-radius:6px;font-weight:700;cursor:pointer';x.addEventListener('click',function(){var v=i?'denied':'granted';try{localStorage.setItem(KEY,v)}catch(e){}update(v);b.remove()})})})();
 </script>
 
+
+<script data-ga4-fix="20270101-loader">(function(){var K="rgpd-consent-cnr-v1",ID="G-VWSWFQB71H";function ld(){if(window.__ga4Loaded)return;window.__ga4Loaded=1;var g=document.createElement('script');g.async=true;g.onload=function(){gtag('js',new Date());gtag('config',ID,{send_page_view:true,anonymize_ip:true});};g.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(g);}var v=null;try{v=localStorage.getItem(K)}catch(e){}if(v==='granted')ld();var o=window.gtag;window.gtag=function(){var a=arguments;if(a[0]==='consent'&&a[1]==='update'&&a[2]&&a[2].analytics_storage==='granted')ld();if(typeof o==='function')return o.apply(window,a);(window.dataLayer=window.dataLayer||[]).push(a);};})();</script>
 </body></html>
