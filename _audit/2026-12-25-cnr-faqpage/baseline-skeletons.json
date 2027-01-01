@@ -1,8 +1,8 @@
 {
   "base": "bd2600104c",
   "skeletons": {
-    "blog/esgoto-entupido-sinais": "577c3ad92b8c66bb9f0889539f87e7a1fb466b955587ecdde6309cd1064054f1",
-    "blog/infiltracao-parede-origem": "4719d7d9d9ee2ceeeade0887d6637cf3996546d94e4820f090c2e3ec95a8cab4",
+    "blog/esgoto-entupido-sinais": "cc40f1fe53800eb8403c8c7b37d09b808b66c707204a98888363af5734d4bd6d",
+    "blog/infiltracao-parede-origem": "1a5f29c5285d3669d6b439b9749e93f50ec8418a65a089043ced5aea6bc62aea",
     "arranjo-esquentadores": "f9db31b5292d9a61b2eead31e876c706c54c3fbee9ebedc574df8dc8d573d6a3",
     "blog/esquentador-nao-aquece": "6b91a3e594ace71a6c8d75fdf2f4ee1fc38a89b8941ef4ed6287469c8f973acf",
     "cheiro-mau-canalizacao": "09f5d1bc36b40daba745609d53859603049d89e8e8bbddac85097a6d60ec70d6",
@@ -12,6 +12,6 @@
     "distritos/tras-os-montes": "8e174a06b1a6ef574642b73a1df3699d8e3f800ceee7f9553e02c5f9855f2398",
     "distritos/vila-real": "6f0eacc8b1c2ba0292527b14beece094d304786557a2aedece3cfbf88928d347",
     "esquentador-avariado": "e8eafff5962428877d18546563afa47f1aa65998979b360921db85cd7d9bd4a9",
-    "tecnologia-roleak-acustica": "8a19ea9924120f8628667982c2bec4178b2e23fa74ae4c079e540a53dfdcbf9d"
+    "tecnologia-roleak-acustica": "ee89ff6ad296d57955c4f9a1d52cd7e24b8b2365c9e738ecde6c27fcc3eaa993"
   }
 }
