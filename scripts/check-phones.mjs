@@ -15,7 +15,7 @@ const PLUMBING = "928484451";
 const ELECTRICITY = "932321892";
 const SITE_NUMBER = PLUMBING;
 const OTHER_NUMBER = SITE_NUMBER === PLUMBING ? ELECTRICITY : PLUMBING;
-const DEFAULT_ROOT = "dist/public";
+const DEFAULT_ROOT = fs.existsSync("dist/public") ? "dist/public" : "client/public";
 
 const root = path.resolve(process.argv[2] || DEFAULT_ROOT);
 const SKIP_DIRS = new Set(["node_modules", ".git", ".github", ".vercel", "scripts", "tools", "tests", "_audit", "_reports", "_indexing"]);
@@ -47,7 +47,7 @@ function* walk(dir) {
 }
 
 const lineOf = (t, i) => t.slice(0, i).split("\n").length;
-const digits = (s) => s.replace(/\D/g, "");
+const phoneHref = (s) => s.replace(/[\s.\-()]/g, "");
 const errors = [];
 let files = 0;
 for (const f of walk(root)) {
@@ -57,10 +57,12 @@ for (const f of walk(root)) {
   const add = (i, rule, s) => errors.push(`${rel}:${lineOf(t, i)} [${rule}] ${s.slice(0, 80)}`);
   for (const m of t.matchAll(DOUBLE_CC)) add(m.index, "double +351", m[0]);
   for (const m of t.matchAll(MASKED)) add(m.index, "numéro masqué", m[0]);
-  for (const m of t.matchAll(TEL)) if (digits(m[1]) !== "351" + SITE_NUMBER) add(m.index, "tel: incorrect", m[0]);
-  for (const m of t.matchAll(WA)) if (digits(m[1]) !== "351" + SITE_NUMBER) add(m.index, "WhatsApp incorrect", m[0]);
-  for (const m of t.matchAll(LD_TEL)) if (digits(m[1]) !== "351" + SITE_NUMBER) add(m.index, "JSON-LD telephone incorrect", m[0]);
+  const telLinks = Array.from(t.matchAll(TEL));
+  for (const m of telLinks) if (phoneHref(m[1]) !== "+351" + SITE_NUMBER) add(m.index, "tel: incorrect", m[0]);
+  for (const m of t.matchAll(WA)) if (m[1].replace(/\D/g, "") !== "351" + SITE_NUMBER) add(m.index, "WhatsApp incorrect", m[0]);
+  for (const m of t.matchAll(LD_TEL)) if (m[1].replace(/\D/g, "") !== "351" + SITE_NUMBER) add(m.index, "JSON-LD telephone incorrect", m[0]);
   for (const m of t.matchAll(PHONE)) {
+    if (telLinks.some((link) => m.index >= link.index && m.index < link.index + link[0].length)) continue;
     const n = m[1] + m[2] + m[3];
     if (n === SITE_NUMBER || NOT_BUSINESS_PHONE.has(n)) continue;
     add(m.index, n === OTHER_NUMBER ? "numéro de l'autre métier" : "numéro inconnu", m[0]);
