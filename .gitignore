@@ -131,3 +131,6 @@ audit-2-1-*.py
 audit-r12-r145.py
 .env*
 .hermes/
+
+# Scripts CI Python
+__pycache__/
