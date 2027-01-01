@@ -1,0 +1,281 @@
+{
+ "site": "canalizador-norte-reparos",
+ "version": "20270101",
+ "root": "client/public",
+ "phone": "+351928484451",
+ "phone_fmt": "+351 928 484 451",
+ "wa": "351928484451",
+ "pages": {
+  "blog/agua-amarela-torneira-causa": {
+   "direct": "Água amarela ou castanha na torneira costuma ser ferrugem nas tubagens, sobretudo depois de um corte de água, ou uma obra na rede pública. Deixe correr alguns minutos. Se a cor não passar, o problema está na sua instalação.",
+   "faqs": [
+    {
+     "q": "A água amarela da torneira é segura para beber?",
+     "a": "Enquanto a água sai amarelada ou castanha, não a beba nem use para cozinhar. Se a cor vier de uma obra na rede pública, costuma desaparecer ao fim de algumas horas, deixando a torneira aberta. Se persistir ou se aparecer só nalgumas torneiras, a causa está provavelmente nas tubagens de sua casa e deve ser avaliada."
+    }
+   ]
+  },
+  "blog/agua-calcario-solucoes": {
+   "direct": "A água com calcário (água dura) deixa manchas brancas nas torneiras e no chuveiro, entope termoacumuladores e obriga a usar mais detergente. As soluções permanentes são um descalcificador ou um filtro anticalcário. Limpar o calcário nas saídas de água também ajuda.",
+   "faqs": [
+    {
+     "q": "Como saber se tenho água com calcário?",
+     "a": "Os sinais mais claros são as manchas brancas nas torneiras e nos copos do chuveiro, a película nas canecas de chá, o sabão que faz pouca espuma e o calcário no fundo do termoacumulador. Pode também verificar a dureza da água junto do seu fornecedor. Se o calcário aparece depressa, vale a pena avaliar um descalcificador."
+    }
+   ]
+  },
+  "blog/canalizacao-piscina-guia": {
+   "direct": "O esquema de tubagem de uma piscina segue, em regra, o mesmo circuito: skimmers ou ralo de fundo recolhem a água, a bomba aspira, o filtro trata e a água volta pelas bocas de retorno. Conhecer cada elemento evita erros.",
+   "faqs": [
+    {
+     "q": "Qual é a ordem habitual do circuito de água de uma piscina?",
+     "a": "A água entra pela piscina através dos skimmers ou do ralo de fundo e segue até à bomba, que a aspira. A bomba manda a água para o filtro, onde ficam as impurezas, e depois volta à piscina pelas bocas de retorno. Entre estes elementos podem existir válvulas de corte. O aquecedor e a eletrólise de sal entram normalmente entre o filtro e o retorno."
+    }
+   ]
+  },
+  "blog/cano-entupido-gordura-solucoes": {
+   "direct": "A gordura acumulada nos canos da cozinha solidifica e reduz a passagem da água até o cano entupir. Para entupimentos ligeiros, use água quente e um desentupidor manual. Para caixas de gordura cheias ou entupimentos persistentes, é preciso limpeza com equipamento profissional.",
+   "faqs": [
+    {
+     "q": "Que produtos servem para desentupir canos com gordura?",
+     "a": "Os produtos químicos de limpeza dissolvem parte da gordura, mas não resolvem uma caixa de gordura cheia nem um tubo já bloqueado. Podem também danificar tubagens antigas se usados repetidamente. Para gordura, a limpeza mecânica da caixa de gordura e, se necessário, com jato de alta pressão é o método mais fiável. Use sempre luvas e siga as instruções do produto."
+    }
+   ]
+  },
+  "blog/chuveiro-pressao-fraca-solucoes": {
+   "direct": "Se só o chuveiro tem pressão fraca, o problema costuma ser local: o calcário nas saídas da cabeça do chuveiro, um filtro entupido ou uma misturadora com defeito. Desmonte a cabeça do chuveiro e limpe-a. Se nada mudar, verifique a misturadora.",
+   "faqs": [
+    {
+     "q": "Porque é que a pressão só cai no chuveiro?",
+     "a": "Quando as outras torneiras da casa têm pressão normal e só o chuveiro fica fraco, a causa está quase sempre no próprio chuveiro ou na misturadora. O calcário acumula-se nas saídas da cabeça, o filtro do tubo pode estar cheio de detritos e a misturadora pode ter o cartucho termostático em mau estado. A limpeza e, se for preciso, a substituição desses elementos resolvem a maioria dos casos."
+    }
+   ]
+  },
+  "blog/cobertura-piscina-vantagens": {
+   "direct": "Uma cobertura de piscina reduz a evaporação da água, poupa químicos e limpeza e ajuda a conservar a temperatura. Existem coberturas de tela, rígidas e automáticas. A escolha depende do uso da piscina, do espaço e do orçamento disponível.",
+   "faqs": [
+    {
+     "q": "Que tipos de cobertura de piscina existem?",
+     "a": "As mais comuns são as coberturas de bolhas ou de tela, que flutuam na água, as rígidas de painéis e as coberturas automáticas, que recolhem num rolo. As de bolhas e as automáticas poupam mais em evaporação e aquecimento, mas custam mais. Para quem quer poupança simples, uma cobertura de bolhas já reduz a perda de água e de temperatura durante a noite."
+    }
+   ]
+  },
+  "blog/como-desentupir-lava-loica": {
+   "direct": "Para desentupir o lava-loiça, comece pelo mais simples: retire o resto de comida do ralo, limpe o sifão por baixo da cuba e use depois um desentupidor manual. Se voltar a entupir, a causa está na caixa de gordura ou no ramal.",
+   "faqs": [
+    {
+     "q": "Como desentupir a máquina de lavar loiça?",
+     "a": "Comece pelo filtro do fundo da máquina: retire-o e limpe os restos de comida. Verifique se os braços de aspersão têm os orifícios livres e se a mangueira de escoamento não está dobrada. Confirme se a ligação ao sifão ou à máquina não está entupida, porque uma máquina que deixa água no fundo costuma ter o filtro ou o escoamento cheios."
+    }
+   ]
+  },
+  "blog/como-desentupir-sifao": {
+   "direct": "Para desentupir um sifão, coloque um balde por baixo, desenrosque as porcas ou a tampa e retire o sifão. Limpe o interior e o respiro, monte de novo com vedantes novos, se preciso, e deixe correr água. O cheiro deve desaparecer.",
+   "faqs": [
+    {
+     "q": "Com que frequência se deve limpar o sifão?",
+     "a": "Não há uma regra fixa, mas um sifão de lavatório com cabelo acumulado deve ser limpo assim que o escoamento abranda ou começa a cheirar mal, o que costuma acontecer a cada poucos meses numa casa de família. Nos sifões da cozinha, a gordura exige mais atenção. Limpar com regularidade evita entupimentos e maus cheiros."
+    }
+   ]
+  },
+  "blog/como-detectar-fuga-escondida": {
+   "direct": "Para detetar uma fuga escondida, comece pelo contador: feche todas as torneiras, aparelhos e autoclismo e veja se o contador continua a rodar. Se rodar, há fuga. Para a localizar sem partir a parede, um canalizador usa equipamento próprio.",
+   "faqs": [
+    {
+     "q": "Como detetar uma fuga de água com o contador?",
+     "a": "Feche todas as torneiras e aparelhos que gastam água, confirme que o autoclismo não está a perder e anote o valor do contador. Ao fim de algumas horas sem consumo, veja de novo. Se o contador rodou, existe uma fuga. Para saber onde está, sobretudo se estiver escondida numa parede ou no chão, é preciso um canalizador com equipamento de deteção."
+    }
+   ]
+  },
+  "blog/como-fechar-agua-casa": {
+   "direct": "Para fechar a água em casa, rode no sentido dos ponteiros do relógio a válvula de corte geral, que fica junto ao contador ou à entrada da casa. Se não fechar, há ainda a torneira do contador. Saiba onde está antes de precisar.",
+   "faqs": [
+    {
+     "q": "Onde está a válvula de corte geral da água em casa?",
+     "a": "A válvula de corte geral fica na entrada da água em casa, muitas vezes na casa de banho, na cozinha ou no hall de entrada, junto ao tubo que vem do contador. Outra opção é a torneira do contador, na caixa da rua ou no limite da propriedade. Localize-a antes de precisar e teste-a de vez em quando, para garantir que fecha."
+    }
+   ]
+  },
+  "blog/como-instalar-aquecimento-central": {
+   "direct": "Instalar aquecimento central com radiadores exige uma caldeira ou bomba de calor, tubagem para ida e retorno, radiadores e ligação ao quadro. O projeto depende das divisões e do isolamento da casa. A instalação deve ser feita por profissionais.",
+   "faqs": [
+    {
+     "q": "Como instalar radiadores de aquecimento central?",
+     "a": "Cada radiador recebe dois tubos, um de ida da água quente e outro de retorno. A ligação é feita à caldeira ou à bomba de calor, com válvulas termostáticas para regular a temperatura de cada divisão. A posição dos radiadores, abaixo das janelas e com espaço à volta, e a secção dos tubos fazem parte do projeto. A instalação exige canalizador e, no caso de caldeiras, certificação de gás."
+    }
+   ]
+  },
+  "blog/como-instalar-bide": {
+   "direct": "Para instalar um bidé, confirme as tubagens de água fria e quente e a evacuação, fixe o bidé ao chão ou à parede, ligue as entradas com misturadora e ligue o sifão à evacuação. Teste as ligações antes de fechar.",
+   "faqs": [
+    {
+     "q": "O que é preciso para instalar um bidé numa casa de banho?",
+     "a": "É preciso ter uma entrada de água fria, uma de água quente e uma evacuação com o diâmetro adequado na posição do bidé. Depois, o bidé é fixado ao chão ou à parede, a misturadora liga as duas entradas de água e o sifão liga o bidé à evacuação. Se não existem essas ligações, é preciso puxar tubagens, o que aumenta o trabalho."
+    }
+   ]
+  },
+  "blog/como-instalar-redutor-pressao": {
+   "direct": "O redutor de pressão instala-se na entrada da água da casa, antes do primeiro ramal, e estabiliza a pressão. É recomendável quando passa dos 4 bar, porque protege torneiras, aparelhos e tubagens. Deve ser montado por um canalizador.",
+   "faqs": [
+    {
+     "q": "Como instalar um redutor de pressão de água?",
+     "a": "A água é cortada na válvula de corte geral e o redutor é montado num troço de tubo, na entrada da casa, antes das derivações. Tem de ser respeitada a seta de sentido do fluxo e a posição indicada pelo fabricante. A pressão de saída é ajustada com uma chave ou porcas próprias, normalmente entre 2 e 3 bar. Convém deixar espaço para um manómetro."
+    }
+   ]
+  },
+  "blog/como-instalar-termoacumulador": {
+   "direct": "Um termoacumulador elétrico aquece e armazena água quente e é a alternativa ao esquentador quando não há gás. Para instalar, precisa de circuito elétrico dedicado, ligação de água fria com válvula de segurança e ligação de água quente aos pontos de consumo.",
+   "faqs": [
+    {
+     "q": "Como fixar um termoacumulador na parede?",
+     "a": "A parede tem de aguentar o peso do termoacumulador cheio de água, que é bem superior ao do aparelho vazio. Usa-se o suporte do fabricante, com buchas e pernos próprios para o tipo de parede, e mede-se o alinhamento antes de pendurar. Termoacumuladores grandes podem pesar centenas de quilos. Em paredes fracas, pode ser preciso uma base de suporte."
+    }
+   ]
+  },
+  "blog/como-instalar-valvula-retencao": {
+   "direct": "A válvula de retenção deixa a água passar num sentido e impede o retorno. Monta-se com a seta do fluxo no sentido certo, depois da bomba ou antes do ponto a proteger, com juntas de vedação. Usa-se em poços e na rede.",
+   "faqs": [
+    {
+     "q": "Como instalar uma válvula de retenção numa bomba?",
+     "a": "A válvula instala-se no tubo de saída da bomba, com a seta apontada para o lado do consumo, para que a água suba e não volte para a bomba nem para o poço. Usa-se uma junta de vedação em cada lado e aperta-se sem excesso. Antes de fechar o circuito, purga-se o ar. Uma válvula no sentido errado corta o fluxo e sobrecarrega a bomba."
+    }
+   ]
+  },
+  "blog/como-instalar-valvula-seguranca": {
+   "direct": "A válvula de segurança do termoacumulador monta-se na entrada de água fria, entre a válvula de corte e o aparelho, com o tubo de descarga sempre a drenar. Liberta a pressão em excesso. A montagem errada anula a proteção do depósito.",
+   "faqs": [
+    {
+     "q": "Onde colocar a válvula de segurança do termoacumulador?",
+     "a": "A válvula de segurança fica na entrada de água fria do termoacumulador, depois da válvula de corte, e não na saída de água quente. A abertura de descarga deve ficar virada para baixo ou para um tubo de drenagem, sempre livre, nunca tapada nem ligada diretamente ao esgoto. Se pingar, é normal: está a aliviar a pressão."
+    }
+   ]
+  },
+  "blog/como-reparar-autoclismo": {
+   "direct": "Se o autoclismo não funciona, abra a tampa do depósito: as causas mais comuns são a boia ou o mecanismo de entrada a deixar passar água, o botão solto ou a válvula de descarga com vedante gasto. Estes elementos trocam-se facilmente.",
+   "faqs": [
+    {
+     "q": "Como saber se o autoclismo está a perder água?",
+     "a": "Ponha cinco gotas de corante alimentar no depósito do autoclismo e espere quinze minutos sem descarregar. Se a água da sanita ficar colorida, o vedante da descarga está a deixar passar água. Outro sinal é ouvir o autoclismo a encher sozinho de vez em quando. Esta perda gasta água e aumenta a fatura."
+    }
+   ]
+  },
+  "blog/como-trocar-resistencia-termoacumulador": {
+   "direct": "Para trocar a resistência do termoacumulador, corte a energia, feche a água, esvazie o aparelho e retire a tampa da resistência. Solte a resistência, retire o calcário e monte a nova com junta nova. Confirme a tensão e a potência antes de comprar.",
+   "faqs": [
+    {
+     "q": "Como desmontar um termoacumulador para trocar a resistência?",
+     "a": "Corte a energia no quadro e feche a válvula de corte da água fria. Esvazie o termoacumulador pelo tubo de descarga ou pela ligação de água quente. Depois, retire a tampa de plástico da resistência, solte os fios e desaperte a porca ou as porcas da resistência. Guarde a junta antiga para comprar uma igual e limpe o interior de calcário antes de montar."
+    }
+   ]
+  },
+  "blog/esquentador-nao-aquece": {
+   "direct": "Se o esquentador não aquece bem a água, verifique a chama, o gás aberto, a entrada de água e o botão de temperatura. Causas comuns são o calcário no permutador, a chama fraca ou o gás a acabar. Cheiro a gás? Ligue já.",
+   "faqs": [
+    {
+     "q": "Porque é que o meu esquentador não aquece a água?",
+     "a": "As causas mais frequentes são o calcário acumulado no permutador, que reduz a transferência de calor, a chama fraca por falta de gás ou por sujidade no queimador, e um ajuste de temperatura baixo. O esquentador também pode desligar com o gás a acabar. Se houver cheiro a gás, fumo ou chama amarela forte, não use o aparelho e chame um técnico."
+    }
+   ]
+  },
+  "blog/fuga-agua-casa-o-que-fazer": {
+   "direct": "Perante uma fuga de água em casa, feche logo a válvula de corte geral, corte a eletricidade nos circuitos perto da água, recolha a água e guarde provas com fotos para o seguro. Depois, chame um canalizador para encontrar e reparar a fuga.",
+   "faqs": [
+    {
+     "q": "Quem paga a reparação de uma fuga de água no condomínio?",
+     "a": "Depende do sítio da fuga. Se estiver num tubo comum do condomínio, paga o condomínio. Se estiver num tubo dentro da sua fração, normalmente paga o proprietário, salvo se o seguro do condomínio cobrir. Tire fotos antes de reparar, avise o seguro e guarde a fatura do canalizador, porque é isso que permite avaliar o sinistro."
+    }
+   ]
+  },
+  "blog/fuga-agua-parede-como-encontrar": {
+   "direct": "Para encontrar uma fuga na parede sem a partir, um canalizador usa a câmara térmica, que mostra zonas frias ou quentes, a geofonia, que ouve o som da fuga, e o gás traçador. Só se abre a parede no ponto certo.",
+   "faqs": [
+    {
+     "q": "É preciso partir a parede para encontrar uma fuga de água?",
+     "a": "Não. Os métodos profissionais, como a câmara térmica, a geofonia e o gás traçador, localizam a fuga sem danos na parede. Só depois, e com o ponto localizado, se abre a parede ou o chão numa pequena área para a reparação. A deteção sem danos poupa muito trabalho e custo em relação a abrir paredes ao acaso."
+    }
+   ]
+  },
+  "blog/instalacao-esquentador-passo-passo": {
+   "direct": "A instalação de um esquentador exige ligação de gás, água fria e quente, conduta de evacuação de fumos e certificação por um técnico credenciado. A conduta deve sair para fora, longe de janelas. Nunca instale um esquentador num espaço fechado sem ventilação.",
+   "faqs": [
+    {
+     "q": "Como instalar um esquentador ventilado?",
+     "a": "O esquentador ventilado usa ar do próprio espaço e evacua os fumos por uma conduta que sai para o exterior, fora de janelas e zonas de entrada de ar. A conduta deve ser montada com as peças do fabricante e com a inclinação indicada. A ligação de gás e a colocação exigem um técnico credenciado, que deixa a ficha de instalação e manutenção."
+    }
+   ]
+  },
+  "blog/picheleiro-canalizador-diferenca": {
+   "direct": "Picheleiro e canalizador são a mesma profissão: a palavra picheleiro é a forma mais usada em Trás-os-Montes e no norte. Um picheleiro instala e repara tubagens, esquentadores, termoacumuladores, sanitas, torneiras e sistemas de água. Na Norte Reparos, o serviço é igual.",
+   "faqs": [
+    {
+     "q": "Porque é que se diz picheleiro em Trás-os-Montes?",
+     "a": "Picheleiro é o nome tradicional do profissional da canalização em boa parte do norte de Portugal. Vem do trabalho antigo com tubos e juntas que se faziam à mão. Hoje, o termo continua vivo no dia a dia e diz-se a mesma coisa que canalizador: quem trata de água em casa, das fugas aos esquentadores."
+    }
+   ]
+  },
+  "blog/pressao-agua-baixa-causas": {
+   "direct": "A pressão baixa da água pode vir da rede, de uma válvula meio fechada, de calcário nas tubagens ou do filtro da misturadora. Veja primeiro a válvula geral. Se for fraca em toda a casa, pode ser preciso um grupo de pressão.",
+   "faqs": [
+    {
+     "q": "Como aumentar a pressão da água em casa?",
+     "a": "Comece por verificar se a válvula de corte geral está totalmente aberta e se o filtro do contador está limpo. Se a pressão for fraca em toda a casa e a rede tiver pressão, a solução pode ser um grupo de pressão, que puxa a água e a distribui pelos pontos de consumo. Para isso, é necessário um canalizador e um circuito elétrico."
+    }
+   ]
+  },
+  "blog/quanto-custa-desentupimento": {
+   "direct": "O preço de um desentupimento não é fixo: depende do cano, da profundidade do entupimento e do método necessário. Na Norte Reparos, a mão de obra custa 70 €/hora TTC em dias úteis, mais 30 € de deslocação, com orçamento escrito.",
+   "faqs": [
+    {
+     "q": "Qual é o valor médio para desentupir um cano?",
+     "a": "Não há um valor médio fiável para todo o país, porque desentupir um lavatório à mão não se compara a um jato de alta pressão num ramal. O orçamento depende do método e do acesso ao entupimento. Na Norte Reparos, a mão de obra é de 70 €/hora TTC em dias úteis e de 100 €/hora fora do horário, com deslocação e orçamento escrito antes."
+    }
+   ]
+  },
+  "blog/reaproveitamento-agua-chuva-casa": {
+   "direct": "Reaproveitar a água da chuva exige calhas, um filtro, um depósito e uma pequena bomba. A água captada serve para rega, autoclismos e lavagem, nunca para beber ou cozinhar. O sistema reduz o consumo de água da rede.",
+   "faqs": [
+    {
+     "q": "Como instalar um sistema de aproveitamento de água da chuva?",
+     "a": "Comece pelas calhas do telhado, que levam a água até um filtro, onde ficam folhas e areia. A água cai para um depósito, enterrado ou à superfície, e uma bomba leva-a até aos pontos de uso, como rega ou autoclismos. A ligação entre a água da chuva e a água da rede deve ter uma válvula de retenção e identificação clara."
+    }
+   ]
+  },
+  "blog/sanita-entupida-solucao-urgente": {
+   "direct": "Com a sanita entupida, use primeiro o desentupidor de sanita com bomba, para criar pressão e sucção. Se não resolver, use uma mola de desentupimento. Não deite água a ferver nem misture produtos químicos diferentes. Se nada funcionar, chame um canalizador.",
+   "faqs": [
+    {
+     "q": "Posso usar um desentupidor químico na sanita?",
+     "a": "Só em último recurso e com cuidado. Muitos produtos químicos são fortes e podem danificar tubos e acessórios, e misturados com outros produtos libertam gases perigosos. Nunca se deve despejar água a ferver depois de um produto químico. Na maioria dos casos, o desentupidor manual de bomba e a mola resolvem o problema com mais segurança."
+    }
+   ]
+  },
+  "blog/sistema-rega-automatica-jardim": {
+   "direct": "Um sistema de rega automática liga-se à rede de água por uma válvula solenoide, a um programador e a aspersores ou gotejadores. O programador abre a água em horários definidos. Escolha o tipo de rega consoante as plantas e o solo.",
+   "faqs": [
+    {
+     "q": "Que tipo de sistema de rega serve melhor para um jardim?",
+     "a": "Para relva e hortas grandes, os aspersores de pulverização são práticos, mas gastam mais água com o vento. Para canteiros, arbustos e árvores, o gotejamento é mais eficiente, porque leva a água às raízes. Um sistema pode combinar os dois tipos, com zonas diferentes no mesmo programador, para regar cada área conforme a necessidade."
+    }
+   ]
+  },
+  "picheleiro-vila-real": {
+   "direct": "Em Vila Real, a Norte Reparos faz serviço de picheleiro, com atendimento telefónico 24h/24. A mão de obra custa 70 €/hora TTC em dias úteis (09:00–18:00) e 100 €/hora fora do horário, com deslocação de 30 € ou 50 €.",
+   "faqs": [
+    {
+     "q": "Que serviços faz um picheleiro em Vila Real?",
+     "a": "Um picheleiro em Vila Real trata de fugas de água, entupimentos, substituição de torneiras e autoclismos, instalação e manutenção de esquentadores e termoacumuladores, e montagem de tubagens em remodelações. Na Norte Reparos, o atendimento telefónico é 24h/24, o orçamento é escrito antes da intervenção e os valores são TTC, IVA incluído."
+    }
+   ]
+  },
+  "tuto/como-instalar-filtro-agua": {
+   "direct": "Para instalar um filtro de água, corte a água na válvula geral, coloque o filtro no troço do tubo, no sentido do fluxo, e aperte com juntas novas. O de torneira monta-se em minutos; o de bancada exige mais espaço e ligações.",
+   "faqs": [
+    {
+     "q": "Qual a diferença entre filtro de torneira e filtro sob a bancada?",
+     "a": "O filtro de torneira liga-se diretamente à saída e é simples de montar, sem ferramentas especiais. Filtra apenas aquela torneira. O filtro sob a bancada instala-se no tubo de água fria da bancada, com uma torneira própria e um filtro maior, com mais capacidade. Filtra a água com mais eficácia, mas exige mais espaço e um canalizador."
+    }
+   ]
+  }
+ },
+ "faqpage": false
+}
