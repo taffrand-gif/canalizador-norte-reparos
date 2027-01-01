@@ -332,7 +332,6 @@ export default defineConfig({
  'clsx',
  'tailwind-merge',
  'class-variance-authority',
- 'framer-motion',
  ]},
  // Nommage optimisé des chunks
  chunkFileNames: 'assets/[name]-[hash].js',
