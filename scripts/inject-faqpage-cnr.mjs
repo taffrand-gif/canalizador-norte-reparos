@@ -126,6 +126,24 @@ function run() {
   }
   const baseline = JSON.parse(fs.readFileSync(baselineFile, 'utf8'));
   if (Object.keys(baseline.skeletons).sort().join('|') !== [...slugs].sort().join('|')) fail('Population baseline divergente.');
+  const rebase = [...args].filter((arg) => arg.startsWith('--rebase-baseline='));
+  if (rebase.length) {
+    // Dérive volontaire hors FAQ (lot CTR) : un seul slug explicite, tous les autres hash doivent rester identiques.
+    if (rebase.length !== 1 || args.size !== 1) fail('Rebase : un seul --rebase-baseline=<slug> attendu.');
+    const target = rebase[0].slice('--rebase-baseline='.length);
+    const row = rows.find((r) => r.slug === target);
+    if (!row) fail(`Rebase : slug hors population : ${target}`);
+    const html = fs.readFileSync(path.join(ROOT, row.file), 'utf8');
+    for (const other of rows) {
+      if (other.slug === target) continue;
+      if (sha(removeFaq(texts.get(other.slug), other.slug)) !== baseline.skeletons[other.slug]) fail(`Rebase refusé, dérive ailleurs : ${other.slug}`);
+    }
+    const next = sha(removeFaq(html, target));
+    console.log(JSON.stringify({ mode: 'rebase', slug: target, before: baseline.skeletons[target], after: next }, null, 2));
+    baseline.skeletons[target] = next;
+    fs.writeFileSync(baselineFile, JSON.stringify(baseline, null, 2) + '\n');
+    return;
+  }
   const prepared = [];
   let unchanged = 0;
   let missing = 0;
