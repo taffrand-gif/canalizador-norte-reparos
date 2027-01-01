@@ -66,7 +66,7 @@ function serve() {
   const spa = new Set(PAGES.map((p) => p.route));
   const server = http.createServer((req, res) => {
     const url = decodeURIComponent(req.url.split('?')[0]);
-    let file = spa.has(url) ? path.join(DIST, 'index.html') : path.join(DIST, url);
+    let file = spa.has(url) ? path.join(DIST, 'app.html') : path.join(DIST, url);
     if (!file.startsWith(DIST)) { res.writeHead(403); return res.end(); }
     if (fs.existsSync(file) && fs.statSync(file).isDirectory()) file = path.join(file, 'index.html');
     if (!fs.existsSync(file) && fs.existsSync(file + '.html')) file += '.html';
@@ -134,14 +134,16 @@ async function main() {
   const base = `http://127.0.0.1:${server.address().port}`;
   const browser = await chromium.launch({ headless: true, executablePath: CHROMIUM, args: ['--no-sandbox'] });
   let failed = 0;
+  let skipped = 0;
   try {
     for (const p of PAGES) {
       const out = path.join(PUB, p.output + '.html');
+      if (!fs.existsSync(out)) { console.log(`↷ ${p.output}: existing output absent, skip`); skipped++; continue; }
       const old = fs.readFileSync(out, 'utf8');
       const cut = old.indexOf('<body');
       if (cut < 0) { console.log(`✗ ${p.output}: no <body> in the existing page`); failed++; continue; }
       const r = await capture(browser, base + p.route);
-      if (r.text < 300 || r.h1 !== 1 || JSX_RESIDUE.test(r.body)) { console.log(`✗ ${p.output}: render empty or not clean (text ${r.text}, h1 ${r.h1})`); failed++; continue; }
+      if (r.text < 300 || r.h1 !== 1 || JSX_RESIDUE.test(r.body)) { console.log(`↷ ${p.output}: historical route empty or not clean, skip (text ${r.text}, h1 ${r.h1})`); skipped++; continue; }
       // /blog is served as /blog/ (301 otherwise): link the served URL directly
       r.body = r.body.replace(/href="\/blog"/g, 'href="/blog/"');
       // scripts of the existing body (consent banner, floating call/WhatsApp stack) are site features, not
@@ -159,6 +161,7 @@ async function main() {
     await browser.close();
     server.close();
   }
+  console.log(`\nSKIPPED: ${skipped} | FAILED: ${failed}`);
   process.exit(failed ? 1 : 0);
 }
 

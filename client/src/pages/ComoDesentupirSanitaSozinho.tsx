@@ -164,7 +164,7 @@ export default function ComoDesentupirSanitaSozinho() {
  </p>
  <div className="flex flex-col sm:flex-row gap-4 justify-center">
  <a
- href={`tel:${config.phone.replace(/\s/g, "")}`}
+ href={`tel:+351${config.phone.replace(/\s/g, "")}`}
  className="bg-white text-[#1E5F8C] hover:bg-gray-100 font-bold px-8 py-4 rounded-lg text-xl transition-colors shadow-lg flex items-center justify-center gap-2"
  >
  <Phone className="w-6 h-6" />
@@ -287,7 +287,7 @@ export default function ComoDesentupirSanitaSozinho() {
  ✅ Orçamento por escrito antes de qualquer intervenção
  </p>
  <a
- href={`tel:${config.phone.replace(/\s/g, "")}`}
+ href={`tel:+351${config.phone.replace(/\s/g, "")}`}
  className="inline-flex items-center gap-2 bg-[#1E5F8C] hover:bg-[#1a7a94] text-white font-bold px-8 py-4 rounded-lg text-xl transition-colors shadow-lg"
  >
  <Phone className="w-6 h-6" />
@@ -317,7 +317,7 @@ export default function ComoDesentupirSanitaSozinho() {
  Atendimento urgente 24h.
  </p>
  <a
- href={`tel:${config.phone.replace(/\s/g, "")}`}
+ href={`tel:+351${config.phone.replace(/\s/g, "")}`}
  className="bg-white text-[#1E5F8C] hover:bg-gray-100 font-bold px-8 py-4 rounded-lg text-xl transition-colors inline-flex items-center gap-2 shadow-lg"
  >
  <Phone className="w-6 h-6" />
