@@ -14,6 +14,14 @@
       "destination": "/api/r?kind=wa"
     },
     {
+      "source": "/canalizador-urgente",
+      "destination": "/app"
+    },
+    {
+      "source": "/canalizador-24-horas",
+      "destination": "/app"
+    },
+    {
       "source": "/canalizador-:city",
       "destination": "/canalizador-:city.html"
     },
@@ -171,14 +179,6 @@
     },
     {
       "source": "/canalizacao",
-      "destination": "/app"
-    },
-    {
-      "source": "/:service-:city",
-      "destination": "/app"
-    },
-    {
-      "source": "/:service-:freguesia-:parentCity",
       "destination": "/app"
     }
   ],
