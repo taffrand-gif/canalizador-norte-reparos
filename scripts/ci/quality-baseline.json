@@ -1,5 +1,5 @@
 {
- "_note": "Dette de types/lint au 2027-01-01 (2d5b12d882). Plafond par fichier|code: il ne peut que baisser. Nouvelles erreurs = CI rouge. Regénérer après correction: node scripts/ci/quality-gate.mjs --update (revue du diff obligatoire).",
+ "_note": "Dette de types/lint au 2027-01-02 (34032ee950). Plafond par fichier|code: il ne peut que baisser. Nouvelles erreurs = CI rouge. Regénérer après correction: node scripts/ci/quality-gate.mjs --update (revue du diff obligatoire).",
  "tsc": {
   "client/src/components/GoogleReviews.tsx|TS2339": 2,
   "client/src/components/StructuredData.tsx|TS2339": 2,
@@ -54,7 +54,7 @@
   "client/src/pages/cidades/VilaReal.tsx|TS2339": 3,
   "client/src/pages/cidades/Vimioso.tsx|TS2339": 3,
   "client/src/pages/cidades/Vinhais.tsx|TS2339": 3,
-  "client/src/pages/CityServicePage.tsx|TS2339": 10,
+  "client/src/pages/CityServicePage.tsx|TS2339": 6,
   "client/src/pages/Desentupimentos.tsx|TS2322": 1,
   "client/src/pages/DesentupirSanitaUrgente.tsx|TS2339": 2,
   "client/src/pages/EsquentadorAvariado.tsx|TS7053": 1,

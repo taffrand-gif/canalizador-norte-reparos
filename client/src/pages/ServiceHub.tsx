@@ -1,6 +1,7 @@
 import { useRoute } from 'wouter';
 import { SERVICES_NORTE_REPAROS } from '@/../../shared/cityServiceMatrix';
 import { CITIES, ACTIVE_CONFIG } from '@/../../shared/serviceConfig';
+import { SERVICE_CITY_HREF } from '@/data/prerenderedLinks';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { useEffect } from 'react';
@@ -58,13 +59,11 @@ export default function ServiceHub() {
  {service.name} nas Principais Cidades
  </h2>
  <div className="grid md:grid-cols-3 lg:grid-cols-4 gap-6">
- {mainCities.map(city => (
- <a
- key={city.slug}
- href={`/${service.slug}-${city.slug}`}
- className="bg-white border-2 border-gray-200 hover:border-current p-6 rounded-xl hover:shadow-lg transition-all"
- style={{ '--hover-color': accentColor } as React.CSSProperties}
- >
+ {mainCities.map(city => {
+ const href = SERVICE_CITY_HREF[service.slug]?.[city.slug];
+ const cls = "bg-white border-2 border-gray-200 hover:border-current p-6 rounded-xl hover:shadow-lg transition-all";
+ const card = (
+ <>
  <h3 className="font-bold text-lg mb-2 text-gray-900">{city.name}</h3>
  <p className="text-gray-600 text-sm mb-3">{service.name}</p>
  <div className="flex items-center justify-between">
@@ -73,8 +72,13 @@ export default function ServiceHub() {
  </span>
  <span className="text-gray-400">→</span>
  </div>
- </a>
- ))}
+ </>
+ );
+ // Seuls les href 200 de la map générée (scripts/gen-prerendered-links-cnr.py).
+ return href
+ ? <a key={city.slug} href={href} className={cls} style={{ '--hover-color': accentColor } as React.CSSProperties}>{card}</a>
+ : <div key={city.slug} className={cls} style={{ '--hover-color': accentColor } as React.CSSProperties}>{card}</div>;
+ })}
  </div>
  </div>
  </section>

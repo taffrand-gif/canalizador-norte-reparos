@@ -30,6 +30,20 @@ jobs:
     # no empty <h1>, every JSON parses. Known issues: scripts/ci/static-baseline.json.
     - name: Static guard
       run: npm run ci:static
+    # Internal links (client/public), resolved with the production routing model:
+    # vercel.json redirects/rewrites/410, cleanUrls, NFC, SPA shell only for exact
+    # App.tsx routes. Witnesses first, then the ratchet baseline (can only shrink).
+    - name: Witnesses internal links (a broken link must fail, clean links pass)
+      run: python3 -I scripts/ci/check_links.py --selftest
+    - name: Internal links (no broken link outside the baseline)
+      run: python3 -I scripts/ci/check_links.py --baseline scripts/ci/links-baseline.json
+    # SPA hrefs come from the generated map (only 200 targets): fail on drift.
+    - name: SPA link map parity
+      run: python3 -I scripts/gen-prerendered-links-cnr.py --check
+    - name: Witnesses static link fixer
+      run: python3 -I scripts/fix-cnr-links-morts-20270102.py --selftest
+    - name: No dead static link left to fix
+      run: python3 -I scripts/fix-cnr-links-morts-20270102.py --check
 
     # tsc --noEmit + eslint (client/src, shared). Ceiling per file|code in
     # scripts/ci/quality-baseline.json: known debt passes, any new error fails.
