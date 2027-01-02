@@ -20,7 +20,7 @@ export default function SinaisFugasAgua() {
  canonical.setAttribute('rel', 'canonical');
  document.head.appendChild(canonical);
  }
- canonical.setAttribute('href', 'https://canalizador-norte-reparos.pt/blog/sinais-fugas-agua-escondidas');
+ canonical.setAttribute('href', 'https://canalizador-norte-reparos.pt/blog/como-saber-se-tem-fuga-agua-escondida');
  const howtoScript = document.createElement('script');
  howtoScript.type = 'application/ld+json';
  howtoScript.text = JSON.stringify({

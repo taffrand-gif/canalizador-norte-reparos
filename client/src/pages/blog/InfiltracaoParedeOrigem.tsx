@@ -120,8 +120,8 @@ const InfiltracaoParedeOrigem: React.FC = () => {
           <h3 className="text-xl font-bold text-gray-900 mb-4">Artigos relacionados</h3>
           <ul className="space-y-2">
             <li><a href="/blog/fuga-agua-como-detetar-reparar" className="text-cyan-600 hover:text-cyan-700 font-medium">→ Fuga de Água: Como Detetar e Reparar</a></li>
-            <li><a href="/blog/sinais-fugas-agua-escondidas" className="text-cyan-600 hover:text-cyan-700 font-medium">→ Sinais de Fugas de Água Escondidas</a></li>
-            <li><a href="/blog/evitar-fugas-agua-prevencao" className="text-cyan-600 hover:text-cyan-700 font-medium">→ Evitar Fugas de Água: Prevenção</a></li>
+            <li><a href="/blog/como-saber-se-tem-fuga-agua-escondida" className="text-cyan-600 hover:text-cyan-700 font-medium">→ Como Saber Se Tem uma Fuga de Água Escondida</a></li>
+            <li><a href="/blog/manutencao-preventiva-canalizacao" className="text-cyan-600 hover:text-cyan-700 font-medium">→ Manutenção Preventiva da Canalização</a></li>
           </ul>
         </div>
       </article>

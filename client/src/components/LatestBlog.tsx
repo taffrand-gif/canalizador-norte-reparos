@@ -6,9 +6,9 @@ const articles = [
  desc: 'Métodos caseiros e profissionais para resolver entupimentos na cozinha.',
  href: '/blog/como-desentupir-lava-loica-passos'},
  {
- title: 'Sinais de Fugas de Água Escondidas',
+ title: 'Como Saber Se Tem uma Fuga de Água Escondida',
  desc: 'Aprenda a detetar fugas invisíveis antes que causem danos graves na sua casa.',
- href: '/blog/sinais-fugas-agua-escondidas'},
+ href: '/blog/como-saber-se-tem-fuga-agua-escondida'},
  {
  title: 'Esquentador vs Termoacumulador: Qual Escolher?',
  desc: 'Comparação completa para ajudar a escolher o melhor sistema de água quente.',
