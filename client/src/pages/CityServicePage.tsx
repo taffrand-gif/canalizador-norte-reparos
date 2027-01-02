@@ -6,6 +6,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import RelatedServices from '@/components/RelatedServices';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import { SERVICE_CITY_HREF } from '@/data/prerenderedLinks';
 import { useEffect } from 'react';
 export default function CityServicePage() {
  const [, params] = useRoute('/:service-:city');
@@ -65,9 +66,11 @@ export default function CityServicePage() {
  // Breadcrumbs
  const breadcrumbItems = [
  { label: 'Home', href: '/' },
- { label: city.name, href: `/${params.city}` },
+ { label: city.name, href: `/canalizador-${city.slug}` },
  { label: service.name }
  ];
+ // Liens service × ville : map générée (href 200 uniquement), sinon texte sans lien.
+ const cityHref = (svc: string) => SERVICE_CITY_HREF[svc]?.[city.slug];
  return (
  <>
  <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
@@ -169,9 +172,9 @@ export default function CityServicePage() {
  : `Preço base para ${service.name.toLowerCase()} em ${city.name}. Orçamento final após diagnóstico no local.`}
  {' '}
  Oferecemos também serviços de{' '}
- <a href={`/desentupimentos-${params.city}`} className="text-blue-600 hover:underline">desentupimentos</a>,{' '}
- <a href={`/esquentador-${params.city}`} className="text-blue-600 hover:underline">esquentadores</a> e{' '}
- <a href={`/fugas-agua-${params.city}`} className="text-blue-600 hover:underline">fugas de água</a>.
+ {cityHref('desentupimentos') ? <a href={cityHref('desentupimentos')} className="text-blue-600 hover:underline">desentupimentos</a> : 'desentupimentos'},{' '}
+ {cityHref('esquentadores') ? <a href={cityHref('esquentadores')} className="text-blue-600 hover:underline">esquentadores</a> : 'esquentadores'} e{' '}
+ {cityHref('fugas-agua') ? <a href={cityHref('fugas-agua')} className="text-blue-600 hover:underline">fugas de água</a> : 'fugas de água'}.
  </p>
  <a
  href={`https://wa.me/${ACTIVE_CONFIG.whatsappNumber}?text=${encodeURIComponent(`Olá! Preciso de ${service.name} em ${city.name}. Podem fazer orçamento?`)}`}
@@ -226,7 +229,7 @@ export default function CityServicePage() {
  </div>
  </section>
  {/* Related Services */}
- <RelatedServices currentService={service.slug} city={city.name} />
+ <RelatedServices currentService={service.slug} city={city.name} citySlug={city.slug} />
  <Footer />
  </>
  );

@@ -44,7 +44,7 @@ function Footer() {
  <li><a href="/reparacao-esquentadores-caldeiras" className="text-gray-200 hover:text-white transition-colors">Esquentadores</a></li>
  <li><a href="/canalizacao-nova-construcao" className="text-gray-200 hover:text-white transition-colors">Canalização Nova</a></li>
  <li><a href="/instalacao-casa-banho-completa" className="text-gray-200 hover:text-white transition-colors">Casa de Banho</a></li>
- <li><a href="/reparacao-torneiras-autoclismos" className="text-gray-200 hover:text-white transition-colors">Torneiras</a></li>
+ <li><a href="/blog/torneira-a-pingar" className="text-gray-200 hover:text-white transition-colors">Torneiras</a></li>
  </ul>
  </div>
  {/* Villes */}
