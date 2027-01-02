@@ -131,8 +131,9 @@ class Vercel:
             m = rx.match(path)
             if m:
                 d = subst(dest, m)
-                if (urlsplit(d).path.rstrip("/") or "/") == path and not urlsplit(d).netloc:
-                    break  # self-redirect (trailing slash): served by the filesystem
+                if code in REDIRECT_OK and (urlsplit(d).path.rstrip("/") or "/") == path and not urlsplit(d).netloc:
+                    break  # self-redirect 3xx (trailing slash): served by the filesystem
+                # 410 with destination == source: the page is gone even if the file lingers in git
                 return code, d
         f = self.fs(path)
         if f:
@@ -214,6 +215,8 @@ def meta_issues(root, files, v):
         if st != 200:
             out.append(("vercel.json", f"redirect {src} {code}", p, st))
     for rel in [f for f in files if f.lower().endswith(".html")]:
+        if v.resolve(re.sub(r"\.html$", "", page_url(rel[len(SERVED_ROOT) + 1:])))[1] != 200:
+            continue  # retired page (410/404): not served, canonical irrelevant
         txt = open(os.path.join(root, rel), encoding="utf-8", errors="replace").read()
         for href in CANON_RX.findall(txt):
             u = urlsplit(href)
@@ -254,6 +257,8 @@ def broken_links(root, files=None):
         h = Links()
         h.feed(open(os.path.join(root, rel), encoding="utf-8", errors="replace").read())
         cur = page_url(rel[len(prefix):])
+        if v.resolve(re.sub(r"\.html$", "", cur))[1] != 200:
+            continue  # page itself 410/404 (retired): its links are not served
         for href in h.hrefs:
             t = norm(href, cur)
             if t is None:
@@ -342,6 +347,7 @@ def selftest():
     w(f"{P}/ok.html", '<a href="/">i</a>')
     w(f"{P}/canalizador-alfândega-da-fé.html", '<a href="/ok">m</a>')  # NFC file name
     w(f"{P}/canal.html", '<a href="/ok">n</a>')  # served, but the link /canal-braganca does not match it
+    w(f"{P}/gone.html", '<a href="/ok">o</a>')  # file present but 410 self-redirect: broken
     w(f"{P}/can.html", '<link rel="canonical" href="https://canalizador-norte-reparos.pt/ok"><a href="/ok">l</a>')
     w(f"{P}/can2.html", '<link rel="canonical" href="/nope"><a href="/ok">m</a>')
     w(f"{P}/404.html", "404")
@@ -353,7 +359,8 @@ def selftest():
         "cleanUrls": True,
         "redirects": [{"source": "/old", "destination": "/ok", "statusCode": 301},
                       {"source": "/gone", "destination": "/", "statusCode": 410},
-                      {"source": "/r410", "destination": "/gone", "statusCode": 301}],
+                      {"source": "/r410", "destination": "/gone", "statusCode": 301},
+                      {"source": "/gone", "destination": "/gone", "statusCode": 410}],
         "rewrites": [{"source": "/canalizador-urgente", "destination": "/app"},
                      {"source": "/hub", "destination": "/app"},
                      {"source": "/canalizador-:city", "destination": "/canalizador-:city.html"}]}))
@@ -375,6 +382,9 @@ def selftest():
     expect("/dead -> 404", v.resolve("/dead")[1] == 404)
     expect("/gone -> 410 (redirection comptée cassée)", v.resolve("/gone")[1] == 410)
     expect("/r410 -> 301 -> 410 (chaîne cassée)", v.resolve("/r410")[1] == 410)
+    expect("/gone 410 self-redirect prime sur gone.html -> 410", v.resolve("/gone")[1] == 410)
+    expect("page 410 elle-même : liens non scannés", "gone.html|/ok" not in
+           {key(p, h) for p, h, _t, _c in broken_links(d)[0]})
     expect("/sub/ -> 200 (index.html de dossier)", v.resolve("/sub/")[1] == 200)
     expect("/canalizador-urgente -> SPA /app, route exacte -> 200", v.resolve("/canalizador-urgente")[1] == 200)
     expect("/canalizador-zzz -> SPA /app, route inconnue -> 404 (anti soft-404)", v.resolve("/canalizador-zzz")[1] == 404)

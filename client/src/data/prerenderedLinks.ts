@@ -4,11 +4,11 @@
 // Parité vérifiée en CI : python3 -I scripts/gen-prerendered-links-cnr.py --check
 export const SERVICE_CITY_HREF: Record<string, Record<string, string>> = {
   'fugas-agua': {
-    'alfandega-da-fe': '/fugas-agua-alfandega',
+    'alfandega-da-fe': '/canalizador-alfandega-da-fe',
     'braganca': '/fugas-agua-braganca',
     'carrazeda-de-ansiaes': '/canalizador-carrazeda-de-ansiaes',
     'freixo-de-espada-a-cinta': '/canalizador-freixo-de-espada-a-cinta',
-    'macedo-de-cavaleiros': '/fugas-agua-macedo',
+    'macedo-de-cavaleiros': '/canalizador-macedo-de-cavaleiros',
     'miranda-do-douro': '/fugas-agua-miranda-douro',
     'mirandela': '/fugas-agua-mirandela',
     'mogadouro': '/fugas-agua-mogadouro',

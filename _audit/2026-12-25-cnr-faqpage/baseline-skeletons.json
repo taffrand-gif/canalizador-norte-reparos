@@ -1,8 +1,8 @@
 {
   "base": "bd2600104c",
   "skeletons": {
-    "blog/esgoto-entupido-sinais": "cc40f1fe53800eb8403c8c7b37d09b808b66c707204a98888363af5734d4bd6d",
-    "blog/infiltracao-parede-origem": "1a5f29c5285d3669d6b439b9749e93f50ec8418a65a089043ced5aea6bc62aea",
+    "blog/esgoto-entupido-sinais": "bd4ea7c914efe003cc42262d783923772244e5b34232fca6511db08443ecc25b",
+    "blog/infiltracao-parede-origem": "fd3518bce283656fd7776929a730723391271ef51c34df7434be85264904ff59",
     "arranjo-esquentadores": "f9db31b5292d9a61b2eead31e876c706c54c3fbee9ebedc574df8dc8d573d6a3",
     "blog/esquentador-nao-aquece": "6b91a3e594ace71a6c8d75fdf2f4ee1fc38a89b8941ef4ed6287469c8f973acf",
     "cheiro-mau-canalizacao": "09f5d1bc36b40daba745609d53859603049d89e8e8bbddac85097a6d60ec70d6",

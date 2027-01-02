@@ -116,7 +116,7 @@ export default function ArranjacaoCaldeiraEsquentadorManutencao() {
  {[
  { title: "Manutenção de Esquentador: Guia", href: "/blog/manutencao-esquentador-guia" },
  { title: "Esquentador vs Termoacumulador", href: "/blog/esquentador-vs-termoacumulador" },
- { title: "Sinais de Fugas de Água Escondidas", href: "/blog/sinais-fugas-agua-escondidas" }
+ { title: "Como Saber Se Tem uma Fuga de Água Escondida", href: "/blog/como-saber-se-tem-fuga-agua-escondida" }
  ].map((article, i) => (
  <a key={i} href={article.href} className="p-4 bg-gray-50 rounded-xl border border-gray-200 hover:shadow-md transition-shadow">
  <h4 className="font-semibold text-blue-600">{article.title}</h4>
