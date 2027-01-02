@@ -135,6 +135,7 @@ async function main() {
   const browser = await chromium.launch({ headless: true, executablePath: CHROMIUM, args: ['--no-sandbox'] });
   let failed = 0;
   let skipped = 0;
+  let invalid = 0;
   try {
     for (const p of PAGES) {
       const out = path.join(PUB, p.output + '.html');
@@ -143,7 +144,8 @@ async function main() {
       const cut = old.indexOf('<body');
       if (cut < 0) { console.log(`✗ ${p.output}: no <body> in the existing page`); failed++; continue; }
       const r = await capture(browser, base + p.route);
-      if (r.text < 300 || r.h1 !== 1 || JSX_RESIDUE.test(r.body)) { console.log(`↷ ${p.output}: historical route empty or not clean, skip (text ${r.text}, h1 ${r.h1})`); skipped++; continue; }
+      // A render that is empty or not clean is a failure, not a skip: the page keeps its raw JSX body.
+      if (r.text < 300 || r.h1 !== 1 || JSX_RESIDUE.test(r.body)) { console.log(`✗ ${p.output}: render empty or not clean (text ${r.text}, h1 ${r.h1})`); invalid++; continue; }
       // /blog is served as /blog/ (301 otherwise): link the served URL directly
       r.body = r.body.replace(/href="\/blog"/g, 'href="/blog/"');
       // scripts of the existing body (consent banner, floating call/WhatsApp stack) are site features, not
@@ -161,8 +163,8 @@ async function main() {
     await browser.close();
     server.close();
   }
-  console.log(`\nSKIPPED: ${skipped} | FAILED: ${failed}`);
-  process.exit(failed ? 1 : 0);
+  console.log(`\nSKIPPED: ${skipped} | FAILED: ${failed} | INVALID: ${invalid}`);
+  process.exit(failed + invalid ? 1 : 0);
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) main();
